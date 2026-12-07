@@ -1,0 +1,16 @@
+{
+  "name": "elephant-in-mind",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:assets": "node tools/build-assets.mjs",
+    "test": "node test/run.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@cloudflare/puppeteer": "^1.0.4"
+  },
+  "devDependencies": {
+    "wrangler": "^4.45.0"
+  }
+}

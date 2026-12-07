@@ -1,0 +1,553 @@
+{
+  "version": "draft-1",
+  "assessmentName": "DISC Assessment",
+  "letterNames": {
+    "D": "Dominant",
+    "I": "Inspirational",
+    "S": "Supportive",
+    "C": "Cautious"
+  },
+  "frameNames": {
+    "foundational": "Foundational",
+    "environmental": "Environmental"
+  },
+  "frameTags": {
+    "foundational": "Natural preference",
+    "environmental": "Current role"
+  },
+  "critical": "Read this critically. Keep what fits and cross out what does not.",
+  "principles": [
+    {
+      "title": "Principle 1: Everyone expresses all four dimensions.",
+      "text": "DISC describes patterns of behavioral preferences, not exclusive personality types. Every individual can demonstrate behaviors associated with Dominant, Inspirational, Supportive, and Cautious. A person's classification identifies their most prominent relative tendencies, not the only behaviors available to them."
+    },
+    {
+      "title": "Principle 2: DISC is a guide, not an identity.",
+      "text": "Assessment results are tools for reflection and professional development. They should never be used to define someone's entire personality or limit their potential. The Barnum effect (also called the Forer effect) reminds us that people may recognize themselves in generalized descriptions. Our reports should encourage participants to evaluate their results critically, identify what resonates, and challenge what does not."
+    },
+    {
+      "title": "Principle 3: DISC is a snapshot, not a permanent label.",
+      "text": "Results reflect self-reported behavioral tendencies at the time of assessment. Environmental results may vary with responsibilities, team dynamics, workplace culture, and other contextual factors. Foundational preferences may also evolve over time. We will examine these possibilities empirically rather than assume particular rates of change."
+    },
+    {
+      "title": "Principle 4: No DISC style is inherently better or worse.",
+      "text": "Every behavioral preference can offer value in different situations. The purpose of DISC is not to rank people or identify an ideal personality. It is to improve self-awareness, appreciation of differences, and the ability to work effectively with others. Balanced profiles and single-letter profiles are equally legitimate outcomes when supported by the data."
+    },
+    {
+      "title": "Principle 5: DISC measures preferences, not competence.",
+      "text": "DISC is not an intelligence test, skills assessment, or measure of professional capability. It explores behavioral preferences that may relate to what people find motivating, energizing, comfortable, or demanding. We should be precise here: our current questions directly measure preferred or reported behavior. Claims about motivation, energy, and stress would require additional questions or supporting validation evidence."
+    }
+  ],
+  "fourStyles": {
+    "intro": "DISC describes four broad patterns of behavior. Everyone uses all four; a result shows which ones a person leans on most.",
+    "rows": [
+      {
+        "letter": "D",
+        "brief": "Direct and decisive. Moves quickly, states positions plainly, and aims at results.",
+        "motivated": "Trust and autonomy, authority to decide, a challenge to beat",
+        "stressed": "Slow decisions, close supervision, no visible progress"
+      },
+      {
+        "letter": "I",
+        "brief": "Outgoing and expressive. Builds energy, persuades through enthusiasm, and develops ideas in conversation.",
+        "motivated": "Working with people, open appreciation, variety",
+        "stressed": "Isolation, a cool or critical atmosphere, repetitive detail"
+      },
+      {
+        "letter": "S",
+        "brief": "Patient and dependable. Helps others, prefers a predictable pace, and keeps a group together.",
+        "motivated": "Stable expectations, a close team, time to do things properly",
+        "stressed": "Abrupt change, open conflict, being rushed"
+      },
+      {
+        "letter": "C",
+        "brief": "Analytical and exact. Weighs evidence, attends to accuracy, and values clear procedures.",
+        "motivated": "Time and information, high standards, logical processes",
+        "stressed": "Decisions without evidence, vague instructions, disorder"
+      }
+    ],
+    "relate": "Picture the four in a circle: D, I, S, C, and back to D. Neighbors share something. D and I both tend toward a faster pace, and S and C toward a more measured one. I and S both tend to look first at the people involved, and C and D first at the task. Opposite styles, D and S or I and C, share neither.",
+    "twoLetter": "When a neighboring style is also strong, the result has two letters. The first letter is the primary style and the second adds to it. DI and ID contain the same letters, but DI leans Dominant and ID leans Inspirational.",
+    "level": "When answers are spread so evenly that no one or two letters stand out, the result is Level. This is a legitimate result, not a failed assessment."
+  },
+  "frames": {
+    "intro": "The report gives two results because people often behave differently in their role than they would by preference.",
+    "foundational": "How you tend to act when the choice is yours and nothing outside is pressing on you. It comes from the questions labeled \"Natural preference\".",
+    "environmental": "How you report acting in your current role. It comes from the questions labeled \"Current role\", and it can change when your responsibilities, team or workplace change.",
+    "gap": "A gap between the two is neither good nor bad. Adjusting to what a role requires is a normal professional skill. The differential shows how large the adjustment is, and the change by letter shows its direction. Whether the adjustment feels comfortable or demanding is something only you can judge, and it is a useful question to bring to coaching or class discussion."
+  },
+  "strength": {
+    "High": "Your answers pointed to this style consistently. Much of the write-up is likely to feel familiar, though some lines may not fit.",
+    "Medium": "Your answers leaned toward this style, with a fair share going to other styles. Expect parts of the write-up to fit well and parts to miss.",
+    "Low": "Your answers leaned only slightly toward this style. Treat the write-up as a starting point, and look closely at your bar graph for the full picture.",
+    "mixed": "Your answers varied. You selected many answers from opposite styles. You may switch between two quite different approaches depending on the situation.",
+    "Level": "Your answers were spread across the four styles, so no strength band applies."
+  },
+  "differential": {
+    "Aligned": "Your two profiles are close. A gap this small can come simply from answering two different sets of questions, so your current role appears to draw on your natural approach.",
+    "Moderate shift": "Your current role appears to draw out somewhat different behavior from your natural approach. The change by letter shows where.",
+    "Substantial shift": "You report behaving quite differently in your current role than you would by preference. Adapting is a skill, not a problem. Consider which demands of the role call for the change."
+  },
+  "compare": {
+    "same": "Both results point to the same style, so one write-up covers both.",
+    "neighbor": "Your two styles are close relatives. Read both write-ups as variations on one approach.",
+    "different": "Your two styles differ. Read both write-ups and notice where your current role asks for something other than your natural approach.",
+    "level": "One of your results is Level, an Integrated Style. Compare the two bar graphs to see which letters rose or fell."
+  },
+  "labels": {
+    "looks": "What this often looks like",
+    "motivated": "People with this style often report being motivated by",
+    "stressed": "People with this style often report being stressed by",
+    "others": "How others can work well with this style",
+    "with": "Working with other styles"
+  },
+  "styles": {
+    "D": {
+      "title": "Dominant",
+      "summary": "You tend to move fast, decide firmly and aim at results. You say what you think and are comfortable taking charge when a situation lacks direction.",
+      "looks": [
+        "Making decisions quickly and adjusting later if needed",
+        "Stating a position plainly and questioning ideas that seem weak",
+        "Judging progress by what got done"
+      ],
+      "motivated": [
+        "Trust and autonomy: being relied on to deliver without close oversight",
+        "Clear goals, with freedom to choose how to reach them",
+        "Authority to make decisions",
+        "A hard challenge with a visible finish line"
+      ],
+      "stressed": [
+        "Slow decisions and long discussions that end without an outcome",
+        "Close supervision, or having to ask permission",
+        "Work that shows no measurable progress"
+      ],
+      "others": [
+        "Lead with the main point, and add detail only if asked",
+        "Bring options and a recommendation, not just the problem",
+        "Disagree openly; directness is usually taken as respect"
+      ],
+      "with": {
+        "D": "Agree early on who decides what, so two strong views do not stall the work.",
+        "I": "Give ideas a few minutes of air before narrowing to a decision.",
+        "S": "Slow down, ask for their view and wait for the answer. They may not volunteer disagreement.",
+        "C": "Bring evidence and allow time for questions. Pressing for a quick answer tends to backfire."
+      }
+    },
+    "DI": {
+      "title": "Dominant with Inspirational",
+      "summary": "You push for results and bring people along as you go. You decide quickly, then use energy and persuasion to build momentum behind the decision.",
+      "looks": [
+        "Setting a bold direction and selling it with conviction",
+        "Acting on an opportunity before every detail is settled",
+        "Taking the lead in a group and keeping the pace high"
+      ],
+      "motivated": [
+        "Trust: being relied on to deliver",
+        "New ventures and visible wins",
+        "An audience for their ideas and room to act on them",
+        "Variety and fast-moving work"
+      ],
+      "stressed": [
+        "Routine that changes little from week to week",
+        "Detailed follow-through with no end in sight",
+        "Being slowed by process or kept on the sidelines"
+      ],
+      "others": [
+        "Keep the pace brisk and start with the big picture",
+        "Show interest in the goal before raising concerns",
+        "Help pin down specifics, since details may be left open"
+      ],
+      "with": {
+        "D": "Compete on ideas, not for control. Settle roles at the start.",
+        "I": "Enjoy the energy, then make sure someone records the decisions and next steps.",
+        "S": "Explain the reason for a change and give notice before it lands.",
+        "C": "Expect detailed questions and treat them as help, not resistance."
+      }
+    },
+    "DC": {
+      "title": "Dominant with Cautious",
+      "summary": "You are driven and exacting. You want results quickly and want them done right, and you take a tough-minded, independent route to get there.",
+      "looks": [
+        "Setting demanding goals and holding to high standards",
+        "Deciding firmly once the facts are in",
+        "Questioning anything that looks inefficient"
+      ],
+      "motivated": [
+        "Difficult problems and ambitious targets",
+        "Control over both the goal and the method",
+        "Seeing a well-built result"
+      ],
+      "stressed": [
+        "Delays caused by other people",
+        "Having a decision overruled without a good reason",
+        "Loose standards or careless work"
+      ],
+      "others": [
+        "Be direct and come prepared",
+        "Present the facts and a clear recommendation",
+        "Do not read a lack of small talk as displeasure"
+      ],
+      "with": {
+        "D": "Agree on who owns the decision, then give each other room.",
+        "I": "Allow some time for rapport and ideas. It builds the buy-in you will need later.",
+        "S": "Explain your reasoning, ask for their view and be patient with the pace.",
+        "C": "Respect the need for analysis, and agree in advance on how much is enough."
+      }
+    },
+    "I": {
+      "title": "Inspirational",
+      "summary": "You are outgoing and expressive, and you do much of your best thinking in conversation. You bring energy to a group and influence others through enthusiasm.",
+      "looks": [
+        "Starting conversations easily and drawing people in",
+        "Developing ideas by talking them through with others",
+        "Keeping the mood positive when things get difficult"
+      ],
+      "motivated": [
+        "Work that involves plenty of contact with people",
+        "Appreciation that is expressed openly",
+        "Freedom to voice ideas and try new things"
+      ],
+      "stressed": [
+        "Long stretches of solitary work",
+        "A cool or critical atmosphere",
+        "Repetitive detail and strict rules"
+      ],
+      "others": [
+        "Allow a little time for conversation before business",
+        "Acknowledge contributions out loud",
+        "Confirm agreements in writing so that details are not lost"
+      ],
+      "with": {
+        "D": "Open with the bottom line and keep the story short.",
+        "I": "Enjoy the exchange, and name one person to track commitments.",
+        "S": "Make room for quieter voices and check in with them one to one.",
+        "C": "Prepare the specifics in advance and give them time to think."
+      }
+    },
+    "ID": {
+      "title": "Inspirational with Dominant",
+      "summary": "You lead with enthusiasm and back it with drive. You win people over first, then push to turn the idea into action.",
+      "looks": [
+        "Rallying a group around a possibility",
+        "Speaking up readily and persuasively",
+        "Moving from talk to action sooner than most"
+      ],
+      "motivated": [
+        "Trust: being relied on to deliver",
+        "Chances to influence both people and outcomes",
+        "Recognition for ideas and achievements",
+        "Freedom to try a new approach"
+      ],
+      "stressed": [
+        "Working alone for long periods",
+        "Having an idea dismissed without a hearing",
+        "Tight rules and repetitive tasks"
+      ],
+      "others": [
+        "Engage with the idea before testing it",
+        "Keep the exchange lively and two-way",
+        "Agree on concrete next steps and a date before parting"
+      ],
+      "with": {
+        "D": "Get to the point quickly and attach a clear request to your enthusiasm.",
+        "I": "Share the floor. Two talkers can leave a meeting with no decision made.",
+        "S": "Lower the intensity, ask what they think and give them time to answer.",
+        "C": "Put the idea in writing with the facts attached. Charm alone will not persuade."
+      }
+    },
+    "IS": {
+      "title": "Inspirational with Supportive",
+      "summary": "You are warm and approachable, and people find you easy to talk to. You bring both enthusiasm and care to your relationships and encourage others readily.",
+      "looks": [
+        "Making people feel welcome and included",
+        "Encouraging others and noticing their efforts",
+        "Looking for agreement that everyone can feel good about"
+      ],
+      "motivated": [
+        "Friendly, cooperative teams",
+        "Helping other people succeed",
+        "Knowing that their contribution is appreciated"
+      ],
+      "stressed": [
+        "Open conflict, or having to deliver hard news",
+        "Pressure to be forceful",
+        "Working among people who seem cold or distant"
+      ],
+      "others": [
+        "Be friendly and personal before turning to the task",
+        "Give critical feedback kindly and in private",
+        "Ask directly for concerns, which may be held back to keep the peace"
+      ],
+      "with": {
+        "D": "State your view plainly and early. Do not wait to be asked.",
+        "I": "Enjoy the rapport, and make sure the work still gets closed out.",
+        "S": "Help draw out a decision. Two accommodating people can each wait for the other.",
+        "C": "Stay with the facts, and do not read reserve as dislike."
+      }
+    },
+    "S": {
+      "title": "Supportive",
+      "summary": "You are patient, even-tempered and dependable. You help where help is needed, prefer a predictable pace and work to keep a group together.",
+      "looks": [
+        "Following through reliably on commitments",
+        "Listening carefully and staying calm under pressure",
+        "Preferring proven methods and gradual change"
+      ],
+      "motivated": [
+        "Predictable work and clear expectations",
+        "Belonging to a close team",
+        "Enough time to do things properly"
+      ],
+      "stressed": [
+        "Abrupt change or shifting priorities",
+        "Conflict and confrontation",
+        "Being rushed into a decision"
+      ],
+      "others": [
+        "Be patient, sincere and low-pressure",
+        "Explain how a change will affect them and give time to adjust",
+        "Ask for their opinion directly and wait for the answer"
+      ],
+      "with": {
+        "D": "Say what you need in a sentence or two. Brevity is welcome.",
+        "I": "Join in, then ask for a summary of what was actually decided.",
+        "S": "Settle who will make the call, so that politeness does not delay it.",
+        "C": "Keep to the task, and ask questions instead of guessing what their quietness means."
+      }
+    },
+    "SI": {
+      "title": "Supportive with Inspirational",
+      "summary": "You are patient and kind, with a friendly, open manner. You put people at ease, listen well and support others warmly.",
+      "looks": [
+        "Listening first and responding with empathy",
+        "Offering help before being asked",
+        "Keeping a group comfortable and connected"
+      ],
+      "motivated": [
+        "Close, trusting working relationships",
+        "A calm setting where people cooperate",
+        "Sincere thanks for help given"
+      ],
+      "stressed": [
+        "Tension between people",
+        "Sudden change with little explanation",
+        "Having to push back or say no"
+      ],
+      "others": [
+        "Show interest in them as a person",
+        "Give notice of change and explain the reasons",
+        "Invite disagreement explicitly, since silence may not mean agreement"
+      ],
+      "with": {
+        "D": "Give short, direct answers, and say no when you need to.",
+        "I": "Enjoy the energy, and ask for decisions to be written down.",
+        "S": "Agree who will raise difficult issues, so that they are not avoided.",
+        "C": "Come with the details ready and let the conversation stay on the task."
+      }
+    },
+    "SC": {
+      "title": "Supportive with Cautious",
+      "summary": "You are calm, careful and reliable. You prefer to work at a measured pace, think before you act and avoid unnecessary risk.",
+      "looks": [
+        "Working methodically and finishing what you start",
+        "Staying modest and even-tempered",
+        "Checking before committing"
+      ],
+      "motivated": [
+        "A settled environment with few surprises",
+        "Clear instructions and enough time",
+        "Work where reliability is valued"
+      ],
+      "stressed": [
+        "Disorder, ambiguity and sudden deadlines",
+        "Being put on the spot in front of others",
+        "Aggressive or confrontational behavior"
+      ],
+      "others": [
+        "Give clear expectations and advance notice",
+        "Ask for input privately or in writing",
+        "Allow time to respond; do not press for an instant answer"
+      ],
+      "with": {
+        "D": "Prepare your main point in advance and say it early.",
+        "I": "Accept some spontaneity, then ask for the key facts afterward.",
+        "S": "Share the calm, and make sure hard topics still get raised.",
+        "C": "Agree on when the work is good enough, so that checking does not delay delivery."
+      }
+    },
+    "C": {
+      "title": "Cautious",
+      "summary": "You are analytical and exact. You weigh the evidence before acting, care about accuracy and quality, and like clear procedures and standards.",
+      "looks": [
+        "Asking questions and checking facts before deciding",
+        "Noticing errors that others miss",
+        "Organizing work with plans and systems"
+      ],
+      "motivated": [
+        "Time and information to do thorough work",
+        "High standards and logical processes",
+        "Room to work without interruption"
+      ],
+      "stressed": [
+        "Decisions made without evidence",
+        "Criticism of their work, especially without specifics",
+        "Disorder, unclear rules and emotional pressure"
+      ],
+      "others": [
+        "Bring data, be accurate and avoid exaggeration",
+        "Give time to think before expecting a response",
+        "Explain the reasoning behind a decision"
+      ],
+      "with": {
+        "D": "Give the answer first and keep the supporting material ready.",
+        "I": "Accept informal conversation as part of how they work, and respond warmly.",
+        "S": "Soften the delivery and ask how a change will affect them.",
+        "C": "Agree on standards up front, so that details are not debated later."
+      }
+    },
+    "CS": {
+      "title": "Cautious with Supportive",
+      "summary": "You are precise and orderly, with a quiet, considerate manner. You want to get things right, and you prefer settled conditions in which to do so.",
+      "looks": [
+        "Planning carefully and following procedures",
+        "Producing accurate, consistent work",
+        "Staying reserved until sure of the facts"
+      ],
+      "motivated": [
+        "Clear standards and well-defined tasks",
+        "Time to prepare and to check work",
+        "A settled workplace where expertise is respected"
+      ],
+      "stressed": [
+        "Being rushed or asked to cut corners",
+        "Vague instructions or frequent change",
+        "Emotionally charged disputes"
+      ],
+      "others": [
+        "Be specific about what is needed and by when",
+        "Put requests and changes in writing",
+        "Give criticism privately and with examples"
+      ],
+      "with": {
+        "D": "Lead with your conclusion and offer the detail only if asked.",
+        "I": "Allow for enthusiasm and loose ends, then confirm the details afterward.",
+        "S": "Work at a shared, even pace, and ask outright whether they agree.",
+        "C": "Set a deadline for the analysis, so that two careful people still finish."
+      }
+    },
+    "CD": {
+      "title": "Cautious with Dominant",
+      "summary": "You are exacting and determined. You hold high standards, question assumptions and push for results that are both correct and efficient.",
+      "looks": [
+        "Challenging ideas with logic and evidence",
+        "Working independently toward a high standard",
+        "Spotting the flaws in a plan"
+      ],
+      "motivated": [
+        "Complex problems that reward rigor",
+        "Control over quality and method",
+        "Efficient processes that do not waste effort"
+      ],
+      "stressed": [
+        "Careless work or unexplained decisions",
+        "Extended small talk when there is work to do",
+        "Losing control over standards"
+      ],
+      "others": [
+        "Be prepared, logical and brief",
+        "Expect critical questions and do not take them personally",
+        "Give autonomy once the goal is agreed"
+      ],
+      "with": {
+        "D": "Match their directness, and keep your critique to the points that matter most.",
+        "I": "Acknowledge the idea before listing its flaws.",
+        "S": "Watch your tone. Blunt critique can land harder than intended.",
+        "C": "Share the analysis and set a date for the decision."
+      }
+    }
+  },
+  "level": {
+    "title": "Integrated Style",
+    "summary": "Your answers were spread across the four styles, with no one or two standing out. This is a legitimate result. It suggests that you draw on all four approaches without a strong lean toward any of them.",
+    "sections": [
+      {
+        "label": "What this may look like",
+        "items": [
+          "Changing approach from one situation to the next",
+          "Recognizing yourself in parts of several style descriptions",
+          "Being harder for colleagues to predict than someone with one strong style"
+        ]
+      },
+      {
+        "label": "Why a result can come out Level",
+        "items": [
+          "You use the four approaches about equally.",
+          "Your approach depends heavily on the situation, so your answers varied.",
+          "Some questions offered two or more options that fit you equally well."
+        ]
+      },
+      {
+        "label": "Getting the most from this result",
+        "items": [
+          "Look at your bar graph. Even a small lean is worth a moment's thought.",
+          "Compare your two graphs to see which letters your current role raises or lowers.",
+          "Notice which situations bring out which approach."
+        ]
+      },
+      {
+        "label": "How others can work well with you",
+        "items": [
+          "Ask how you prefer to work on a given task instead of assuming",
+          "Avoid expecting the same approach every time"
+        ]
+      }
+    ],
+    "with": {
+      "D": "Be brief and direct, and lead with the outcome.",
+      "I": "Be open and friendly, and give ideas room before narrowing down.",
+      "S": "Be patient and sincere, and give notice of change.",
+      "C": "Be accurate and prepared, and give them time to think."
+    },
+    "reflect": {
+      "label": "Motivators and stressors to reflect on",
+      "text": "An Integrated Style draws on all four approaches, so the motivators and stressors that people with each style often report may all apply to you at different times. Because your style is adaptable, some of them may hold steady for you while others come and go with the situation. Reflect on both lists case by case, and record the items that feel accurate for you.",
+      "motivatedLabel": "Motivators that people with each style often report",
+      "stressedLabel": "Stressors that people with each style often report"
+    }
+  },
+  "reflection": [
+    "Which parts of your results accurately describe how you approach work?",
+    "Which parts do not seem to fit?",
+    "When do you behave differently from your reported style?",
+    "What workplace situations energize you or require extra effort?",
+    "How might this information help you work more effectively with others?"
+  ],
+  "domains": {
+    "D": [
+      "Decisiveness",
+      "Assertiveness",
+      "Results driven"
+    ],
+    "I": [
+      "Socialization",
+      "Persuasion",
+      "Collaboration"
+    ],
+    "S": [
+      "Supportiveness",
+      "Stability",
+      "Cooperative patience"
+    ],
+    "C": [
+      "Analytical evaluation",
+      "Precision",
+      "Structure"
+    ]
+  },
+  "axes": {
+    "fast": "Faster pace",
+    "measured": "More measured pace",
+    "task": "Task first",
+    "people": "People first"
+  }
+}

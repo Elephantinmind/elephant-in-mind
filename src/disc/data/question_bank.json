@@ -1,0 +1,2411 @@
+{
+ "version": "draft-1",
+ "date": "2026-12-04",
+ "notes": "All wording original to this project. Options listed D, I, S, C; 'order' gives the A-D display order for the fixed paper version.",
+ "frames": {
+  "foundational": "Natural preference",
+  "environmental": "Current role"
+ },
+ "items": [
+  {
+   "id": "F15",
+   "frame": "foundational",
+   "pair": 15,
+   "stem": "My most natural way of communicating is to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Get to the point and say exactly what I think."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Speak with enthusiasm and bring people around to my view."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Listen more than I talk and respond thoughtfully."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Choose my words with care so that I am accurate."
+    }
+   ],
+   "order": "SCDI",
+   "master_number": 1
+  },
+  {
+   "id": "E36",
+   "frame": "environmental",
+   "pair": 36,
+   "stem": "When new information arrives at work, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Ask how it helps us reach our targets."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Pass it along with enthusiasm and explain why it matters."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Consider how it fits our current way of working."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Verify the source and test whether it is sound."
+    }
+   ],
+   "order": "CSDI",
+   "master_number": 2
+  },
+  {
+   "id": "F35",
+   "frame": "foundational",
+   "pair": 35,
+   "stem": "When two people each want something different from me, my instinct is to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Decide quickly which comes first and tell them."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Bring them together to work out an answer jointly."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Try to accommodate both, even if it takes extra effort."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Apply a consistent rule for what takes priority."
+    }
+   ],
+   "order": "SDCI",
+   "master_number": 3
+  },
+  {
+   "id": "E11",
+   "frame": "environmental",
+   "pair": 11,
+   "stem": "When I have unscheduled time at work, I usually spend it:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Getting ahead on the targets I need to hit."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Catching up and connecting with coworkers."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Keeping up with my regular, ongoing duties."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Polishing work so that it meets a high standard."
+    }
+   ],
+   "order": "DICS",
+   "master_number": 4
+  },
+  {
+   "id": "F19",
+   "frame": "foundational",
+   "pair": 19,
+   "stem": "In a group effort, the part I slip into most naturally is:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Keeping everyone pointed at the goal."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Getting ideas bouncing between people."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Helping wherever a hand is needed."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Catching errors and tidying the fine points."
+    }
+   ],
+   "order": "CDIS",
+   "master_number": 5
+  },
+  {
+   "id": "F33",
+   "frame": "foundational",
+   "pair": 33,
+   "stem": "When I want something from another person, I naturally:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Ask for it directly and stand firm."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Paint an appealing picture so they want to say yes."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Look for a way that works for them as well."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Make a reasoned case backed by facts."
+    }
+   ],
+   "order": "CISD",
+   "master_number": 6
+  },
+  {
+   "id": "E06",
+   "frame": "environmental",
+   "pair": 6,
+   "stem": "When a coworker asks me for help these days, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Concentrate on getting their problem solved and out of the way."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Think it through with them and trade ideas."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Set my own work aside and give them what they need."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Go over their work closely for accuracy."
+    }
+   ],
+   "order": "SDIC",
+   "master_number": 7
+  },
+  {
+   "id": "E29",
+   "frame": "environmental",
+   "pair": 29,
+   "stem": "In one-on-one conversations at my current job, I am usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Frank, and willing to debate a point."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Talkative, and focused on connecting."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Attentive, giving the other person space to talk."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Focused on getting the details correct."
+    }
+   ],
+   "order": "SCID",
+   "master_number": 8
+  },
+  {
+   "id": "F04",
+   "frame": "foundational",
+   "pair": 4,
+   "stem": "Walking into a room of people I don't know, I naturally:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Speak up early and let people know what I think."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Start conversations and meet as many people as I can."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Find one or two people and listen to them with real interest."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Hang back and size things up before I take part."
+    }
+   ],
+   "order": "ISDC",
+   "master_number": 9
+  },
+  {
+   "id": "F39",
+   "frame": "foundational",
+   "pair": 39,
+   "stem": "When a group I'm part of needs to agree on how to do things, I naturally:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Put forward my position and defend it."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Get everyone in the room and into the conversation."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Favor keeping the arrangements people are used to."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Suggest clear guidelines everyone can follow."
+    }
+   ],
+   "order": "DISC",
+   "master_number": 10
+  },
+  {
+   "id": "F28",
+   "frame": "foundational",
+   "pair": 28,
+   "stem": "If a group of friends looks to me to take the lead, I naturally:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Take charge and say clearly what I think we should do."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Get everyone enthusiastic about a direction."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Check what each person needs and make it work for them."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Organize the plan so everyone knows what to expect."
+    }
+   ],
+   "order": "CSID",
+   "master_number": 11
+  },
+  {
+   "id": "E25",
+   "frame": "environmental",
+   "pair": 25,
+   "stem": "When I work with a colleague on a shared task these days, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Settle quickly who handles what."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Build their enthusiasm for what we can achieve."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Take the parts that lighten their load."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Establish the process and expectations first."
+    }
+   ],
+   "order": "ICDS",
+   "master_number": 12
+  },
+  {
+   "id": "F38",
+   "frame": "foundational",
+   "pair": 38,
+   "stem": "I'm most likely to call something a success when:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "The goal was reached despite the obstacles."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "People came together and created something none could alone."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Everyone involved got the help they needed."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "The work is accurate and holds up to close inspection."
+    }
+   ],
+   "order": "CSDI",
+   "master_number": 13
+  },
+  {
+   "id": "F18",
+   "frame": "foundational",
+   "pair": 18,
+   "stem": "When someone pitches me a new idea, my first natural reaction is to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Test it with pointed questions and say where I disagree."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Build on it and add ideas of my own."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Think about how it fits with what is already in place."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Ask what evidence backs it up."
+    }
+   ],
+   "order": "DSCI",
+   "master_number": 14
+  },
+  {
+   "id": "F12",
+   "frame": "foundational",
+   "pair": 12,
+   "stem": "When someone asks my honest opinion of their work, I naturally:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Tell them directly what I think, including what I'd challenge."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Encourage them and sell them on how good it could become."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Ask how I can help and offer to pitch in."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Point out the specific details that need correcting."
+    }
+   ],
+   "order": "ICDS",
+   "master_number": 15
+  },
+  {
+   "id": "E07",
+   "frame": "environmental",
+   "pair": 7,
+   "stem": "At the start of a new assignment in my current role, I tend to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Settle the direction fast and get under way."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Hold a session where people share and combine ideas."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Find out how I can make it easier for the others involved."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Set up a plan, a timeline, and clear standards."
+    }
+   ],
+   "order": "SIDC",
+   "master_number": 16
+  },
+  {
+   "id": "E31",
+   "frame": "environmental",
+   "pair": 31,
+   "stem": "When my team brainstorms, I am usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Advocating for my idea and challenging the others."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Building on what people say to create new ideas."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Making sure everyone is heard and the group stays united."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Judging which ideas would actually hold up."
+    }
+   ],
+   "order": "DSIC",
+   "master_number": 17
+  },
+  {
+   "id": "F08",
+   "frame": "foundational",
+   "pair": 8,
+   "stem": "When I hit an unexpected roadblock, I naturally:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Find the fastest way past it and keep driving toward the result."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Pull a few people together and think out loud about ways through."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Stay calm, hear other views, and work through it gradually."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Step back and work out what caused it before I try anything."
+    }
+   ],
+   "order": "DSIC",
+   "master_number": 18
+  },
+  {
+   "id": "E03",
+   "frame": "environmental",
+   "pair": 3,
+   "stem": "With my current work goals, I find myself:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Driving hard for results and pushing through barriers."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Promoting the goals so that others get on board."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Making even, predictable progress from week to week."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Following a written plan and timeline."
+    }
+   ],
+   "order": "CISD",
+   "master_number": 19
+  },
+  {
+   "id": "F10",
+   "frame": "foundational",
+   "pair": 10,
+   "stem": "In a group discussion with no set roles, I tend to be the one who:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "States a firm view and pushes back on weak points."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Gets everyone talking and keeps the mood lively."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Listens closely and helps people find common ground."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Keeps the discussion organized and on a clear track."
+    }
+   ],
+   "order": "DCSI",
+   "master_number": 20
+  },
+  {
+   "id": "F21",
+   "frame": "foundational",
+   "pair": 21,
+   "stem": "At the end of a good day, I am most likely to say:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "I got done what I set out to do."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "I had great conversations with people."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "I was able to help someone who needed it."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "What I did, I did accurately and well."
+    }
+   ],
+   "order": "SIDC",
+   "master_number": 21
+  },
+  {
+   "id": "F34",
+   "frame": "foundational",
+   "pair": 34,
+   "stem": "Partway through a long personal project, I naturally keep going by:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Fixing my eyes on the end result and pressing on."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Talking it up so that excitement stays high."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Keeping an even, patient rhythm."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Refining each piece so that the quality holds."
+    }
+   ],
+   "order": "SIDC",
+   "master_number": 22
+  },
+  {
+   "id": "E17",
+   "frame": "environmental",
+   "pair": 17,
+   "stem": "At the start of a typical workday in my current role, I:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Decide what matters most and go straight at it."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Check in with people before anything else."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Begin with my usual routine."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Review my plan or task list for the day."
+    }
+   ],
+   "order": "CSID",
+   "master_number": 23
+  },
+  {
+   "id": "F36",
+   "frame": "foundational",
+   "pair": 36,
+   "stem": "When I come across new information, I naturally:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Ask how it can help me reach my goal."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Share it with enthusiasm and convince others it matters."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Consider how it fits with what I already do."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Check where it came from and whether it holds up."
+    }
+   ],
+   "order": "DISC",
+   "master_number": 24
+  },
+  {
+   "id": "F30",
+   "frame": "foundational",
+   "pair": 30,
+   "stem": "When I have several things I could do, I naturally go first to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Whatever produces the biggest result."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Whatever involves other people."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Whatever is already part of my usual routine."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Whatever comes next on my plan or list."
+    }
+   ],
+   "order": "SCID",
+   "master_number": 25
+  },
+  {
+   "id": "E16",
+   "frame": "environmental",
+   "pair": 16,
+   "stem": "When there is friction on my current team, I typically:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Raise the issue openly and address it directly."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Get people talking and reconnecting with each other."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Listen to each side and work to keep the team together."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Establish the facts before I weigh in."
+    }
+   ],
+   "order": "ICSD",
+   "master_number": 26
+  },
+  {
+   "id": "E37",
+   "frame": "environmental",
+   "pair": 37,
+   "stem": "When my workload spikes in my current job, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Make rapid decisions to clear it."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Talk it over with the people around me."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Take care of what others need from me first."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Slow down and handle each item with care."
+    }
+   ],
+   "order": "DICS",
+   "master_number": 27
+  },
+  {
+   "id": "F02",
+   "frame": "foundational",
+   "pair": 2,
+   "stem": "When I see things differently from someone, my natural instinct is to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Say plainly where I stand and question their reasoning."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Win them over with energy and a good story."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Listen fully and look for a way to stay on good terms."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Look at the evidence on both sides before I respond."
+    }
+   ],
+   "order": "SDCI",
+   "master_number": 28
+  },
+  {
+   "id": "E27",
+   "frame": "environmental",
+   "pair": 27,
+   "stem": "When direction is unclear in my current role, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Pick a direction and move."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Get colleagues together to explore it."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Continue with established practice until things are clearer."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Define the steps and put some structure around it."
+    }
+   ],
+   "order": "CDIS",
+   "master_number": 29
+  },
+  {
+   "id": "E18",
+   "frame": "environmental",
+   "pair": 18,
+   "stem": "When someone at work proposes a new way of doing things, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Question it directly and say where I see problems."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Add my own ideas and help develop it."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Consider how it would affect the way we work now."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Ask for the evidence that it works."
+    }
+   ],
+   "order": "IDCS",
+   "master_number": 30
+  },
+  {
+   "id": "E19",
+   "frame": "environmental",
+   "pair": 19,
+   "stem": "On my current team, the part I most often play is:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Keeping us focused on delivering results."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Getting people to exchange and combine ideas."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Backing up teammates who need a hand."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Checking that our work is accurate."
+    }
+   ],
+   "order": "DSIC",
+   "master_number": 31
+  },
+  {
+   "id": "F11",
+   "frame": "foundational",
+   "pair": 11,
+   "stem": "With a completely free day, I would most naturally:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Set a target and see how much I can get done."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Spend it with people, wherever the company is good."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Settle into a familiar routine that I find comfortable."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Work on one thing with care until it is just right."
+    }
+   ],
+   "order": "IDCS",
+   "master_number": 32
+  },
+  {
+   "id": "F22",
+   "frame": "foundational",
+   "pair": 22,
+   "stem": "When a rule doesn't make sense to me, I'm inclined to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Question it out loud and argue for changing it."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Talk it over with others and come up with alternatives together."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Go along with it so that things keep running smoothly."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Follow it as written and find out why it exists."
+    }
+   ],
+   "order": "ISCD",
+   "master_number": 33
+  },
+  {
+   "id": "E32",
+   "frame": "environmental",
+   "pair": 32,
+   "stem": "In my current role, I mostly get through the day by:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Making quick decisions about what to do next."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Staying in contact with the people around me."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Keeping to a consistent, predictable routine."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Working from a schedule I set in advance."
+    }
+   ],
+   "order": "IDCS",
+   "master_number": 34
+  },
+  {
+   "id": "F03",
+   "frame": "foundational",
+   "pair": 3,
+   "stem": "When I set a personal goal, I am most likely to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Push hard for the finish and work around whatever blocks me."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Tell people about it and get them excited to back me."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Build it into my routine and advance a little at a time."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Map out the steps and follow the plan I set."
+    }
+   ],
+   "order": "SCDI",
+   "master_number": 35
+  },
+  {
+   "id": "E08",
+   "frame": "environmental",
+   "pair": 8,
+   "stem": "When my work hits an obstacle these days, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Find a way around it and keep the results on schedule."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Call people together to come up with solutions."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Keep my composure, take in others' input, and proceed evenly."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Investigate the root cause before acting."
+    }
+   ],
+   "order": "ISCD",
+   "master_number": 36
+  },
+  {
+   "id": "F09",
+   "frame": "foundational",
+   "pair": 9,
+   "stem": "When I finish something, the first thing I naturally do is:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Look at the outcome and pick my next target."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Get together with the people involved and celebrate."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Check whether it helped the people it was meant for."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Go back over it to confirm every detail is right."
+    }
+   ],
+   "order": "IDCS",
+   "master_number": 37
+  },
+  {
+   "id": "F26",
+   "frame": "foundational",
+   "pair": 26,
+   "stem": "When I realize I've made a mistake, my natural response is to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Fix it fast and get back on track toward the goal."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Explain what happened in a way that keeps people confident."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Make sure anyone affected gets the help they need."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Trace exactly where it went wrong and correct it."
+    }
+   ],
+   "order": "ICDS",
+   "master_number": 38
+  },
+  {
+   "id": "E15",
+   "frame": "environmental",
+   "pair": 15,
+   "stem": "In my current workplace, my communication is mostly:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Direct and to the point about where I stand."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Upbeat and aimed at bringing people on board."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Patient, with more listening than talking."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Exact, with attention to getting the wording right."
+    }
+   ],
+   "order": "SCDI",
+   "master_number": 39
+  },
+  {
+   "id": "E14",
+   "frame": "environmental",
+   "pair": 14,
+   "stem": "When deadlines are tight in my current job, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Make fast calls and keep things moving."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Energize the people around me to pull together."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Rely on the methods that have worked before."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Rank the tasks and follow the order I set."
+    }
+   ],
+   "order": "CISD",
+   "master_number": 40
+  },
+  {
+   "id": "F31",
+   "frame": "foundational",
+   "pair": 31,
+   "stem": "When a group is tossing ideas around, I naturally:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Argue for the idea I believe in and challenge the others."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Riff on what others say to create something new together."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Make sure quieter voices are heard and the group stays together."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Weigh which ideas would hold up under scrutiny."
+    }
+   ],
+   "order": "CISD",
+   "master_number": 41
+  },
+  {
+   "id": "E28",
+   "frame": "environmental",
+   "pair": 28,
+   "stem": "When I am asked to lead something at work, I typically:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Take charge and state clearly what I expect."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Get people excited to follow the direction."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Find out what each person needs in order to do well."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Put a clear plan and process in place."
+    }
+   ],
+   "order": "DSCI",
+   "master_number": 42
+  },
+  {
+   "id": "E05",
+   "frame": "environmental",
+   "pair": 5,
+   "stem": "When my organization announces a change, I typically:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Decide quickly how I will respond and act on it."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Talk up the benefits to the people around me."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Adjust gradually and hold on to what still works."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Look for the plan, the steps, and the new procedures."
+    }
+   ],
+   "order": "DCIS",
+   "master_number": 43
+  },
+  {
+   "id": "F25",
+   "frame": "foundational",
+   "pair": 25,
+   "stem": "When I share a task with another person, I tend to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Quickly decide who does what so we can get started."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Get them fired up about what we can pull off."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Take on whichever part makes it easier for them."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Agree on a process and clear expectations up front."
+    }
+   ],
+   "order": "DCSI",
+   "master_number": 44
+  },
+  {
+   "id": "E23",
+   "frame": "environmental",
+   "pair": 23,
+   "stem": "The pace I actually keep in my current job is:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Quick: decide, act, and move on."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Busy and social, with a lot of interaction."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Even, with time to listen to others."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Deliberate, with time to get things right."
+    }
+   ],
+   "order": "CIDS",
+   "master_number": 45
+  },
+  {
+   "id": "E04",
+   "frame": "environmental",
+   "pair": 4,
+   "stem": "When I join a new team or committee in my current job, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Voice my views early and question what seems off."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Introduce myself around and get involved right away."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Listen first and fit in with how the group works."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Assess how things operate before I contribute."
+    }
+   ],
+   "order": "DCSI",
+   "master_number": 46
+  },
+  {
+   "id": "F07",
+   "frame": "foundational",
+   "pair": 7,
+   "stem": "If I'm organizing a get-together, my natural approach is to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Pick the date and place right away and lock them in."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Get everyone tossing around ideas for what we could do."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Arrange things around what is easiest for everyone else."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Draw up a schedule and checklist so nothing is left to chance."
+    }
+   ],
+   "order": "CDIS",
+   "master_number": 47
+  },
+  {
+   "id": "F16",
+   "frame": "foundational",
+   "pair": 16,
+   "stem": "When tension rises in a group I belong to, my instinct is to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Name the issue openly and take it head on."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Lighten the mood and get people talking to each other again."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Hear each person out and help the group hold together."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Sort out what actually happened before I take a position."
+    }
+   ],
+   "order": "CDSI",
+   "master_number": 48
+  },
+  {
+   "id": "E40",
+   "frame": "environmental",
+   "pair": 40,
+   "stem": "When a decision of mine affects my coworkers, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Decide promptly so that no one is kept waiting."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Persuade people that the direction is the right one."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Take time to hear from everyone before it is settled."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Review the information thoroughly first."
+    }
+   ],
+   "order": "CSDI",
+   "master_number": 49
+  },
+  {
+   "id": "F20",
+   "frame": "foundational",
+   "pair": 20,
+   "stem": "Faced with an option that carries some risk, I naturally:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Make the call and handle the consequences as they come."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Talk about what is possible and get others keen to try."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Lean toward the option that keeps things as they are."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Work through the likely outcomes before deciding."
+    }
+   ],
+   "order": "SDIC",
+   "master_number": 50
+  },
+  {
+   "id": "E21",
+   "frame": "environmental",
+   "pair": 21,
+   "stem": "A good day in my current role is usually one where:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "I hit the targets I was aiming for."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "I had good interactions with the people I work with."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "I helped a colleague or customer who needed it."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "My work was accurate and thoroughly done."
+    }
+   ],
+   "order": "CDSI",
+   "master_number": 51
+  },
+  {
+   "id": "E12",
+   "frame": "environmental",
+   "pair": 12,
+   "stem": "When I give feedback in my current role, I tend to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Be direct about what I think, including where I disagree."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Frame it with encouragement so they are motivated to act."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Offer my help along with the feedback."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Be specific about exactly what needs correcting."
+    }
+   ],
+   "order": "SCDI",
+   "master_number": 52
+  },
+  {
+   "id": "E34",
+   "frame": "environmental",
+   "pair": 34,
+   "stem": "In the middle of a long project at work, I usually keep going by:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Focusing on the end result and pressing forward."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Keeping enthusiasm high, both mine and the team's."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Holding an even, patient rhythm."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Maintaining the quality of each piece."
+    }
+   ],
+   "order": "SIDC",
+   "master_number": 53
+  },
+  {
+   "id": "F13",
+   "frame": "foundational",
+   "pair": 13,
+   "stem": "When I'm learning something new on my own terms, I like to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Jump in, choose a direction, and adjust as I go."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Learn alongside others and trade ideas as we go."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Follow an even, predictable pace I can keep up."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Study how it works and why before I try it."
+    }
+   ],
+   "order": "ISCD",
+   "master_number": 54
+  },
+  {
+   "id": "E01",
+   "frame": "environmental",
+   "pair": 1,
+   "stem": "In my current role, when a decision lands with me, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Decide promptly and keep the work moving."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Gather colleagues to come up with options together."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Consult the people involved and move at a measured pace."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Review the data before choosing a direction."
+    }
+   ],
+   "order": "IDSC",
+   "master_number": 55
+  },
+  {
+   "id": "F29",
+   "frame": "foundational",
+   "pair": 29,
+   "stem": "In a one-on-one conversation, I am naturally the person who:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Speaks frankly and debates the points I disagree with."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Keeps the talk flowing and enjoys the connection."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Gives the other person room and really listens."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Asks exact questions to get the details straight."
+    }
+   ],
+   "order": "CIDS",
+   "master_number": 56
+  },
+  {
+   "id": "F32",
+   "frame": "foundational",
+   "pair": 32,
+   "stem": "Left to my own devices, my days tend to be:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Driven by quick decisions about what to tackle next."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Shaped by who I get to see and talk with."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Consistent and familiar from one day to the next."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Organized around a schedule I set ahead of time."
+    }
+   ],
+   "order": "IDSC",
+   "master_number": 57
+  },
+  {
+   "id": "E22",
+   "frame": "environmental",
+   "pair": 22,
+   "stem": "When a workplace policy seems unhelpful, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Say so and make the case for changing it."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Talk with colleagues and develop alternatives together."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Work within it to keep things running smoothly."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Follow it and learn the reasoning behind it."
+    }
+   ],
+   "order": "SICD",
+   "master_number": 58
+  },
+  {
+   "id": "E26",
+   "frame": "environmental",
+   "pair": 26,
+   "stem": "When an error turns up in my work these days, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Correct it quickly and keep the goal in sight."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Explain it in a way that keeps people confident in the work."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Make sure the people affected are taken care of."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Track down exactly what went wrong and fix it properly."
+    }
+   ],
+   "order": "DISC",
+   "master_number": 59
+  },
+  {
+   "id": "F14",
+   "frame": "foundational",
+   "pair": 14,
+   "stem": "When time is short and the choice is mine, I prefer to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Make a quick decision and act on it."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Rally people with some energy so we get it done together."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Stick with the approach I already know works."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Set priorities and work through them in order."
+    }
+   ],
+   "order": "DCIS",
+   "master_number": 60
+  },
+  {
+   "id": "E38",
+   "frame": "environmental",
+   "pair": 38,
+   "stem": "In my current role, I count a project as successful when:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "The objective was met despite the obstacles."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "People combined their ideas into something better."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Everyone involved felt looked after."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "The work is accurate and stands up to review."
+    }
+   ],
+   "order": "DISC",
+   "master_number": 61
+  },
+  {
+   "id": "F17",
+   "frame": "foundational",
+   "pair": 17,
+   "stem": "When I start a task of my own choosing, I tend to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Settle on an approach and begin immediately."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Look for someone to do it with."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Start the way I usually do and build from there."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Outline the steps before I begin."
+    }
+   ],
+   "order": "ICSD",
+   "master_number": 62
+  },
+  {
+   "id": "F06",
+   "frame": "foundational",
+   "pair": 6,
+   "stem": "When a friend asks for help with a project, I'm inclined to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Focus on getting it finished and clearing what stands in the way."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Brainstorm with them until fresh ideas start to flow."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Ask what they need most and fit myself around that."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Check the details closely so the result is done right."
+    }
+   ],
+   "order": "CSID",
+   "master_number": 63
+  },
+  {
+   "id": "F24",
+   "frame": "foundational",
+   "pair": 24,
+   "stem": "When a puzzle or problem has me stuck, I naturally:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Keep going at it until I break through."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Talk it through with someone to shake loose new angles."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Stay patient and work at it bit by bit."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Break it into parts and test each one logically."
+    }
+   ],
+   "order": "DSIC",
+   "master_number": 64
+  },
+  {
+   "id": "E09",
+   "frame": "environmental",
+   "pair": 9,
+   "stem": "When I complete a piece of work in my current job, I typically:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Note the outcome and turn straight to the next objective."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Connect with the team and mark the moment together."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Check that it met the needs of the people relying on it."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Proof it one more time for errors."
+    }
+   ],
+   "order": "SCID",
+   "master_number": 65
+  },
+  {
+   "id": "E02",
+   "frame": "environmental",
+   "pair": 2,
+   "stem": "When I disagree with a colleague in my current workplace, I typically:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "State my position firmly and challenge theirs."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Use enthusiasm and persuasion to bring them around."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Hear them out and protect the working relationship."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Check the facts carefully before I answer."
+    }
+   ],
+   "order": "SDCI",
+   "master_number": 66
+  },
+  {
+   "id": "F40",
+   "frame": "foundational",
+   "pair": 40,
+   "stem": "When a decision of mine will affect other people, my natural approach is to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Decide promptly so that no one is left waiting."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Sell people on the direction I think is best."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Take time to hear everyone before anything is settled."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Go through the information thoroughly first."
+    }
+   ],
+   "order": "DICS",
+   "master_number": 67
+  },
+  {
+   "id": "E35",
+   "frame": "environmental",
+   "pair": 35,
+   "stem": "When two people at work need different things from me at once, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Decide quickly who comes first and let them know."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Bring them together to work out a shared answer."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Do my best to accommodate both of them."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Follow an established rule for setting priorities."
+    }
+   ],
+   "order": "ICDS",
+   "master_number": 68
+  },
+  {
+   "id": "F37",
+   "frame": "foundational",
+   "pair": 37,
+   "stem": "When a lot is coming at me at once, I naturally:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Make rapid decisions to cut through it."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Reach out and talk with the people around me."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Look after what others need from me first."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Slow down and work through each item with care."
+    }
+   ],
+   "order": "SCID",
+   "master_number": 69
+  },
+  {
+   "id": "E39",
+   "frame": "environmental",
+   "pair": 39,
+   "stem": "When my team has to agree on how we work, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Put my position forward and defend it."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Get everyone involved in the conversation."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Favor keeping the practices people are used to."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Propose clear guidelines for everyone to follow."
+    }
+   ],
+   "order": "IDSC",
+   "master_number": 70
+  },
+  {
+   "id": "F05",
+   "frame": "foundational",
+   "pair": 5,
+   "stem": "When something in my life is about to change, I prefer to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Decide fast how to handle it and get on with it."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Talk up the upside and bring others along with me."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Ease into it gradually and keep what already works."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Lay out a clear plan for the transition first."
+    }
+   ],
+   "order": "DICS",
+   "master_number": 71
+  },
+  {
+   "id": "E13",
+   "frame": "environmental",
+   "pair": 13,
+   "stem": "When my job requires me to learn a new system or skill, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Start using it right away and figure it out as I go."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Learn it with coworkers and swap tips."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Work it into my routine a little at a time."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Study the documentation and the logic first."
+    }
+   ],
+   "order": "CDIS",
+   "master_number": 72
+  },
+  {
+   "id": "E30",
+   "frame": "environmental",
+   "pair": 30,
+   "stem": "When several tasks compete for my attention at work, I usually go first to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "The one with the biggest payoff."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "The one that involves working with people."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "The one that is part of my regular duties."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "The one that is next on the plan."
+    }
+   ],
+   "order": "DCSI",
+   "master_number": 73
+  },
+  {
+   "id": "F23",
+   "frame": "foundational",
+   "pair": 23,
+   "stem": "The pace that feels most natural to me is:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Fast: decide, act, and move to the next thing."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Lively: lots of people and plenty going on."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Even: regular progress with time to hear others."
+    },
+    {
+     "letter": "C",
+     "domain": "C2",
+     "text": "Exacting: enough time to get things just right."
+    }
+   ],
+   "order": "IDSC",
+   "master_number": 74
+  },
+  {
+   "id": "F01",
+   "frame": "foundational",
+   "pair": 1,
+   "stem": "When a choice is completely up to me, I tend to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Make the call quickly so I can move ahead."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Talk it over with people and let the conversation spark options."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Take my time and hear out everyone it touches."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Gather the facts and weigh them before I commit."
+    }
+   ],
+   "order": "SICD",
+   "master_number": 75
+  },
+  {
+   "id": "E20",
+   "frame": "environmental",
+   "pair": 20,
+   "stem": "When my job presents a risky opportunity, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Decide quickly whether to take it."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Champion the possibilities to others."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Prefer the course that keeps things stable."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Examine the risks and likely results first."
+    }
+   ],
+   "order": "CSID",
+   "master_number": 76
+  },
+  {
+   "id": "E33",
+   "frame": "environmental",
+   "pair": 33,
+   "stem": "When I need something from a colleague these days, I usually:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Ask directly and hold my ground."
+    },
+    {
+     "letter": "I",
+     "domain": "I2",
+     "text": "Present it so that they will want to say yes."
+    },
+    {
+     "letter": "S",
+     "domain": "S1",
+     "text": "Look for an approach that works for them too."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Give a logical case built on facts."
+    }
+   ],
+   "order": "SDCI",
+   "master_number": 77
+  },
+  {
+   "id": "F27",
+   "frame": "foundational",
+   "pair": 27,
+   "stem": "When a situation is unclear and no one is directing me, I prefer to:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D1",
+     "text": "Choose a course and commit to it."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Get people together and explore it out loud."
+    },
+    {
+     "letter": "S",
+     "domain": "S2",
+     "text": "Hold to what is familiar until things settle."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Create some structure by defining the steps and their order."
+    }
+   ],
+   "order": "CSDI",
+   "master_number": 78
+  },
+  {
+   "id": "E10",
+   "frame": "environmental",
+   "pair": 10,
+   "stem": "In meetings at my current workplace, I am usually the one who:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D2",
+     "text": "Takes a clear position and pushes back when I disagree."
+    },
+    {
+     "letter": "I",
+     "domain": "I1",
+     "text": "Draws people into the discussion and keeps the energy up."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Listens carefully and helps the group reach agreement."
+    },
+    {
+     "letter": "C",
+     "domain": "C3",
+     "text": "Keeps us on the agenda and following the process."
+    }
+   ],
+   "order": "ISDC",
+   "master_number": 79
+  },
+  {
+   "id": "E24",
+   "frame": "environmental",
+   "pair": 24,
+   "stem": "When a work problem has no obvious answer, I typically:",
+   "options": [
+    {
+     "letter": "D",
+     "domain": "D3",
+     "text": "Keep pushing until I get a result."
+    },
+    {
+     "letter": "I",
+     "domain": "I3",
+     "text": "Talk it through with others to find new angles."
+    },
+    {
+     "letter": "S",
+     "domain": "S3",
+     "text": "Work at it patiently, one step at a time."
+    },
+    {
+     "letter": "C",
+     "domain": "C1",
+     "text": "Break it down and reason through each part."
+    }
+   ],
+   "order": "ISCD",
+   "master_number": 80
+  }
+ ]
+}

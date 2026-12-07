@@ -1,0 +1,41 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "elephant-in-mind",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // The website's pages, styles, fonts and logo
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
+    "not_found_handling": "404-page"
+  },
+
+  // The web address
+  "routes": [
+    { "pattern": "elephantinmind.com", "custom_domain": true },
+    { "pattern": "www.elephantinmind.com", "custom_domain": true }
+  ],
+
+  // Small settings store: participant password, administrator email, question edits
+  "kv_namespaces": [{ "binding": "STORE" }],
+
+  // Headless browser that turns each report into a PDF
+  "browser": { "binding": "BROWSER" },
+
+  // Email sending
+  "send_email": [{ "name": "EMAIL" }],
+
+  "vars": {
+    "FROM_EMAIL": "reports@elephantinmind.com",
+    "FROM_NAME": "Elephant in Mind",
+    "DEFAULT_ADMIN_EMAIL": "disc.assessment.report@gmail.com",
+    "REPORT_TIMEZONE": "America/New_York"
+  },
+
+  "observability": { "enabled": true }
+
+  // One secret is set in the Cloudflare dashboard, never in this file: ADMIN_PASSWORD
+}
