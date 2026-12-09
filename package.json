@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "build:assets": "node tools/build-assets.mjs",
-    "test": "node test/run.mjs && node test/eidi.mjs",
+    "test": "node test/run.mjs && node test/eidi.mjs && node test/pcni.mjs",
     "deploy": "wrangler deploy"
   },
   "dependencies": {

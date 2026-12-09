@@ -1,0 +1,296 @@
+{
+  "assessmentName": "Professional Conflict Navigation Inventory",
+  "shortName": "PCNI",
+  "version": "Draft 1, 2026-12-09",
+  "scenarioQuestion": "What is your most appropriate initial response?",
+  "responses": [
+    "Never",
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost Always"
+  ],
+  "labels": [
+    {
+      "min": 85,
+      "range": "85 to 100",
+      "nav": "Established Strength",
+      "use": "Very frequent use"
+    },
+    {
+      "min": 70,
+      "range": "70 to under 85",
+      "nav": "Demonstrated Strength",
+      "use": "Frequent use"
+    },
+    {
+      "min": 50,
+      "range": "50 to under 70",
+      "nav": "Developing Competency",
+      "use": "Moderate use"
+    },
+    {
+      "min": 25,
+      "range": "25 to under 50",
+      "nav": "Growth Opportunity",
+      "use": "Occasional use"
+    },
+    {
+      "min": 0,
+      "range": "0 to under 25",
+      "nav": "Priority Development Area",
+      "use": "Infrequent use"
+    }
+  ],
+  "parts": [
+    {
+      "n": 1,
+      "title": "Everyday disagreements",
+      "kind": "scale",
+      "perPage": [
+        8,
+        7
+      ],
+      "instruction": "Think about the past six months. In everyday disagreements at work, where people stayed calm, how often was each statement true of you?"
+    },
+    {
+      "n": 2,
+      "title": "Heated disagreements",
+      "kind": "scale",
+      "perPage": [
+        8,
+        7
+      ],
+      "instruction": "Now think about disagreements at work that became heated: at least one person was clearly upset, or the conversation had become tense. The statements are the same as in Part 1 on purpose. How often was each statement true of you in those moments? If none of your disagreements became heated in the past six months, think of the most recent ones that did. If you cannot recall any, choose Not Applicable."
+    },
+    {
+      "n": 3,
+      "title": "Navigating disagreements",
+      "kind": "scale",
+      "perPage": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "instruction": "Think about disagreements at work over the past six months. How often was each statement true of you?"
+    },
+    {
+      "n": 4,
+      "title": "Scenarios",
+      "kind": "scenario",
+      "perPage": [
+        5,
+        5
+      ],
+      "instruction": "Each scenario describes a disagreement at work. Choose the response you think is the most appropriate first step. Every scenario needs an answer."
+    }
+  ],
+  "approaches": [
+    {
+      "id": "CA01",
+      "name": "Holding Firm",
+      "familiar": "Competing",
+      "def": "Prioritizing a particular outcome, position, responsibility or boundary."
+    },
+    {
+      "id": "CA02",
+      "name": "Stepping Back",
+      "familiar": "Avoiding",
+      "def": "Delaying, limiting or withdrawing from engagement."
+    },
+    {
+      "id": "CA03",
+      "name": "Making Room",
+      "familiar": "Accommodating",
+      "def": "Adjusting preferences to support another’s needs or preserve a relationship."
+    },
+    {
+      "id": "CA04",
+      "name": "Meeting Halfway",
+      "familiar": "Compromising",
+      "def": "Seeking agreement through reciprocal adjustments or concessions."
+    },
+    {
+      "id": "CA05",
+      "name": "Solving Together",
+      "familiar": "Collaborating",
+      "def": "Exploring underlying interests to address important needs of multiple parties."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "AW",
+      "name": "Conflict Awareness",
+      "subs": [
+        {
+          "id": "AW01",
+          "name": "Issue Recognition",
+          "def": "Identifying emerging disagreements and underlying causes."
+        },
+        {
+          "id": "AW02",
+          "name": "Self-Insight",
+          "def": "Recognizing personal assumptions, triggers and contributions."
+        },
+        {
+          "id": "AW03",
+          "name": "Perspective Awareness",
+          "def": "Recognizing different interests, experiences and interpretations."
+        }
+      ]
+    },
+    {
+      "id": "ER",
+      "name": "Emotional Regulation",
+      "subs": [
+        {
+          "id": "ER01",
+          "name": "Response Control",
+          "def": "Intentionally managing behavioral reactions."
+        },
+        {
+          "id": "ER02",
+          "name": "Pressure Management",
+          "def": "Maintaining effective engagement under pressure."
+        },
+        {
+          "id": "ER03",
+          "name": "De-escalation",
+          "def": "Adjusting behavior to reduce unnecessary tension."
+        }
+      ]
+    },
+    {
+      "id": "CD",
+      "name": "Constructive Dialogue",
+      "subs": [
+        {
+          "id": "CD01",
+          "name": "Active Understanding",
+          "def": "Seeking clarification and accurately understanding perspectives."
+        },
+        {
+          "id": "CD02",
+          "name": "Assertive Expression",
+          "def": "Communicating needs, concerns, expectations and boundaries respectfully."
+        },
+        {
+          "id": "CD03",
+          "name": "Dialogue Safety",
+          "def": "Supporting conditions for disagreement without unnecessary interpersonal risk."
+        }
+      ]
+    },
+    {
+      "id": "SD",
+      "name": "Solution Development",
+      "subs": [
+        {
+          "id": "SD01",
+          "name": "Interest Identification",
+          "def": "Distinguishing underlying needs from stated positions."
+        },
+        {
+          "id": "SD02",
+          "name": "Option Generation",
+          "def": "Developing multiple possible responses."
+        },
+        {
+          "id": "SD03",
+          "name": "Decision Evaluation",
+          "def": "Considering feasibility, fairness, consequences and priorities."
+        }
+      ]
+    },
+    {
+      "id": "RS",
+      "name": "Resolution Stewardship",
+      "subs": [
+        {
+          "id": "RS01",
+          "name": "Agreement Clarity",
+          "def": "Establishing shared understanding of decisions and responsibilities."
+        },
+        {
+          "id": "RS02",
+          "name": "Accountability",
+          "def": "Following through and addressing unresolved concerns."
+        },
+        {
+          "id": "RS03",
+          "name": "Relationship Repair",
+          "def": "Taking appropriate steps to restore trust and constructive relationships."
+        }
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "SJ01",
+      "name": "Urgency"
+    },
+    {
+      "id": "SJ02",
+      "name": "Relationship"
+    },
+    {
+      "id": "SJ03",
+      "name": "Complexity"
+    },
+    {
+      "id": "SJ04",
+      "name": "Power and Safety"
+    },
+    {
+      "id": "SJ05",
+      "name": "Long-Term Impact"
+    }
+  ],
+  "patterns": [
+    [
+      "approach",
+      "CA03",
+      "sub",
+      "CD02"
+    ],
+    [
+      "approach",
+      "CA01",
+      "sub",
+      "CD01"
+    ],
+    [
+      "approach",
+      "CA02",
+      "sub",
+      "AW01"
+    ],
+    [
+      "approach",
+      "CA05",
+      "dim",
+      "SJ01"
+    ],
+    [
+      "approach",
+      "CA04",
+      "sub",
+      "SD01"
+    ],
+    [
+      "comp",
+      "SD",
+      "sub",
+      "RS02"
+    ],
+    [
+      "sj",
+      "",
+      "nav",
+      ""
+    ]
+  ]
+}

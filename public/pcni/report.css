@@ -1,0 +1,80 @@
+/* PCNI report styles. Loaded after /disc/report.css, which holds the shared palette, masthead and tables.
+   Used on screen and, through src/generated/pcni_assets.js, in the PDF. After changing this file run: npm run build:assets */
+.pcni h2 { margin-top: 16pt; }
+.pcni h2.page-break { margin-top: 0; }
+.pcni .lead { font-size: 10pt; }
+.pcni .mast .logo { border-radius: 50%; background: #fff; }
+.pcni .keep, .pcni .bars { break-inside: avoid; }
+.pcni .bars { margin-top: 12pt; }
+.pcni .after { margin-top: 8pt; }
+.pcni .gh { margin-top: 12pt; }
+
+.pcni .tiles3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10pt; margin-top: 8pt; }
+.pcni .tiles3 .tile .big, .pcni .sjh .tile .big { font-size: 24pt; }
+.pcni .crow, .pcni .axis2 { display: grid; grid-template-columns: 118pt 1fr 34pt 122pt; gap: 8pt; align-items: center; }
+.pcni .crow { margin: 5pt 0; }
+.pcni .crow .nm { font-weight: 600; }
+.pcni .crow .sc { font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+.pcni .crow .lb { font-size: 8.3pt; color: var(--mute); }
+.pcni .track { position: relative; height: 11pt; background: var(--track); }
+.pcni .track .fill { height: 100%; background: var(--green); }
+.pcni .track i { position: absolute; top: -2pt; bottom: -2pt; border-left: 1pt dashed #7d857f; }
+.pcni .axis2 { font-size: 6.8pt; color: var(--mute); }
+.pcni .axis2 div { position: relative; height: 9pt; }
+.pcni .axis2 span { position: absolute; transform: translateX(-50%); }
+.pcni .axis2 span.end { left: 100%; transform: translateX(-100%); }
+/* markers for the everyday (circle) and heated (diamond) scores on an approach bar */
+.pcni .mk { position: absolute; top: 2pt; width: 7pt; height: 7pt; transform: translateX(-50%); box-sizing: border-box; }
+.pcni .mk.e { border-radius: 50%; background: #fff; border: 1.4pt solid var(--ink); }
+.pcni .mk.h { background: var(--ink); transform: translateX(-50%) rotate(45deg); border: 1pt solid #fff; }
+.pcni .mk.k { position: static; display: inline-block; transform: none; vertical-align: -1pt; margin: 0 3pt 0 8pt; }
+.pcni .mk.h.k { transform: rotate(45deg); }
+.pcni .keyline .mk.k:first-child { margin-left: 0; }
+.pcni .leg { font-size: 7.6pt; margin-top: 8pt; }
+.pcni .leg th { width: 118pt; font-size: 7.6pt; border-bottom: 0.6pt solid var(--rule); }
+.pcni .leg td { font-size: 7.6pt; }
+
+.pcni .tb { display: grid; grid-template-columns: 1fr 1fr; gap: 18pt; margin-top: 12pt; break-inside: avoid; }
+.pcni .tb ol { padding-left: 15pt; }
+.pcni .tb li { margin: 3pt 0; }
+
+.pcni .chead { display: flex; align-items: baseline; justify-content: space-between; gap: 10pt; background: var(--ink); color: #fff; padding: 6pt 11pt; border-left: 5pt solid var(--green-2); margin-top: 16pt; break-after: avoid; }
+.pcni .chead .nm { font-size: 13pt; font-weight: 700; }
+.pcni .chead .sv { font-weight: 600; font-size: 9.6pt; white-space: nowrap; }
+.pcni .cint { margin-top: 5pt; }
+.pcni .sub2 { border-top: 1pt solid var(--rule); padding-top: 7pt; margin-top: 9pt; break-inside: avoid; }
+.pcni .sub2 .hd { display: grid; grid-template-columns: 1fr 120pt 34pt; gap: 8pt; align-items: center; }
+.pcni .sub2 .hd b { font-size: 10.4pt; }
+.pcni .sub2 .hd .sc { font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+.pcni .sub2 .lab { font-size: 7.4pt; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; color: var(--green); margin: 1pt 0 3pt; }
+.pcni .strength { border-left: 3pt solid var(--green); padding: 3pt 9pt; background: #f6faf7; }
+.pcni .vw { font-size: 9pt; color: #333; }
+.pcni .heat { border-left: 3pt solid var(--ink); padding: 2pt 9pt; background: #f4f5f4; }
+
+.pcni .sjh { display: grid; grid-template-columns: 150pt 1fr; gap: 16pt; align-items: start; margin: 6pt 0 8pt; }
+.pcni .sf { border-top: 1pt solid var(--rule); padding-top: 5pt; margin-top: 7pt; break-inside: avoid; }
+.pcni .sf h4 { font-size: 10.4pt; margin: 0 0 1pt; }
+.pcni .sf p { margin: 0 0 3pt; }
+
+.pcni .pl { border: 1pt solid var(--rule); border-top: 3pt solid var(--green); padding: 7pt 10pt 8pt; margin: 9pt 0; break-inside: avoid; }
+.pcni .plh { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; margin-bottom: 4pt; }
+.pcni .plh b { font-size: 11pt; }
+.pcni .plh span { font-size: 9pt; color: var(--mute); white-space: nowrap; }
+.pcni .plg { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16pt; align-items: start; }
+.pcni .plg.even { grid-template-columns: 1fr 1fr; }
+.pcni .plg h4, .pcni .mv h4 { font-size: 7.4pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mute); margin: 5pt 0 2pt; font-weight: 700; }
+.pcni .plg h4:first-child { margin-top: 0; }
+.pcni .plg ol, .pcni .plg ul { margin: 0 0 2pt; padding-left: 14pt; }
+.pcni .plg li { margin: 1.5pt 0; }
+.pcni table.stg { width: 100%; border-collapse: collapse; }
+.pcni .stg td { border-bottom: 0.6pt solid var(--rule); padding: 3.2pt 8pt 3.2pt 0; vertical-align: top; }
+.pcni .stg td:first-child { font-weight: 600; white-space: nowrap; width: 70pt; }
+
+.pcni .mv { border: 1pt solid var(--rule); border-left: 4pt solid var(--green); padding: 7pt 10pt 8pt; margin: 9pt 0; break-inside: avoid; }
+.pcni .mvh { display: flex; flex-wrap: wrap; gap: 4pt 9pt; align-items: baseline; margin-bottom: 4pt; }
+.pcni .mvh b { font-size: 11.5pt; }
+.pcni .shb { flex: none; white-space: nowrap; align-self: center; background: var(--green); color: #fff; font-size: 7pt; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 2pt 6pt; border-radius: 2pt; }
+.pcni .cm { margin-top: 9pt; break-inside: avoid; }
+.pcni .cm td { vertical-align: top; }
+.pcni .note2 { border: 1pt solid var(--rule); border-left: 3pt solid var(--green); padding: 6pt 10pt; margin: 8pt 0; background: #fafcfb; break-inside: avoid; }
+.pcni .fine { font-size: 8pt; color: var(--mute); margin-top: 14pt; }

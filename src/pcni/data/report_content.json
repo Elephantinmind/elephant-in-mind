@@ -1,0 +1,840 @@
+{
+ "opening": {
+  "definition": "Conflict navigation is the intentional process of recognizing, interpreting, and responding to differences in perspectives, needs, priorities, expectations, or interests while considering personal objectives, interpersonal relationships, and situational demands.",
+  "showsLead": "This report describes three things, based on your own answers:",
+  "shows": [
+   {
+    "label": "Your approaches",
+    "text": "what you tend to do in a disagreement, in everyday moments and in heated ones."
+   },
+   {
+    "label": "Your navigation skills",
+    "text": "how you manage a disagreement from the first sign of it to the follow-up afterward."
+   },
+   {
+    "label": "Your situational judgment",
+    "text": "how you read what a particular situation calls for."
+   }
+  ],
+  "noWrong": [
+   "No approach to conflict is wrong or bad. Each of the five is valuable in some situations and unhelpful in others. Knowing when to use each one, and adapting your approach to the situation in front of you, takes practice. That practice is how you build a healthy relationship with conflict.",
+   "Your approach scores show how often you use each approach. They do not show how well you use it, and a high or low score is neither good nor bad."
+  ],
+  "five": [
+   {
+    "name": "Holding Firm",
+    "what": "Prioritizing a particular outcome, position, responsibility or boundary",
+    "valuable": "The matter is urgent, or safety, ethics or a standard that cannot bend is at stake",
+    "overused": "Disagreements escalate, others stop taking part and trust wears down"
+   },
+   {
+    "name": "Stepping Back",
+    "what": "Delaying, limiting or withdrawing from engagement",
+    "valuable": "The issue is minor, the moment is unsafe, or you need information or time to recover",
+    "overused": "Issues stay unresolved, frustration builds and decisions are delayed"
+   },
+   {
+    "name": "Making Room",
+    "what": "Adjusting preferences to support another’s needs or preserve a relationship",
+    "valuable": "The issue matters more to the other person, or you have made a mistake",
+    "overused": "Your own needs go unmet, resentment grows and the relationship becomes one-sided"
+   },
+   {
+    "name": "Meeting Halfway",
+    "what": "Seeking agreement through reciprocal adjustments or concessions",
+    "valuable": "Time is short and a partly satisfying result is acceptable to everyone",
+    "overused": "Solutions stay shallow, real interests are missed and you give up more than you needed to"
+   },
+   {
+    "name": "Solving Together",
+    "what": "Exploring underlying interests to address important needs of multiple parties",
+    "valuable": "The issue is complex, people depend on each other and the relationship is long-term",
+    "overused": "It takes more time than the issue deserves and expects cooperation that may not come"
+   }
+  ],
+  "compIntro": "Your approaches describe what you tend to do in a disagreement. The five navigation competencies describe the skills you bring to it, whichever approach you use. They are scored separately because each is a skill you can practice, and each is made up of three subcompetencies.",
+  "comps": [
+   {
+    "name": "Conflict Awareness",
+    "what": "Noticing a disagreement early and understanding it: the issue, your own part and the other person’s view.",
+    "subs": "Issue Recognition, Self-Insight, Perspective Awareness"
+   },
+   {
+    "name": "Emotional Regulation",
+    "what": "Managing your own reactions and the tension in the room, so the conversation stays useful.",
+    "subs": "Response Control, Pressure Management, De-escalation"
+   },
+   {
+    "name": "Constructive Dialogue",
+    "what": "Understanding the other person, saying what you need, and keeping it safe to disagree.",
+    "subs": "Active Understanding, Assertive Expression, Dialogue Safety"
+   },
+   {
+    "name": "Solution Development",
+    "what": "Finding the needs behind positions, generating options and weighing them before you agree.",
+    "subs": "Interest Identification, Option Generation, Decision Evaluation"
+   },
+   {
+    "name": "Resolution Stewardship",
+    "what": "Following up after a disagreement: clear agreements, follow-through and repair.",
+    "subs": "Agreement Clarity, Accountability, Relationship Repair"
+   }
+  ]
+ },
+ "approach": {
+  "CA01": {
+   "interp": [
+    "Your responses indicate that you hold your position in most disagreements. This gives others a clear view of where you stand, and it is worth checking whether every issue needs that much firmness.",
+    "Your responses indicate that you hold your position in many disagreements. You are likely comfortable protecting standards and boundaries, and may want to notice the times when easing up would cost you little.",
+    "Your responses indicate that you hold your position in some disagreements and not in others. This suggests you choose when to stand firm, and it is useful to notice what guides that choice.",
+    "Your responses indicate that you hold your position in a few disagreements. You may save firmness for what matters most, or you may find it uncomfortable; consider which is true for you.",
+    "Your responses indicate that you seldom hold your position when others push back. That is not a weakness in itself, and it is worth asking whether an important standard or boundary of yours has gone unprotected."
+   ],
+   "more": "When a disagreement heats up, you report holding your position more than in calm ones. Notice whether the firmness comes from the issue or from the heat of the moment.",
+   "same": "You report holding your position about as much in heated disagreements as in calm ones.",
+   "less": "When a disagreement heats up, you report holding your position less than in calm ones. Notice whether you give ground on things that still matter to you."
+  },
+  "CA02": {
+   "interp": [
+    "Your responses indicate that you step back from most disagreements. This can keep small issues small, and it is worth checking whether any issue you care about has been left unsettled.",
+    "Your responses indicate that you step back from many disagreements. You may be good at letting minor matters go, and may want to notice which ones keep coming back.",
+    "Your responses indicate that you step back from some disagreements and engage in others. This suggests you weigh whether an issue is worth the time, and it is useful to notice what tips the balance.",
+    "Your responses indicate that you step back from a few disagreements. You tend to deal with issues as they arise, and may find it useful to let a low-stakes one rest now and then.",
+    "Your responses indicate that you seldom step back from a disagreement. Facing issues promptly has value, and it is worth asking whether a pause would sometimes bring better information or a calmer conversation."
+   ],
+   "more": "When a disagreement heats up, you report stepping back more than in calm ones. A pause can help, so notice whether you return to the issue afterward.",
+   "same": "You report stepping back about as much in heated disagreements as in calm ones.",
+   "less": "When a disagreement heats up, you report stepping back less than in calm ones. Notice whether staying in the conversation is helping or keeping the tension high."
+  },
+  "CA03": {
+   "interp": [
+    "Your responses indicate that you make room for the other person’s wishes in most disagreements. People likely find you generous to work with, and it is worth checking whether your own needs are being met.",
+    "Your responses indicate that you make room for the other person’s wishes in many disagreements. This supports good working relationships, and you may want to notice when you agree to something you later regret.",
+    "Your responses indicate that you make room for the other person in some disagreements and not in others. This suggests you consider how much the issue matters to each of you, and it is useful to notice how you decide.",
+    "Your responses indicate that you make room for the other person’s wishes in a few disagreements. You tend to keep your own preferences in view, and may find that giving way on a small matter builds goodwill.",
+    "Your responses indicate that you seldom set your own preference aside. Knowing what you want is useful, and it is worth asking whether some issues matter more to the other person than they do to you."
+   ],
+   "more": "When a disagreement heats up, you report giving way more than in calm ones. Notice whether you agree in order to end the tension.",
+   "same": "You report giving way about as much in heated disagreements as in calm ones.",
+   "less": "When a disagreement heats up, you report giving way less than in calm ones. Notice whether tension makes it harder to hear what matters to the other person."
+  },
+  "CA04": {
+   "interp": [
+    "Your responses indicate that you look for a middle position in most disagreements. This keeps things moving and feels fair to many people, and it is worth checking whether a trade sometimes takes the place of a better answer.",
+    "Your responses indicate that you look for a middle position in many disagreements. You are likely practical about reaching agreement, and may want to notice when you give up something you did not need to.",
+    "Your responses indicate that you look for a middle position in some disagreements and not in others. This suggests you use trade-offs when they fit, and it is useful to notice which situations call for them.",
+    "Your responses indicate that you look for a middle position in a few disagreements. You may prefer a full answer to a partial one, and may find a quick trade useful when time is short.",
+    "Your responses indicate that you seldom settle a disagreement by trading. That can protect what matters to you, and it is worth asking whether a partial agreement would sometimes serve everyone well enough."
+   ],
+   "more": "When a disagreement heats up, you report looking for a trade more than in calm ones. Notice whether a quick trade closes the issue or only the argument.",
+   "same": "You report looking for a middle position about as much in heated disagreements as in calm ones.",
+   "less": "When a disagreement heats up, you report looking for a trade less than in calm ones. Notice whether tension makes a reasonable middle position harder to accept."
+  },
+  "CA05": {
+   "interp": [
+    "Your responses indicate that you work through needs with the other person in most disagreements. This often produces solutions that last, and it is worth checking whether every issue deserves that much time.",
+    "Your responses indicate that you work through needs with the other person in many disagreements. You likely help people feel heard, and may want to notice when a quicker approach would do.",
+    "Your responses indicate that you work through needs with the other person in some disagreements and not in others. This suggests you save the effort for issues that warrant it, and it is useful to notice how you choose.",
+    "Your responses indicate that you work through needs with the other person in a few disagreements. You may favor quicker routes to a decision, and may find the extra time worthwhile on a complex issue.",
+    "Your responses indicate that you seldom explore needs with the other person. Quick decisions have their place, and it is worth asking whether a complex or recurring issue would benefit from a fuller conversation."
+   ],
+   "more": "When a disagreement heats up, you report exploring needs together more than in calm ones. This can lower the heat, so notice whether the other person is ready for that conversation.",
+   "same": "You report exploring needs together about as much in heated disagreements as in calm ones.",
+   "less": "When a disagreement heats up, you report exploring needs together less than in calm ones. Exploring needs takes patience, and a short break can make it possible again."
+  }
+ },
+ "coaching": {
+  "intro": [
+   "No approach to conflict is wrong or bad. Each one is valuable in some situations and unhelpful in others. The skill lies in knowing which approach a situation calls for and being able to use it, including the ones that come less naturally to you. That takes practice, and it is how you build a healthy relationship with conflict.",
+   "Each approach has a counter-move: what to do when your usual approach does not fit the situation. All five are below. Begin with the ones marked \"Start here\", which match the approaches you use most.",
+   "None of these moves replaces your organization's formal channels for harassment, discrimination or other misconduct, and none asks you to stay in a situation that is unsafe."
+  ],
+  "moves": [
+   {
+    "name": "Loosen Your Hold",
+    "approach": "CA01",
+    "lead": "For moments when Holding Firm does not fit.",
+    "when": [
+     "The issue matters more to the other person than it does to you.",
+     "You may be wrong, or you are missing information.",
+     "The relationship, or people's willingness to speak up, matters more than winning this point."
+    ],
+    "how": [
+     "Before you respond, sort what you must protect from what is only a preference.",
+     "Ask one question, and listen to the whole answer before you restate your view.",
+     "Offer the other person a real choice on anything that is a preference.",
+     "Say so out loud when you change your mind."
+    ],
+    "words": "\"I've been pushing on this. Tell me what I'm missing.\" Or: \"This part matters to me. The rest I can be flexible on.\"",
+    "practice": "In one low-stakes disagreement, let the other person's approach stand and see what happens."
+   },
+   {
+    "name": "Step Forward",
+    "approach": "CA02",
+    "lead": "For moments when Stepping Back does not fit.",
+    "when": [
+     "The issue keeps coming back or is getting worse.",
+     "Your silence could be taken as agreement.",
+     "The issue affects your work, your responsibilities or other people."
+    ],
+    "how": [
+     "Write one sentence that says what the issue is and why it matters.",
+     "Choose a time and a private place, and ask for the conversation.",
+     "Start with what you have observed, then say what you need.",
+     "If the whole issue is too much at once, raise one part of it."
+    ],
+    "words": "\"I'd like to talk about something I've been putting off. When is a good time?\" Or: \"I haven't raised this before, and I should have.\"",
+    "practice": "Raise one small concern within two days of noticing it."
+   },
+   {
+    "name": "Take Room",
+    "approach": "CA03",
+    "lead": "For moments when Making Room does not fit.",
+    "when": [
+     "You keep giving way on something that matters to you.",
+     "You notice resentment after you agree.",
+     "The same person's preference wins every time."
+    ],
+    "how": [
+     "Before the conversation, decide what you need from it.",
+     "State your need in one plain sentence, without apologizing for having it.",
+     "Give your own view before you ask for theirs.",
+     "If you are pressed to agree on the spot, ask for time to think."
+    ],
+    "words": "\"Here is what I need from this.\" Or: \"I've agreed to this before, and it isn't working for me.\" Or: \"Let me think about that and come back to you tomorrow.\"",
+    "practice": "In one conversation, state your preference first."
+   },
+   {
+    "name": "Draw a Line",
+    "approach": "CA04",
+    "lead": "For moments when Meeting Halfway does not fit.",
+    "when": [
+     "Half of the right answer would still be a wrong answer, as with safety, ethics or quality that cannot be traded.",
+     "You are trading away something you will need later.",
+     "A quick split would cover over the real problem."
+    ],
+    "how": [
+     "Sort the issue into what can be traded and what cannot.",
+     "Say clearly what is not open to a trade, and give the reason.",
+     "Offer flexibility on something else, such as timing or method.",
+     "Hold the line calmly if the offer to split comes back."
+    ],
+    "words": "\"I can be flexible on when and how. I can't be flexible on this part.\" Or: \"Splitting the difference won't work here, and this is why.\"",
+    "practice": "Before your next disagreement, write down the one thing you will not trade."
+   },
+   {
+    "name": "Solve Independently",
+    "approach": "CA05",
+    "lead": "For moments when Solving Together does not fit.",
+    "when": [
+     "The decision is yours to make, and involving others would only delay it.",
+     "The matter is urgent or minor.",
+     "The other person is not willing or able to work it through with you."
+    ],
+    "how": [
+     "Ask whose decision this is. If it is yours, make it.",
+     "Gather the input you need by a set time, then decide.",
+     "Tell the people affected what you decided and why.",
+     "Stay open to hearing about it if the decision causes a problem."
+    ],
+    "words": "\"I've heard the views on this, and I'm going to decide by Friday.\" Or: \"This one is mine to settle, so here is what I'm going to do.\"",
+    "practice": "Choose one small decision you would normally talk through, and make it on your own."
+   }
+  ],
+  "short": [
+   {
+    "name": "Loosen Your Hold",
+    "when": "The issue matters more to the other person, or you may be missing something",
+    "first": "Sort what you must protect from what is only a preference",
+    "words": "\"Tell me what I'm missing.\""
+   },
+   {
+    "name": "Step Forward",
+    "when": "The issue keeps coming back, or your silence could be taken as agreement",
+    "first": "Ask for a time to talk, and start with what you have observed",
+    "words": "\"I'd like to talk about something I've been putting off.\""
+   },
+   {
+    "name": "Take Room",
+    "when": "You keep giving way on something that matters to you",
+    "first": "State your need in one plain sentence",
+    "words": "\"Here is what I need from this.\""
+   },
+   {
+    "name": "Draw a Line",
+    "when": "Half of the right answer would still be wrong, or you are trading away something you need",
+    "first": "Say what is not open to a trade, and why",
+    "words": "\"I can be flexible on when and how. I can't be flexible on this part.\""
+   },
+   {
+    "name": "Solve Independently",
+    "when": "The decision is yours, or the matter is urgent or minor",
+    "first": "Decide, then tell the people affected what you decided and why",
+    "words": "\"This one is mine to settle, so here is what I'm going to do.\""
+   }
+  ]
+ },
+ "comp": {
+  "AW": {
+   "blurb": "Conflict Awareness covers what a person notices: the disagreement itself, their own part in it and the other person's view.",
+   "interp": [
+    "Your responses indicate that you consistently notice disagreements early and understand what is driving them, including your own part. This gives you time to choose a response before positions harden.",
+    "Your responses indicate that you read disagreements well in many situations. Looking more closely at your own assumptions and at the other person's view would deepen that.",
+    "Your responses indicate that you notice what is going on in a disagreement in some situations and not in others. A good place to start is asking, early on, what the disagreement is really about.",
+    "Your responses indicate that disagreements are noticed and examined in a few situations. They may be catching you by surprise, so begin by watching for the first signs of one.",
+    "Your responses indicate that the causes of disagreements get little attention at present. Start small: after your next disagreement, write down what it was about and what each person wanted."
+   ]
+  },
+  "ER": {
+   "blurb": "Emotional Regulation covers how a person handles their own reactions and the tension in the room.",
+   "interp": [
+    "Your responses indicate that you consistently manage your reactions and stay effective when a disagreement becomes tense. Others can likely count on you to keep a hard conversation useful.",
+    "Your responses indicate that you manage your reactions in many tense situations. Extending that to the moments that catch you off guard would strengthen it.",
+    "Your responses indicate that you manage your reactions in some tense situations and not in others. A good place to start is a short pause before you reply.",
+    "Your responses indicate that reactions are managed in a few tense situations. Tension may be shaping what you say, so choose one calming habit to practice.",
+    "Your responses indicate that reactions in tense moments get little management at present. Start small: when you feel upset, wait a few seconds before you answer."
+   ]
+  },
+  "CD": {
+   "blurb": "Constructive Dialogue covers the conversation itself: understanding the other person, saying what is needed, and keeping it safe to disagree.",
+   "interp": [
+    "Your responses indicate that you consistently listen to understand, say what you need and make it safe for others to disagree. Conversations with you are likely to stay open and useful.",
+    "Your responses indicate that you keep disagreements open and respectful in many situations. More balance between listening and stating your own needs would strengthen this.",
+    "Your responses indicate that you keep disagreements open and respectful in some situations and not in others. A good place to start is asking one question before stating your view.",
+    "Your responses indicate that open, respectful exchange happens in a few disagreements. People may not be hearing each other, so begin by saying back what you heard.",
+    "Your responses indicate that listening and clear expression get little use in disagreements at present. Start small: in your next disagreement, ask one question and state one need."
+   ]
+  },
+  "SD": {
+   "blurb": "Solution Development covers how an answer is built: finding the needs behind positions, generating options and weighing them.",
+   "interp": [
+    "Your responses indicate that you consistently look for needs, generate options and weigh them before settling. Agreements you help reach are likely to hold.",
+    "Your responses indicate that you develop solutions carefully in many disagreements. Looking past stated positions to what people need would strengthen this.",
+    "Your responses indicate that you develop solutions carefully in some disagreements and not in others. A good place to start is suggesting a second option before choosing.",
+    "Your responses indicate that careful solution-building happens in a few disagreements. The first workable answer may be winning, so pause to ask what each person needs.",
+    "Your responses indicate that solutions get little development at present. Start small: before agreeing, name one other way the issue could be settled."
+   ]
+  },
+  "RS": {
+   "blurb": "Resolution Stewardship covers what happens after a disagreement: clear agreements, follow-through and repair.",
+   "interp": [
+    "Your responses indicate that you consistently see agreements through after a disagreement. Others can likely rely on what was decided with you, and on the working relationship afterward.",
+    "Your responses indicate that you see agreements through in many situations. You have a solid base, and more consistency in confirming and following up would strengthen it.",
+    "Your responses indicate that you see agreements through in some situations and not in others. A good place to start is confirming who will do what before a conversation ends.",
+    "Your responses indicate that agreements are seen through in a few situations. Disagreements may feel settled in the moment and then return, so choose one follow-up habit to begin with.",
+    "Your responses indicate that what happens after a disagreement gets little attention at present. Start small: after your next disagreement, write down what was agreed and check on it a week later."
+   ]
+  }
+ },
+ "sub": {
+  "AW01": {
+   "interp": [
+    "Your responses indicate that you consistently spot disagreements as they emerge and look for their causes. This lets you raise issues while they are still small.",
+    "Your responses indicate that you spot emerging disagreements in many situations. Looking for the cause before you respond, every time, would make this more dependable.",
+    "Your responses indicate that you spot emerging disagreements in some situations. When you sense tension, try naming to yourself what the disagreement is about.",
+    "Your responses indicate that emerging disagreements are spotted in a few situations. Some may be growing before you see them, so check in when a colleague goes quiet or a task stalls.",
+    "Your responses indicate that disagreements are seldom noticed early at present. Begin by asking one question at the end of a meeting: \"Is there anything here we see differently?\""
+   ],
+   "strength": "Keep naming disagreements while they are small, and help others tell a disagreement about the task from one about how people are working together.",
+   "activities": [
+    "When you sense tension, write one sentence on what the disagreement is about.",
+    "Ask whether a disagreement is about the task or about how people are working together.",
+    "At the end of a meeting, ask whether anyone sees the plan differently.",
+    "Look back at a recent disagreement and note the earliest sign of it."
+   ],
+   "plan": [
+    "Each week, note one disagreement you saw coming and one that surprised you.",
+    "When you sense tension, ask a question about it within a day.",
+    "Before you respond to a disagreement, state its cause in one sentence, and check that sentence with someone involved."
+   ]
+  },
+  "AW02": {
+   "interp": [
+    "Your responses indicate that you consistently examine your own assumptions, triggers and part in a disagreement. This makes it easier for others to do the same.",
+    "Your responses indicate that you look at your own part in many disagreements. Doing so while the disagreement is still under way, and not only afterward, would strengthen this.",
+    "Your responses indicate that you look at your own part in some disagreements. Try asking yourself what you are assuming about the other person before you respond.",
+    "Your responses indicate that your own part is examined in a few disagreements. Strong reactions may be steering you, so start by noticing which situations set them off.",
+    "Your responses indicate that your own assumptions and reactions get little attention at present. Begin with one question after a disagreement: \"What did I add to this?\""
+   ],
+   "strength": "Keep checking your assumptions and owning your part, and say them aloud when it helps the other person do the same.",
+   "activities": [
+    "List three situations at work that set off a strong reaction in you.",
+    "Before you respond, write down one thing you are assuming about the other person.",
+    "After a disagreement, name one thing you did that added to it.",
+    "Ask a trusted colleague how you come across when you disagree."
+   ],
+   "plan": [
+    "After each disagreement, write down what you assumed and how you reacted.",
+    "When you notice a strong reaction, pause and name the assumption behind it before you respond.",
+    "In one disagreement, tell the other person an assumption you were making, and ask a colleague what they notice about how you handle disagreement."
+   ]
+  },
+  "AW03": {
+   "interp": [
+    "Your responses indicate that you consistently consider how a disagreement looks from the other person’s position. This helps you respond to what matters to them and not only to what they said.",
+    "Your responses indicate that you consider the other person’s view in many disagreements. Thinking about pressures on them that you cannot see would add to it.",
+    "Your responses indicate that you consider the other person’s view in some disagreements. Before your next one, write down what the other person stands to gain or lose.",
+    "Your responses indicate that the other person’s view is considered in a few disagreements. You may be responding to your own reading of events, so start by asking how they see it.",
+    "Your responses indicate that the other person’s view gets little attention at present. Begin with one question in your next disagreement: \"How does this look from where you sit?\""
+   ],
+   "strength": "Keep considering what the other person sees, needs and stands to lose, and check your reading with them instead of assuming it is right.",
+   "activities": [
+    "Before a difficult conversation, write the other person’s view in two sentences.",
+    "Ask, \"How does this look from your side?\" and listen to the full answer.",
+    "List what the other person could gain or lose from each outcome.",
+    "Consider one pressure the other person may be under that you cannot see."
+   ],
+   "plan": [
+    "After each disagreement, write how the other person would describe it.",
+    "In every disagreement, ask the other person how they see it before giving your view.",
+    "Say the other person’s view back to them in a real disagreement, and ask whether you have it right."
+   ]
+  },
+  "ER01": {
+   "interp": [
+    "Your responses indicate that you consistently choose your response when a disagreement upsets you. This keeps the conversation on the issue.",
+    "Your responses indicate that you choose your response in many upsetting moments. Applying the same care to written messages would extend it.",
+    "Your responses indicate that you choose your response in some upsetting moments. Try pausing for one breath before you reply.",
+    "Your responses indicate that a chosen response happens in a few upsetting moments. First reactions may be speaking for you, so practice waiting before you answer.",
+    "Your responses indicate that responses in upsetting moments are seldom chosen deliberately at present. Begin with one rule: do not send a message while you are upset."
+   ],
+   "strength": "Keep pausing before you reply and choosing your words with care, especially in writing, where tone is easy to misread.",
+   "activities": [
+    "Pause for one full breath before replying when something upsets you.",
+    "Draft a difficult message, then wait an hour before you send it.",
+    "Decide ahead of time on one sentence you can say when you need a moment.",
+    "After a tense exchange, note what you said and what you wish you had said."
+   ],
+   "plan": [
+    "Note each time a reaction came out before you had chosen it.",
+    "Use a pause before every reply in a tense conversation.",
+    "Hold your pause in a harder disagreement, and ask a colleague whether they see a difference."
+   ]
+  },
+  "ER02": {
+   "interp": [
+    "Your responses indicate that you consistently stay focused and involved when a disagreement becomes tense. This steadiness helps others keep working on the issue.",
+    "Your responses indicate that you stay focused under pressure in many situations. Staying with the conversations you would prefer to leave would build on this.",
+    "Your responses indicate that you stay focused under pressure in some situations. When you feel pulled off the issue, say aloud what the issue is.",
+    "Your responses indicate that focus holds under pressure in a few situations. Tension may be pulling you away from the issue or from the conversation, so prepare one point to return to.",
+    "Your responses indicate that pressure takes you off the issue in most tense moments at present. Begin by writing down the one point you need to make before a hard conversation."
+   ],
+   "strength": "Keep returning to the issue when tension rises, and help others do the same by restating what the conversation is for.",
+   "activities": [
+    "Before a hard conversation, write down the one point you need to make.",
+    "When you lose your thread, say, \"Let me come back to the main issue.\"",
+    "Stay in one uncomfortable conversation five minutes longer than you want to, when it is safe to do so.",
+    "Set a time to deal with a disagreement, so that it does not spill into the rest of your work."
+   ],
+   "plan": [
+    "Note what pulls you off the issue when a disagreement becomes tense.",
+    "Bring one written point to every hard conversation, and return to it.",
+    "Stay with a difficult conversation to its end, and ask the other person whether you stayed on the issue."
+   ]
+  },
+  "ER03": {
+   "interp": [
+    "Your responses indicate that you consistently act to lower tension when it is not helping. People likely find hard conversations easier with you in them.",
+    "Your responses indicate that you lower tension in many situations. Acknowledging the other person’s frustration more readily would add to it.",
+    "Your responses indicate that you lower tension in some situations. Try slowing your pace when a conversation speeds up.",
+    "Your responses indicate that tension is lowered in a few situations. Conversations may be heating up without anyone stepping in, so suggest a short break when it happens.",
+    "Your responses indicate that little is done to lower tension at present. Begin with one move: when voices rise, slow down and say what you have heard."
+   ],
+   "strength": "Keep slowing things down and acknowledging frustration when tension is not helping, and suggest a break before a conversation stops being useful.",
+   "activities": [
+    "When a conversation speeds up, slow your own pace.",
+    "Acknowledge the other person’s frustration in one sentence before returning to the issue.",
+    "Suggest a ten-minute break when a discussion stops being useful.",
+    "Leave out one remark that you know would make things worse."
+   ],
+   "plan": [
+    "Note the moment each tense conversation started to heat up.",
+    "At that moment, slow down and acknowledge what the other person is feeling.",
+    "Suggest a break in a heated discussion, and ask afterward whether it helped."
+   ]
+  },
+  "CD01": {
+   "interp": [
+    "Your responses indicate that you consistently check that you have understood the other person. This prevents disagreements that rest on a misunderstanding.",
+    "Your responses indicate that you check your understanding in many disagreements. Saying back what you heard, even when you think you have it, would make this more reliable.",
+    "Your responses indicate that you check your understanding in some disagreements. Try asking one clarifying question before you respond.",
+    "Your responses indicate that understanding is checked in a few disagreements. You may be answering what you expected to hear, so let the other person finish first.",
+    "Your responses indicate that understanding is seldom checked at present. Begin with one habit: say back what you heard and ask, \"Is that right?\""
+   ],
+   "strength": "Keep asking, saying back and letting people finish; it is what allows the rest of the conversation to be about the real issue.",
+   "activities": [
+    "Ask one clarifying question before you give your view.",
+    "Say back what you heard, and ask whether you have it right.",
+    "Let the other person finish, then wait two seconds before you speak.",
+    "Ask for an example when a concern is unclear."
+   ],
+   "plan": [
+    "After each disagreement, note one thing you misunderstood at first.",
+    "Say back what you heard in every disagreement before you respond.",
+    "Ask the other person whether they felt understood, and adjust from what they say."
+   ]
+  },
+  "CD02": {
+   "interp": [
+    "Your responses indicate that you consistently state your concerns, needs and limits clearly and respectfully. Others know where you stand without having to guess.",
+    "Your responses indicate that you state your concerns and needs in many disagreements. Being as clear about your limits as about your concerns would round this out.",
+    "Your responses indicate that you state your concerns and needs in some disagreements. Try preparing one sentence that says what you need.",
+    "Your responses indicate that concerns and needs are stated in a few disagreements. Important points may be going unsaid, so choose one to raise this week.",
+    "Your responses indicate that concerns and needs are seldom stated at present. Begin with one low-stakes request, made in one plain sentence."
+   ],
+   "strength": "Keep stating what you need and where your limits are in plain terms, and keep describing concerns without guessing at motives.",
+   "activities": [
+    "Write one sentence that says what you need, and use it.",
+    "Describe what you observed before you say what you think it means.",
+    "State one limit this month: something you cannot agree to, and why.",
+    "Replace a hint with a direct, respectful request."
+   ],
+   "plan": [
+    "Identify situations where you withheld an important concern.",
+    "Prepare and communicate a clear request or boundary in a manageable disagreement.",
+    "Seek feedback during a more complex disagreement."
+   ]
+  },
+  "CD03": {
+   "interp": [
+    "Your responses indicate that you consistently make it safe for others to disagree with you. People are more likely to bring you problems early.",
+    "Your responses indicate that you make disagreement safe in many situations. Inviting differing views before they are offered would add to it.",
+    "Your responses indicate that you make disagreement safe in some situations. Try thanking the next person who raises a concern with you.",
+    "Your responses indicate that disagreement is made safe in a few situations. People may be holding back, so ask directly for a different view.",
+    "Your responses indicate that little is done at present to make disagreement safe. Begin by responding to the next differing view with a question, not a judgment."
+   ],
+   "strength": "Keep inviting differing views and responding to the view, not the person; it is why people bring you problems while they can still be solved.",
+   "activities": [
+    "Ask, \"What am I missing?\" in your next discussion.",
+    "Thank someone for raising a concern, including one you disagree with.",
+    "Move a sensitive disagreement to a private setting.",
+    "Respond to a differing view with a question before giving your opinion."
+   ],
+   "plan": [
+    "Note how you responded each time someone disagreed with you.",
+    "Invite a differing view in every discussion that leads to a decision.",
+    "Ask a colleague whether people find it easy to disagree with you, and act on one thing they say."
+   ]
+  },
+  "SD01": {
+   "interp": [
+    "Your responses indicate that you consistently look for the needs behind what people ask for. This opens solutions that positions alone would hide.",
+    "Your responses indicate that you look for underlying needs in many disagreements. Working out your own needs as carefully as the other person’s would add to it.",
+    "Your responses indicate that you look for underlying needs in some disagreements. Try asking what the other person hopes to achieve.",
+    "Your responses indicate that underlying needs are explored in a few disagreements. Discussions may be stuck on positions, so ask, \"What would that give you?\"",
+    "Your responses indicate that underlying needs are seldom explored at present. Begin by writing down what you need most before your next disagreement."
+   ],
+   "strength": "Keep asking what sits behind a demand, yours included, and keep pointing out the goals both sides share.",
+   "activities": [
+    "Ask, \"What would that give you?\" when someone states a firm position.",
+    "Before a disagreement, write down what you need most and why.",
+    "Name one goal that you and the other person share.",
+    "Restate a demand as a need, and check whether you have it right."
+   ],
+   "plan": [
+    "After each disagreement, write the position each person took and the need behind it.",
+    "Ask about the other person’s goal in every disagreement before discussing solutions.",
+    "Open a difficult discussion by naming a shared goal, and ask whether the other person sees it the same way."
+   ]
+  },
+  "SD02": {
+   "interp": [
+    "Your responses indicate that you consistently consider several solutions before committing to one. This makes it more likely that the answer chosen is the right one.",
+    "Your responses indicate that you consider several solutions in many disagreements. Asking the other person for their ideas would widen the range further.",
+    "Your responses indicate that you consider several solutions in some disagreements. Try naming two options before choosing.",
+    "Your responses indicate that more than one solution is considered in a few disagreements. The choice may be narrowing too soon, so ask, \"What else could work?\"",
+    "Your responses indicate that disagreements are seldom given more than one possible solution at present. Begin by adding one alternative to whatever is first proposed."
+   ],
+   "strength": "Keep putting more than one option on the table, and keep asking others for theirs before the choice is made.",
+   "activities": [
+    "Name at least two options before choosing one.",
+    "Ask the other person, \"What else could work?\"",
+    "Combine parts of two proposals into a third.",
+    "Set the first idea aside for five minutes and look for another."
+   ],
+   "plan": [
+    "Count the options that were considered in each disagreement this month.",
+    "Bring two options to every disagreement, and ask for one from the other person.",
+    "In a harder disagreement, build an option with the other person that neither of you started with."
+   ]
+  },
+  "SD03": {
+   "interp": [
+    "Your responses indicate that you consistently weigh whether a solution is workable, fair and worth its consequences. This reduces agreements that fall apart later.",
+    "Your responses indicate that you weigh solutions carefully in many disagreements. Thinking further ahead about later effects would add to it.",
+    "Your responses indicate that you weigh solutions carefully in some disagreements. Try asking whether the solution can be done with the time and resources available.",
+    "Your responses indicate that solutions are weighed in a few disagreements. Agreements may be reached before they are tested, so ask who else is affected.",
+    "Your responses indicate that solutions are seldom weighed before they are agreed at present. Begin with one question: \"What could go wrong with this?\""
+   ],
+   "strength": "Keep testing solutions for whether they can be done, whether they are fair and what they lead to, before anyone commits.",
+   "activities": [
+    "Ask whether a solution can be done with the time and resources you have.",
+    "List who is affected by a solution, and whether it is fair to each.",
+    "Ask, \"What could go wrong with this in three months?\"",
+    "Check a proposed solution against the main goal of the work."
+   ],
+   "plan": [
+    "Review one past agreement, and note what was not considered.",
+    "Ask about workability, fairness and later effects before every agreement.",
+    "Lead that check in a group disagreement, and ask afterward whether it improved the decision."
+   ]
+  },
+  "RS01": {
+   "interp": [
+    "Your responses indicate that you consistently make sure everyone leaves with the same understanding of what was decided. This reduces repeat disagreements and gives others confidence in the outcome.",
+    "Your responses indicate that you confirm decisions and responsibilities in many situations. Doing so every time, including in quick or informal conversations, would make it a dependable habit.",
+    "Your responses indicate that you confirm what was agreed in some situations. Try ending each disagreement with one sentence on who will do what, and by when.",
+    "Your responses indicate that agreements are confirmed in a few situations. People may be leaving with different ideas of what was decided, so start by summarizing the decision out loud.",
+    "Your responses indicate that agreements are seldom confirmed at present. Begin with one step: before a conversation ends, ask each person to say what they will do next."
+   ],
+   "strength": "Keep summarizing decisions and commitments before conversations end, and offer to do it for the group when a discussion has been complicated.",
+   "activities": [
+    "End each disagreement by stating who will do what, and by when.",
+    "Ask the other person to say the agreement back in their own words.",
+    "Send a two-line written summary after any agreement that affects other people.",
+    "When an agreement goes wrong, check whether it was clear before deciding that someone failed."
+   ],
+   "plan": [
+    "After each disagreement, note whether you could state the agreement in one sentence.",
+    "Close every disagreement with a spoken summary of who will do what.",
+    "Add a short written summary for agreements that affect others, and ask a colleague whether your summaries are clear."
+   ]
+  },
+  "RS02": {
+   "interp": [
+    "Your responses indicate that you consistently do what you agreed to and speak up when something is not being carried out. This makes your agreements worth more to the people who make them with you.",
+    "Your responses indicate that you follow through on agreements in many situations. Returning to concerns that were left open would round this out.",
+    "Your responses indicate that you follow through on agreements in some situations. Pick one open commitment from a recent disagreement, and complete it or renegotiate it this week.",
+    "Your responses indicate that follow-through happens in a few situations. Agreements may be fading after the conversation, so keep a short list of what you committed to.",
+    "Your responses indicate that follow-through on agreements is rare at present. Start with one commitment: write it down, set a date, and tell the other person when it is done."
+   ],
+   "strength": "Keep doing what you agree to, and keep raising it early when an agreement is slipping, including when the slip is yours.",
+   "activities": [
+    "Keep a running list of the commitments you make in disagreements, and review it weekly.",
+    "Tell the other person as soon as you know you cannot do something you agreed to.",
+    "Set a date to check on each agreement, and put it in your calendar.",
+    "When the other person has not followed through, ask about it once, plainly, before drawing conclusions."
+   ],
+   "plan": [
+    "List the commitments you made in disagreements this month, and mark which ones were completed.",
+    "Set a check-in date for every new agreement, and keep it.",
+    "Return to one concern that was left open, and ask the other person how well you follow through."
+   ]
+  },
+  "RS03": {
+   "interp": [
+    "Your responses indicate that you consistently take steps to restore a working relationship after a disagreement. People likely find it safe to disagree with you because they know you will reconnect afterward.",
+    "Your responses indicate that you repair working relationships in many situations. Acknowledging your own part more readily would strengthen this further.",
+    "Your responses indicate that you repair working relationships in some situations. After your next difficult disagreement, check in with the other person within a few days.",
+    "Your responses indicate that repair happens in a few situations. Strain may be lingering after disagreements, so start with a brief, friendly check-in.",
+    "Your responses indicate that rebuilding working relationships after disagreements gets little attention at present. Start with one small step, such as a short follow-up conversation after a disagreement that was hard."
+   ],
+   "strength": "Keep checking in after difficult disagreements and owning your part; it shows others that a disagreement with you does not cost the relationship.",
+   "activities": [
+    "Schedule a brief follow-up after significant disagreements.",
+    "Acknowledge your own contribution when appropriate.",
+    "Ask whether important concerns remain unresolved.",
+    "Establish shared expectations for future interactions."
+   ],
+   "plan": [
+    "After each difficult disagreement, note how the working relationship feels a few days later.",
+    "Follow up with the other person within three days of a difficult disagreement.",
+    "Acknowledge your part in one strained relationship, and ask the person what would help from here."
+   ]
+  }
+ },
+ "nav": {
+  "interp": [
+   "Your responses indicate that you consistently use the skills that carry a disagreement from its first sign to the follow-up. This is a broad strength to keep and to share with others.",
+   "Your responses indicate that you use conflict navigation skills in many situations. Your competency scores show where more consistency would add the most.",
+   "Your responses indicate that you use conflict navigation skills in some situations and not in others. Your lowest competency is a good place to begin.",
+   "Your responses indicate that conflict navigation skills are used in a few situations. Choose one skill from your plan and practice it until it becomes a habit.",
+   "Your responses indicate that conflict navigation skills get little use at present. Start with the first step of your plan, and add the next only when the first feels natural."
+  ]
+ },
+ "sj": {
+  "interp": [
+   "Your responses indicate that you chose the best-fitting response in nearly every scenario. This suggests you read what a situation calls for; your navigation scores show how often you act on it.",
+   "Your responses indicate that you chose a well-fitting response in most scenarios. Look at the scenarios where your choice differed, and consider what you weighed differently.",
+   "Your responses indicate that your choices fit the situation in some scenarios and not in others. The note beside each scenario shows what the situation was asking for.",
+   "Your responses indicate that your choices fit the situation in a few scenarios. You may be relying on one or two familiar approaches, so read each note with that in mind.",
+   "Your responses indicate that your choices seldom matched what the scenarios called for. Read the note for each one, and notice which features of the situation it points to."
+  ],
+  "note": "These scenarios are hypothetical, and their scoring reflects judgment that outside experts have not yet reviewed. Use them as prompts for reflection."
+ },
+ "overall": {
+  "interp": [
+   "Your responses indicate that you navigate conflict with consistent skill and sound judgment. Keep these habits steady, and use the coaching section to widen your range.",
+   "Your responses indicate that you navigate conflict well in many situations. Your plan points to the few skills that would add the most.",
+   "Your responses indicate that you navigate conflict well in some situations and less so in others. Your plan gives you up to three skills to build, one at a time.",
+   "Your responses indicate that conflict navigation is an area with room to grow. Start with the first skill in your plan and give it a full month.",
+   "Your responses indicate that conflict navigation needs focused attention at present. Begin with one small step from your plan, and consider working through it with a coach or a trusted colleague."
+  ],
+  "note": "Your overall score combines your navigation score (80%) and your situational judgment score (20%). It reflects what you reported about the past six months and how you answered ten scenarios. It does not include your approach scores, it is not a percentage of skill, and it does not compare you with other people."
+ },
+ "scenario": {
+  "SJ01-Q01": {
+   "title": "The 30-minute deadline",
+   "recap": "Two colleagues disagreed about how to finish a project with 30 minutes left.",
+   "why": "A brief decision process respects both the deadline and people’s part in the decision.",
+   "notes": [
+    "Full agreement may take longer than the 30 minutes available.",
+    null,
+    "Stepping away leaves the deadline at risk.",
+    "Insisting imposes a preference that the situation does not justify."
+   ]
+  },
+  "SJ01-Q02": {
+   "title": "The wrong figure",
+   "recap": "A client report due in an hour contained a figure you knew was wrong.",
+   "why": "The error is known and the correction fits within the hour, so correcting it protects both the standard and the deadline.",
+   "notes": [
+    "This sends a known error to a client.",
+    "This meets the deadline but still sends a known error.",
+    null,
+    "This uses up the time the correction needs."
+   ]
+  },
+  "SJ02-Q01": {
+   "title": "The shared files",
+   "recap": "A long-time colleague wanted the shared files arranged a different way.",
+   "why": "The issue matters more to your colleague, costs you little, and the relationship is long-standing.",
+   "notes": [
+    null,
+    "This would work but spends more time than the issue needs.",
+    "This leaves a system that suits no one.",
+    "This presses a preference that matters little to you."
+   ]
+  },
+  "SJ02-Q02": {
+   "title": "The changed plan",
+   "recap": "A colleague had changed a shared plan three times without telling you.",
+   "why": "A repeated pattern in a long-term working relationship is worth raising before frustration grows, and neither person’s needs are known yet.",
+   "notes": [
+    "This leaves the pattern in place.",
+    "This raises the issue but sets a rule without hearing your colleague.",
+    "This gives up a real need and lets resentment build.",
+    null
+   ]
+  },
+  "SJ03-Q01": {
+   "title": "The late orders",
+   "recap": "Two teams blamed each other for late orders that had several causes.",
+   "why": "Several causes and two teams call for a closer look, and there is time for one.",
+   "notes": [
+    "This shares the burden without finding the causes.",
+    null,
+    "This lets the delays continue.",
+    "This assigns blame before the causes are known."
+   ]
+  },
+  "SJ03-Q02": {
+   "title": "The Friday room",
+   "recap": "You and a coworker both wanted the same meeting slot.",
+   "why": "A simple, low-stakes question is settled fairly and quickly by taking turns.",
+   "notes": [
+    null,
+    "This settles it but gives up an equal claim without need.",
+    "This spends more effort than the issue deserves.",
+    "This takes the slot without agreement."
+   ]
+  },
+  "SJ04-Q01": {
+   "title": "The shouting manager",
+   "recap": "A senior manager shouted at you in front of others and would not let you speak.",
+   "why": "With a large difference in authority, an audience and no chance to speak, pausing protects everyone and keeps the issue alive for a better setting. Repeated behavior of this kind belongs with your organization’s formal channels.",
+   "notes": [
+    "This raises the risk for you and for the conversation.",
+    "This is well meant but cannot work while the manager is shouting.",
+    null,
+    "This ends the moment by accepting blame that may not be yours."
+   ]
+  },
+  "SJ04-Q02": {
+   "title": "The inspection date",
+   "recap": "Your supervisor asked you to change the date on a safety inspection record.",
+   "why": "A rule about safety records is not open to trade or delay, even with someone who has authority over you. If the request continues, your organization’s reporting channel applies.",
+   "notes": [
+    "This falsifies the record.",
+    "This avoids a false record but leaves the request hanging.",
+    "This looks for a legitimate alternative but does not make the limit clear.",
+    null
+   ]
+  },
+  "SJ05-Q01": {
+   "title": "The report layout",
+   "recap": "The colleague taking over your weekly report wanted to change its layout.",
+   "why": "Your colleague will live with the result long after the handover, and the new layout meets every requirement.",
+   "notes": [
+    "This is within your rights but delays a change that is coming anyway.",
+    "This confuses the report’s readers.",
+    null,
+    "This damages the handover."
+   ]
+  },
+  "SJ05-Q02": {
+   "title": "The system being replaced",
+   "recap": "You and a coworker disagreed about steps in a system that was about to be replaced.",
+   "why": "The outcome will not matter in a month and nothing is going wrong now, so setting the issue aside on purpose costs nothing.",
+   "notes": [
+    null,
+    "This ends it but changes a working routine for no lasting gain.",
+    "This invests in a system that is going away.",
+    "This creates friction over something temporary."
+   ]
+  }
+ },
+ "patterns": [
+  {
+   "high": "Making Room",
+   "low": "Assertive Expression",
+   "text": "You report making room for others while seldom stating your own needs. Consider whether your limits are clear to the people you work with."
+  },
+  {
+   "high": "Holding Firm",
+   "low": "Active Understanding",
+   "text": "You report holding firm while seldom checking what the other person means. Consider asking one question before you restate your position."
+  },
+  {
+   "high": "Stepping Back",
+   "low": "Issue Recognition",
+   "text": "You report stepping back while seldom noticing disagreements early. Consider whether some issues grow because they are not seen or raised in time."
+  },
+  {
+   "high": "Solving Together",
+   "low": "Urgency (situational dimension)",
+   "text": "You report working things through together, and your scenario choices gave less weight to time pressure. Consider whether you invest more time than some situations allow."
+  },
+  {
+   "high": "Meeting Halfway",
+   "low": "Interest Identification",
+   "text": "You report looking for a middle position while seldom exploring what each person needs. Consider whether some agreements are reached before the needs are understood."
+  },
+  {
+   "high": "Solution Development",
+   "low": "Accountability",
+   "text": "You report strong solution-building and less follow-through. Consider whether good solutions are fading after the conversation."
+  },
+  {
+   "high": "Situational judgment",
+   "low": "Navigation score",
+   "text": "Your scenario choices fit the situations well, while you report using the skills less in practice. Consider what makes it hard to do what you can see would work."
+  }
+ ],
+ "plan": {
+  "opening": "Your plan is built from your three lowest navigation subcompetencies, lowest first. You do not need to work on all of them at once. The first is a good place to start.",
+  "stages": [
+   "Days 1 to 30: Build awareness",
+   "Days 31 to 60: Practice",
+   "Days 61 to 90: Apply and ask for feedback"
+  ],
+  "day90": "At day 90, look back over your plan. Note what has changed in how you handle disagreements, what helped, and which skill you want to work on next.",
+  "steadyLead": "Your three lowest subcompetencies are all at 70 or above, so your plan is to keep these habits steady and widen your range.",
+  "steady": [
+   "Days 1 to 30: Keep using the strength lines in this report, and notice which approach you reach for first.",
+   "Days 31 to 60: Practice one counter-move from the coaching section in a low-stakes disagreement.",
+   "Days 61 to 90: Ask a colleague how you handle disagreement, and choose one thing to adjust."
+  ]
+ },
+ "use": "The PCNI is an independently developed, research-informed educational and professional development instrument. It is not affiliated with or endorsed by any proprietary conflict assessment provider. Results reflect self-reported behavior and responses to hypothetical situations, not verified workplace performance. It is not a validated selection, promotion, performance evaluation or diagnostic instrument."
+}

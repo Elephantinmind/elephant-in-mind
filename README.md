@@ -1,6 +1,6 @@
 # Elephant in Mind
 
-The website at elephantinmind.com. It hosts assessments for professional development programs: the DISC Assessment at `/disc/` and the Emotional Intelligence Development Inventory (EIDI) at `/eidi/`.
+The website at elephantinmind.com. It hosts assessments for professional development programs: the DISC Assessment at `/disc/`, the Emotional Intelligence Development Inventory (EIDI) at `/eidi/` and the Professional Conflict Navigation Inventory (PCNI) at `/pcni/`.
 
 It runs on Cloudflare as a single Worker with static files. Pushing to the `main` branch deploys it.
 
@@ -8,8 +8,8 @@ It runs on Cloudflare as a single Worker with static files. Pushing to the `main
 
 | Path | What it holds |
 | --- | --- |
-| `public/` | The pages people see: the landing page, the DISC pages (`public/disc/`), the EIDI pages (`public/eidi/`), styles, fonts and logo |
-| `src/index.js` | Entry point. Sends `/api/disc/*` to the DISC code, `/api/eidi/*` to the EIDI code and everything else to the static files |
+| `public/` | The pages people see: the landing page, the DISC pages (`public/disc/`), the EIDI pages (`public/eidi/`), the PCNI pages (`public/pcni/`), styles, fonts and logo |
+| `src/index.js` | Entry point. Sends `/api/disc/*` to the DISC code, `/api/eidi/*` to the EIDI code, `/api/pcni/*` to the PCNI code and everything else to the static files |
 | `src/disc/api.js` | DISC server code: sign-in, question delivery, scoring, report, PDF, email, admin |
 | `src/disc/scoring.mjs` | The scoring rules. Every cutoff is in `SETTINGS` at the top |
 | `src/disc/render.mjs` | Builds the report HTML |
@@ -18,8 +18,12 @@ It runs on Cloudflare as a single Worker with static files. Pushing to the `main
 | `src/eidi/scoring.mjs` | The EIDI scoring rules. Every cutoff is in `SETTINGS` at the top |
 | `src/eidi/render.mjs` | Builds the EIDI report HTML |
 | `src/eidi/data/` | The EIDI framework (competencies, labels), the 100 statements and all report wording |
+| `src/pcni/api.js` | PCNI server code: sign-in, item delivery, scoring, report, PDF, email, admin |
+| `src/pcni/scoring.mjs` | The PCNI scoring rules. Every cutoff is in `SETTINGS` at the top |
+| `src/pcni/render.mjs` | Builds the PCNI report HTML |
+| `src/pcni/data/` | The PCNI framework (approaches, competencies, labels, parts), the 75 statements and 10 scenarios, and all report wording |
 | `src/lib/` | Shared pieces: signed tokens, PDF rendering, email sending |
-| `src/generated/` | Built files: report styles with fonts embedded, the logo, and the EIDI report styles. Rebuild with `npm run build:assets` |
+| `src/generated/` | Built files: report styles with fonts embedded, the logo, and the EIDI and PCNI report styles. Rebuild with `npm run build:assets` |
 | `test/` | `npm test` runs the server checks. `node test/dev-server.mjs` runs the site locally with email and PDF stubbed |
 
 ## How a participant's answers are handled
@@ -39,9 +43,22 @@ The EIDI works the same way as DISC, with these differences:
 - Stored keys are `eidi:settings`, `eidi:overrides` and short-lived `eidi:sent:*` markers that stop a double email.
 - The EIDI pages reuse `/disc/report.css` and `/disc/app.css` for the shared look and add `/eidi/report.css` and `/eidi/app.css`.
 
+## The PCNI
+
+The PCNI works the same way as the EIDI, with these differences:
+
+- It has its own participant password and administrator email, stored under `pcni:settings`. Its admin page is at `/pcni/#admin` and uses the same `ADMIN_PASSWORD`. A sign-in to one assessment does not open another.
+- It has four parts: 15 approach statements rated for everyday disagreements, the same 15 rated for heated disagreements, 60 navigation statements, and 10 scenarios with four responses each. Statements are shuffled inside each part, and each scenario's responses are shuffled.
+- Statements, scenarios and scenario responses reach the browser under opaque keys, so the browser is never told what an item scores or what a response is worth.
+- An approach statement has one wording used in Parts 1 and 2. Its ID ending `Q01` to `Q03` is the everyday rating and `Q04` to `Q06` is the heated rating of the same statement.
+- The admin page can change the wording of a statement, a scenario or a scenario's responses. Points for responses are fixed in `src/pcni/data/questions.json`. Edits are stored under `pcni:overrides`; a scenario response is stored as `<scenario ID>#<position>`.
+- Stored keys are `pcni:settings`, `pcni:overrides` and short-lived `pcni:sent:*` markers that stop a double email.
+- The PCNI pages reuse `/disc/report.css` and `/disc/app.css` for the shared look and add `/pcni/report.css` and `/pcni/app.css`. After changing `public/pcni/report.css`, run `npm run build:assets` so the PDF matches.
+- The report notes written for each scenario response (`report_content.json`, `scenario`) describe the original responses. If a response is reworded on the admin page so that its meaning changes, update its note there too.
+
 ## Cloudflare settings this site relies on
 
-- **Secret `ADMIN_PASSWORD`**: the administrator's password for `/disc/#admin`. Set in the Cloudflare dashboard under the Worker's Settings, Variables and Secrets. Changing it signs everyone out.
+- **Secret `ADMIN_PASSWORD`**: the administrator's password for `/disc/#admin`, `/eidi/#admin` and `/pcni/#admin`. Set in the Cloudflare dashboard under the Worker's Settings, Variables and Secrets. Changing it signs everyone out.
 - **KV namespace bound as `STORE`**: created automatically on first deploy.
 - **Browser Run bound as `BROWSER`**: renders the PDF.
 - **Email Sending bound as `EMAIL`**: the domain must be onboarded under Email Service, Email Sending. Emailing participants needs the Workers Paid plan.
@@ -53,4 +70,4 @@ Give it its own folder under `src/` and `public/`, its own `/api/<name>/` prefix
 
 ## Changing wording
 
-Question wording can be changed on each assessment's admin page. Report wording lives in `src/disc/data/report_content.json` and `src/eidi/data/report_content.json`. The printed booklet, answer key and paper report copies are produced separately and need reissuing after any wording change.
+Question wording can be changed on each assessment's admin page. Report wording lives in `src/disc/data/report_content.json`, `src/eidi/data/report_content.json` and `src/pcni/data/report_content.json`. The printed booklet, answer key and paper report copies are produced separately and need reissuing after any wording change.

@@ -1,0 +1,669 @@
+{
+  "version": "Draft 1, 2026-12-09",
+  "approachStatements": [
+    {
+      "id": "CA01-Q01",
+      "heatedId": "CA01-Q04",
+      "approach": "CA01",
+      "text": "When an important standard is at risk, I maintain my position despite pressure to change it."
+    },
+    {
+      "id": "CA01-Q02",
+      "heatedId": "CA01-Q05",
+      "approach": "CA01",
+      "text": "I press for the outcome I believe is right."
+    },
+    {
+      "id": "CA01-Q03",
+      "heatedId": "CA01-Q06",
+      "approach": "CA01",
+      "text": "I state clearly what I am not willing to agree to."
+    },
+    {
+      "id": "CA02-Q01",
+      "heatedId": "CA02-Q04",
+      "approach": "CA02",
+      "text": "I postpone discussing the disagreement until a later time."
+    },
+    {
+      "id": "CA02-Q02",
+      "heatedId": "CA02-Q05",
+      "approach": "CA02",
+      "text": "I let the matter pass without giving my view."
+    },
+    {
+      "id": "CA02-Q03",
+      "heatedId": "CA02-Q06",
+      "approach": "CA02",
+      "text": "I keep my distance from the other person while we disagree."
+    },
+    {
+      "id": "CA03-Q01",
+      "heatedId": "CA03-Q04",
+      "approach": "CA03",
+      "text": "I adjust my preferred outcome when the issue is more important to the other person."
+    },
+    {
+      "id": "CA03-Q02",
+      "heatedId": "CA03-Q05",
+      "approach": "CA03",
+      "text": "I go along with the other person’s preference."
+    },
+    {
+      "id": "CA03-Q03",
+      "heatedId": "CA03-Q06",
+      "approach": "CA03",
+      "text": "I set aside what I want to protect the working relationship."
+    },
+    {
+      "id": "CA04-Q01",
+      "heatedId": "CA04-Q04",
+      "approach": "CA04",
+      "text": "I propose an agreement that requires each person to give up part of their preferred outcome."
+    },
+    {
+      "id": "CA04-Q02",
+      "heatedId": "CA04-Q05",
+      "approach": "CA04",
+      "text": "I offer to give something up in return for something from the other person."
+    },
+    {
+      "id": "CA04-Q03",
+      "heatedId": "CA04-Q06",
+      "approach": "CA04",
+      "text": "I look for a middle position that each person can accept."
+    },
+    {
+      "id": "CA05-Q01",
+      "heatedId": "CA05-Q04",
+      "approach": "CA05",
+      "text": "I explore whether a different solution could address the underlying needs of everyone involved."
+    },
+    {
+      "id": "CA05-Q02",
+      "heatedId": "CA05-Q05",
+      "approach": "CA05",
+      "text": "I ask what matters most to the other person before discussing solutions."
+    },
+    {
+      "id": "CA05-Q03",
+      "heatedId": "CA05-Q06",
+      "approach": "CA05",
+      "text": "I work with the other person to list what each of us needs."
+    }
+  ],
+  "navStatements": [
+    {
+      "id": "AW01-Q01",
+      "sub": "AW01",
+      "text": "I notice when a difference of opinion is starting to become a problem."
+    },
+    {
+      "id": "AW01-Q02",
+      "sub": "AW01",
+      "text": "I look for what is causing a disagreement before I respond to it."
+    },
+    {
+      "id": "AW01-Q03",
+      "sub": "AW01",
+      "text": "I notice when a disagreement that no one has named is affecting the work."
+    },
+    {
+      "id": "AW01-Q04",
+      "sub": "AW01",
+      "text": "I check whether a disagreement is about the task or about how people are working together."
+    },
+    {
+      "id": "AW02-Q01",
+      "sub": "AW02",
+      "text": "I examine whether my assumptions are contributing to a disagreement."
+    },
+    {
+      "id": "AW02-Q02",
+      "sub": "AW02",
+      "text": "I recognize the kinds of situations that set off a strong reaction in me."
+    },
+    {
+      "id": "AW02-Q03",
+      "sub": "AW02",
+      "text": "I consider how my own actions have added to a disagreement."
+    },
+    {
+      "id": "AW02-Q04",
+      "sub": "AW02",
+      "text": "I notice when an earlier experience with a person is shaping how I see a disagreement."
+    },
+    {
+      "id": "AW03-Q01",
+      "sub": "AW03",
+      "text": "I consider how the situation looks from the other person’s position."
+    },
+    {
+      "id": "AW03-Q02",
+      "sub": "AW03",
+      "text": "I keep in mind that the other person may read the same events differently than I do."
+    },
+    {
+      "id": "AW03-Q03",
+      "sub": "AW03",
+      "text": "I think about what the other person stands to gain or lose."
+    },
+    {
+      "id": "AW03-Q04",
+      "sub": "AW03",
+      "text": "I consider pressures on the other person that I cannot see."
+    },
+    {
+      "id": "ER01-Q01",
+      "sub": "ER01",
+      "text": "When a disagreement becomes emotionally intense, I deliberately adjust my response."
+    },
+    {
+      "id": "ER01-Q02",
+      "sub": "ER01",
+      "text": "I pause before replying when something in a disagreement upsets me."
+    },
+    {
+      "id": "ER01-Q03",
+      "sub": "ER01",
+      "text": "I choose my words with care when I am irritated during a disagreement."
+    },
+    {
+      "id": "ER01-Q04",
+      "sub": "ER01",
+      "text": "I wait to send a message until I am no longer upset."
+    },
+    {
+      "id": "ER02-Q01",
+      "sub": "ER02",
+      "text": "I stay focused on the issue when a disagreement becomes tense."
+    },
+    {
+      "id": "ER02-Q02",
+      "sub": "ER02",
+      "text": "I keep thinking clearly when someone challenges me strongly."
+    },
+    {
+      "id": "ER02-Q03",
+      "sub": "ER02",
+      "text": "I stay involved in a difficult conversation that needs to happen, even when it is uncomfortable."
+    },
+    {
+      "id": "ER02-Q04",
+      "sub": "ER02",
+      "text": "I keep up the quality of my work while a disagreement is unresolved."
+    },
+    {
+      "id": "ER03-Q01",
+      "sub": "ER03",
+      "text": "I slow the pace of a conversation when it is getting tense."
+    },
+    {
+      "id": "ER03-Q02",
+      "sub": "ER03",
+      "text": "I suggest a short break when a discussion is becoming too heated to be useful."
+    },
+    {
+      "id": "ER03-Q03",
+      "sub": "ER03",
+      "text": "I acknowledge the other person’s frustration before returning to the issue."
+    },
+    {
+      "id": "ER03-Q04",
+      "sub": "ER03",
+      "text": "I leave out remarks that would make a tense situation worse."
+    },
+    {
+      "id": "CD01-Q01",
+      "sub": "CD01",
+      "text": "I ask questions to make sure I understand the other person’s concern."
+    },
+    {
+      "id": "CD01-Q02",
+      "sub": "CD01",
+      "text": "I say back what I heard so the other person can correct it."
+    },
+    {
+      "id": "CD01-Q03",
+      "sub": "CD01",
+      "text": "I let the other person finish explaining before I respond."
+    },
+    {
+      "id": "CD01-Q04",
+      "sub": "CD01",
+      "text": "I ask for an example when I am unsure what someone means."
+    },
+    {
+      "id": "CD02-Q01",
+      "sub": "CD02",
+      "text": "I communicate my concerns directly when a disagreement affects my responsibilities."
+    },
+    {
+      "id": "CD02-Q02",
+      "sub": "CD02",
+      "text": "I explain my concerns without making assumptions about the other person’s intentions."
+    },
+    {
+      "id": "CD02-Q03",
+      "sub": "CD02",
+      "text": "I say what I need from the other person in clear terms."
+    },
+    {
+      "id": "CD02-Q04",
+      "sub": "CD02",
+      "text": "I let people know when a request goes beyond what I can agree to."
+    },
+    {
+      "id": "CD03-Q01",
+      "sub": "CD03",
+      "text": "I invite others to say so when they see something differently than I do."
+    },
+    {
+      "id": "CD03-Q02",
+      "sub": "CD03",
+      "text": "I respond to a differing view without criticizing the person who raised it."
+    },
+    {
+      "id": "CD03-Q03",
+      "sub": "CD03",
+      "text": "I choose a private setting for a disagreement that could embarrass someone."
+    },
+    {
+      "id": "CD03-Q04",
+      "sub": "CD03",
+      "text": "I thank people for raising concerns, including ones I disagree with."
+    },
+    {
+      "id": "SD01-Q01",
+      "sub": "SD01",
+      "text": "I ask what the other person hopes to achieve with what they are asking for."
+    },
+    {
+      "id": "SD01-Q02",
+      "sub": "SD01",
+      "text": "I work out what I need most before I argue for a particular solution."
+    },
+    {
+      "id": "SD01-Q03",
+      "sub": "SD01",
+      "text": "I look for the concern that sits behind a firm demand."
+    },
+    {
+      "id": "SD01-Q04",
+      "sub": "SD01",
+      "text": "I point out the goals the other person and I share."
+    },
+    {
+      "id": "SD02-Q01",
+      "sub": "SD02",
+      "text": "I consider multiple possible solutions before committing to an agreement."
+    },
+    {
+      "id": "SD02-Q02",
+      "sub": "SD02",
+      "text": "I suggest more than one way a disagreement could be settled."
+    },
+    {
+      "id": "SD02-Q03",
+      "sub": "SD02",
+      "text": "I ask the other person for their ideas about how to solve the problem."
+    },
+    {
+      "id": "SD02-Q04",
+      "sub": "SD02",
+      "text": "I consider solutions that differ from what either person first proposed."
+    },
+    {
+      "id": "SD03-Q01",
+      "sub": "SD03",
+      "text": "I check whether a proposed solution can be done with the time and resources we have."
+    },
+    {
+      "id": "SD03-Q02",
+      "sub": "SD03",
+      "text": "I consider whether a solution is fair to each person it affects."
+    },
+    {
+      "id": "SD03-Q03",
+      "sub": "SD03",
+      "text": "I think through the later effects of a solution before agreeing to it."
+    },
+    {
+      "id": "SD03-Q04",
+      "sub": "SD03",
+      "text": "I weigh a proposed solution against what matters most for the work."
+    },
+    {
+      "id": "RS01-Q01",
+      "sub": "RS01",
+      "text": "After reaching an agreement, I confirm what each person has committed to doing."
+    },
+    {
+      "id": "RS01-Q02",
+      "sub": "RS01",
+      "text": "I summarize what was decided before a conversation ends."
+    },
+    {
+      "id": "RS01-Q03",
+      "sub": "RS01",
+      "text": "I check that the other person and I understand the agreement in the same way."
+    },
+    {
+      "id": "RS01-Q04",
+      "sub": "RS01",
+      "text": "I write down what was agreed when a misunderstanding would be costly."
+    },
+    {
+      "id": "RS02-Q01",
+      "sub": "RS02",
+      "text": "I do what I agreed to do after a disagreement is settled."
+    },
+    {
+      "id": "RS02-Q02",
+      "sub": "RS02",
+      "text": "I speak up when part of an agreement is not being carried out."
+    },
+    {
+      "id": "RS02-Q03",
+      "sub": "RS02",
+      "text": "I come back to concerns that were left open after a disagreement."
+    },
+    {
+      "id": "RS02-Q04",
+      "sub": "RS02",
+      "text": "I tell the other person promptly when I cannot do something I agreed to."
+    },
+    {
+      "id": "RS03-Q01",
+      "sub": "RS03",
+      "text": "I check in with the other person after a difficult disagreement."
+    },
+    {
+      "id": "RS03-Q02",
+      "sub": "RS03",
+      "text": "I acknowledge my part when a disagreement has strained a working relationship."
+    },
+    {
+      "id": "RS03-Q03",
+      "sub": "RS03",
+      "text": "I apologize when something I said or did in a disagreement was unfair."
+    },
+    {
+      "id": "RS03-Q04",
+      "sub": "RS03",
+      "text": "I return to a normal working relationship with the other person once a disagreement has ended."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "SJ01-Q01",
+      "dimension": "SJ01",
+      "text": "Two colleagues disagree about how to complete a project. The deadline is in 30 minutes. Both approaches meet requirements, but continued discussion may cause the team to miss the deadline.",
+      "options": [
+        {
+          "text": "Continue exploring until everyone fully agrees.",
+          "score": 50,
+          "approach": "CA05"
+        },
+        {
+          "text": "Establish a brief decision process and agree on a workable approach within the available time.",
+          "score": 100,
+          "approach": "CA04"
+        },
+        {
+          "text": "Withdraw and allow the disagreement to continue.",
+          "score": 0,
+          "approach": "CA02"
+        },
+        {
+          "text": "Insist on your preferred approach regardless of alternatives.",
+          "score": 25,
+          "approach": "CA01"
+        }
+      ]
+    },
+    {
+      "id": "SJ01-Q02",
+      "dimension": "SJ01",
+      "text": "A report for a client is due in one hour. You find a figure in it that you know is wrong, and correcting it will take about 20 minutes. A teammate says there is no time and asks you to send the report as it is.",
+      "options": [
+        {
+          "text": "Send the report as it is, since your teammate feels strongly.",
+          "score": 0,
+          "approach": "CA03"
+        },
+        {
+          "text": "Send it now with a note that one figure may change.",
+          "score": 50,
+          "approach": "CA04"
+        },
+        {
+          "text": "Say the figure has to be corrected first, and start the correction now.",
+          "score": 100,
+          "approach": "CA01"
+        },
+        {
+          "text": "Ask your teammate to talk through how each of you sees deadlines and accuracy.",
+          "score": 25,
+          "approach": "CA05"
+        }
+      ]
+    },
+    {
+      "id": "SJ02-Q01",
+      "dimension": "SJ02",
+      "text": "A colleague you have worked well with for several years wants the team’s shared files arranged by project. You prefer them arranged by date. Either way works for you, and your colleague uses the files far more than you do.",
+      "options": [
+        {
+          "text": "Agree to arrange the files by project.",
+          "score": 100,
+          "approach": "CA03"
+        },
+        {
+          "text": "Set up a meeting to explore what everyone needs from the filing system.",
+          "score": 50,
+          "approach": "CA05"
+        },
+        {
+          "text": "Suggest arranging half the files by project and half by date.",
+          "score": 25,
+          "approach": "CA04"
+        },
+        {
+          "text": "Explain why arranging by date is better and ask to keep it.",
+          "score": 0,
+          "approach": "CA01"
+        }
+      ]
+    },
+    {
+      "id": "SJ02-Q02",
+      "dimension": "SJ02",
+      "text": "For the third time this month, a colleague has changed a shared plan without telling you. Each change was small. You expect to work beside this colleague for years, you are starting to feel frustrated, and the two of you have never talked about it.",
+      "options": [
+        {
+          "text": "Say nothing, since each change was small.",
+          "score": 25,
+          "approach": "CA02"
+        },
+        {
+          "text": "Tell your colleague that no changes may be made without your approval.",
+          "score": 50,
+          "approach": "CA01"
+        },
+        {
+          "text": "Decide to accept their changes from now on.",
+          "score": 0,
+          "approach": "CA03"
+        },
+        {
+          "text": "Ask for time to talk about how the two of you want to handle changes to shared plans.",
+          "score": 100,
+          "approach": "CA05"
+        }
+      ]
+    },
+    {
+      "id": "SJ03-Q01",
+      "dimension": "SJ03",
+      "text": "Two teams blame each other for orders that keep going out late. The delays seem to have several causes: a software handoff, unclear roles and different priorities. You are invited to a meeting about it. Nothing is due this week.",
+      "options": [
+        {
+          "text": "Suggest that each team take responsibility for half of the late orders.",
+          "score": 50,
+          "approach": "CA04"
+        },
+        {
+          "text": "Suggest that the teams map the whole process together to find where the delays begin.",
+          "score": 100,
+          "approach": "CA05"
+        },
+        {
+          "text": "Wait to see whether the delays clear up by themselves.",
+          "score": 25,
+          "approach": "CA02"
+        },
+        {
+          "text": "Argue that the other team should change its process.",
+          "score": 0,
+          "approach": "CA01"
+        }
+      ]
+    },
+    {
+      "id": "SJ03-Q02",
+      "dimension": "SJ03",
+      "text": "You and a coworker each run a weekly meeting on Friday and share one meeting room. You both want the morning slot. Either time works for the people who attend, and nothing else depends on the choice.",
+      "options": [
+        {
+          "text": "Suggest that you take turns having the morning slot.",
+          "score": 100,
+          "approach": "CA04"
+        },
+        {
+          "text": "Let your coworker have the morning slot every week.",
+          "score": 50,
+          "approach": "CA03"
+        },
+        {
+          "text": "Ask for a longer conversation about what each of you needs from Friday meetings.",
+          "score": 25,
+          "approach": "CA05"
+        },
+        {
+          "text": "Book the morning slot for every Friday before your coworker can.",
+          "score": 0,
+          "approach": "CA01"
+        }
+      ]
+    },
+    {
+      "id": "SJ04-Q01",
+      "dimension": "SJ04",
+      "text": "A senior manager from another department stops at your desk and begins shouting at you about a late report. Other people can hear. You have information that explains the delay, but the manager is not letting you speak.",
+      "options": [
+        {
+          "text": "Raise your own voice so that you are heard.",
+          "score": 0,
+          "approach": "CA01"
+        },
+        {
+          "text": "Keep trying to explain the full background right there.",
+          "score": 50,
+          "approach": "CA05"
+        },
+        {
+          "text": "Ask calmly to continue the conversation at a set time in a private place.",
+          "score": 100,
+          "approach": "CA02"
+        },
+        {
+          "text": "Apologize and accept the blame so that the shouting stops.",
+          "score": 25,
+          "approach": "CA03"
+        }
+      ]
+    },
+    {
+      "id": "SJ04-Q02",
+      "dimension": "SJ04",
+      "text": "Your supervisor asks you to change the date on a safety inspection record so that it appears to have been done on time. You know this breaks your organization’s rules. Your supervisor says it is a small thing.",
+      "options": [
+        {
+          "text": "Change the date, since your supervisor is responsible for the decision.",
+          "score": 0,
+          "approach": "CA03"
+        },
+        {
+          "text": "Leave the record unchanged and say nothing more about it.",
+          "score": 25,
+          "approach": "CA02"
+        },
+        {
+          "text": "Ask your supervisor what is behind the request and whether there is another way to handle the late inspection.",
+          "score": 50,
+          "approach": "CA05"
+        },
+        {
+          "text": "Say that you cannot change the record because it would break the rules.",
+          "score": 100,
+          "approach": "CA01"
+        }
+      ]
+    },
+    {
+      "id": "SJ05-Q01",
+      "dimension": "SJ05",
+      "text": "You have produced a weekly report your own way for three years. A colleague who will take over the report next quarter wants to change its layout now. The new layout is different from yours but meets every requirement.",
+      "options": [
+        {
+          "text": "Keep your layout until the day you hand the report over.",
+          "score": 50,
+          "approach": "CA01"
+        },
+        {
+          "text": "Suggest using your layout one week and theirs the next.",
+          "score": 25,
+          "approach": "CA04"
+        },
+        {
+          "text": "Support the change and help your colleague set up the new layout.",
+          "score": 100,
+          "approach": "CA03"
+        },
+        {
+          "text": "Stop discussing the report with your colleague until the handover.",
+          "score": 0,
+          "approach": "CA02"
+        }
+      ]
+    },
+    {
+      "id": "SJ05-Q02",
+      "dimension": "SJ05",
+      "text": "You and a coworker disagree about the right steps for entering data in a system. The organization has announced that the system will be replaced next month, and the new one works differently. Neither set of steps is causing errors.",
+      "options": [
+        {
+          "text": "Let the disagreement rest and raise the question again when the new system arrives.",
+          "score": 100,
+          "approach": "CA02"
+        },
+        {
+          "text": "Agree to use your coworker’s steps for the month.",
+          "score": 50,
+          "approach": "CA03"
+        },
+        {
+          "text": "Schedule several meetings to design the best steps for the current system.",
+          "score": 25,
+          "approach": "CA05"
+        },
+        {
+          "text": "Insist that your steps become the standard for the remaining month.",
+          "score": 0,
+          "approach": "CA01"
+        }
+      ]
+    }
+  ]
+}
