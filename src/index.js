@@ -1,12 +1,14 @@
 // Elephant in Mind: one Worker serving the static site and the assessment APIs.
 // Each assessment gets its own folder under src/ and its own /api/<name>/ prefix.
 import { handleDisc, json } from './disc/api.js';
+import { handleEidi } from './eidi/api.js';
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     try {
       if (url.pathname.startsWith('/api/disc/')) return await handleDisc(request, env, url);
+      if (url.pathname.startsWith('/api/eidi/')) return await handleEidi(request, env, url);
       if (url.pathname.startsWith('/api/')) return json({ error: 'not_found', message: 'No such endpoint.' }, 404);
       return env.ASSETS.fetch(request);
     } catch (err) {

@@ -1,0 +1,187 @@
+{
+  "assessmentName": "Emotional Intelligence Development Inventory",
+  "shortName": "EIDI",
+  "version": "Draft 2, 2026-12-09",
+  "definition": "Emotional intelligence is the capacity to recognize, understand, and intentionally respond to emotional information within oneself and others in ways that support personal effectiveness, constructive relationships, adaptability, and meaningful outcomes.",
+  "labels": [
+    {
+      "key": "ES",
+      "name": "Established Strength",
+      "min": 85,
+      "range": "85 to 100",
+      "meaning": "Very consistent reported behavior"
+    },
+    {
+      "key": "DS",
+      "name": "Demonstrated Strength",
+      "min": 70,
+      "range": "70 to under 85",
+      "meaning": "Frequently reported behavior"
+    },
+    {
+      "key": "DC",
+      "name": "Developing Competency",
+      "min": 50,
+      "range": "50 to under 70",
+      "meaning": "Some consistency"
+    },
+    {
+      "key": "GO",
+      "name": "Growth Opportunity",
+      "min": 25,
+      "range": "25 to under 50",
+      "meaning": "Could benefit from practice"
+    },
+    {
+      "key": "PD",
+      "name": "Priority Development Area",
+      "min": 0,
+      "range": "0 to under 25",
+      "meaning": "Infrequently reported behavior"
+    }
+  ],
+  "responses": [
+    "Never",
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost Always"
+  ],
+  "competencies": [
+    {
+      "id": "IN",
+      "name": "Insight",
+      "def": "Recognizing and understanding emotions, behavioral patterns, internal motivations and impact on others.",
+      "subs": [
+        {
+          "id": "IN01",
+          "name": "Emotional Clarity",
+          "def": "Identifying one's emotions and recognizing the circumstances and interpretations that shape them."
+        },
+        {
+          "id": "IN02",
+          "name": "Reflection",
+          "def": "Examining past experiences to understand behavior and decisions."
+        },
+        {
+          "id": "IN03",
+          "name": "Self-Knowledge",
+          "def": "Recognizing capabilities, limitations and potential blind spots."
+        },
+        {
+          "id": "IN04",
+          "name": "Impact Awareness",
+          "def": "Recognizing effects of one's behavior on other people."
+        }
+      ]
+    },
+    {
+      "id": "RG",
+      "name": "Regulation",
+      "def": "Intentionally managing emotional responses and adapting behavior to changing circumstances.",
+      "subs": [
+        {
+          "id": "RG01",
+          "name": "Response Choice",
+          "def": "Intentionally selecting behavioral responses during emotional experiences."
+        },
+        {
+          "id": "RG02",
+          "name": "Stress and Recovery",
+          "def": "Using constructive strategies to manage emotional demands and to regain effective functioning after difficult experiences."
+        },
+        {
+          "id": "RG03",
+          "name": "Adjusting to Change",
+          "def": "Adjusting one's approach when circumstances or expectations change."
+        },
+        {
+          "id": "RG04",
+          "name": "Values in Action",
+          "def": "Maintaining consistency between behavior and values under emotional pressure."
+        }
+      ]
+    },
+    {
+      "id": "MO",
+      "name": "Momentum",
+      "def": "Directing and sustaining personal effort toward meaningful outcomes.",
+      "subs": [
+        {
+          "id": "MO01",
+          "name": "Purpose",
+          "def": "Connecting personal effort to internally meaningful purposes."
+        },
+        {
+          "id": "MO02",
+          "name": "Follow-Through",
+          "def": "Maintaining direction toward personally meaningful goals and sustaining or adjusting effort when setbacks occur."
+        },
+        {
+          "id": "MO03",
+          "name": "Self-Starting",
+          "def": "Independently initiating constructive action when appropriate."
+        },
+        {
+          "id": "MO04",
+          "name": "Constructive Outlook",
+          "def": "Identifying realistic possibilities and opportunities during challenges."
+        }
+      ]
+    },
+    {
+      "id": "AT",
+      "name": "Attunement",
+      "def": "Understanding others' emotions, perspectives, needs and environments without relying on unsupported assumptions.",
+      "subs": [
+        {
+          "id": "AT01",
+          "name": "Checking Emotional Cues",
+          "def": "Identifying and verifying emotional information communicated by others."
+        },
+        {
+          "id": "AT02",
+          "name": "Empathic Response",
+          "def": "Acknowledging and responding with consideration to others' emotional experiences."
+        },
+        {
+          "id": "AT03",
+          "name": "Perspective and Inclusion",
+          "def": "Considering other viewpoints and experiences, and recognizing and accommodating differences in individual needs."
+        },
+        {
+          "id": "AT04",
+          "name": "Contextual Awareness",
+          "def": "Recognizing how social and organizational environments influence behavior."
+        }
+      ]
+    },
+    {
+      "id": "CN",
+      "name": "Connection",
+      "def": "Using emotional understanding to build constructive relationships and navigate interpersonal challenges.",
+      "subs": [
+        {
+          "id": "CN01",
+          "name": "Clear Communication",
+          "def": "Exchanging information and emotions respectfully and effectively."
+        },
+        {
+          "id": "CN02",
+          "name": "Conflict Navigation",
+          "def": "Addressing disagreements while considering interpersonal needs and outcomes."
+        },
+        {
+          "id": "CN03",
+          "name": "Collaboration and Support",
+          "def": "Contributing to shared objectives and supporting others' learning, confidence and development."
+        },
+        {
+          "id": "CN04",
+          "name": "Trust-Building",
+          "def": "Establishing credibility and encouraging action through ethical interpersonal practices."
+        }
+      ]
+    }
+  ]
+}

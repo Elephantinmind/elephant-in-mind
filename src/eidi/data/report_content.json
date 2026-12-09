@@ -1,0 +1,476 @@
+{
+  "version": "Draft 1 revised, 2026-12-09",
+  "lead": "Your responses indicate that ",
+  "interpretations": {
+    "OVERALL": {
+      "ES": "you very consistently apply the behaviors measured across all five competencies. Your competency and subcompetency scores show where small differences remain.",
+      "DS": "you frequently apply the behaviors measured here. Your competency scores show which areas are most consistent and which offer the most room to grow.",
+      "DC": "you apply these behaviors in some areas and situations more than in others. Your competency scores tell you more than the overall score does: they show where your habits are already steady.",
+      "GO": "many of these behaviors are occasional practices for you at present. The most useful next step is to choose one or two subcompetencies and start there.",
+      "PD": "most of these behaviors are infrequent for you at present. That describes how often you reported doing them, not your worth or your potential. The plan at the end of this report suggests a small number of places to begin."
+    },
+    "IN": {
+      "ES": "you very consistently notice what you feel, look back on your own behavior, and consider how you affect others. This gives you dependable information to draw on when you decide how to act.",
+      "DS": "you frequently pay attention to your emotions, your patterns and your effect on others. Your subcompetency scores show where that attention is steadiest and where it varies.",
+      "DC": "you observe yourself closely in some situations and less in others. Your subcompetency scores show which parts are already regular habits and which would benefit from more attention.",
+      "GO": "noticing your emotions, patterns and impact is an occasional practice for you at present. One small, regular habit of self-observation is a practical place to start.",
+      "PD": "you seldom stop to observe your own emotions, patterns and impact. This is a workable starting point, and short, regular practice is the usual way to build from it. The activities in this report suggest where to begin."
+    },
+    "IN01": {
+      "ES": "you very consistently identify what you are feeling and what brought it on. Naming an emotion precisely gives you more choice about what to do next.",
+      "DS": "you frequently identify your emotions and what set them off. This may be harder in particular situations, such as fast-moving or high-pressure ones.",
+      "DC": "you sometimes identify your emotions and their causes as they arise, and at other times recognize them only later. Regular check-ins would make this steadier.",
+      "GO": "you identify your emotions and what prompts them only occasionally. Feelings may register as general tension or unease before you can name them.",
+      "PD": "you seldom stop to name what you are feeling or what led to it. One brief check-in a day can make emotions easier to recognize over time."
+    },
+    "IN02": {
+      "ES": "you very consistently look back on your experiences to understand what you did and why. This habit helps you repeat what works and change what does not.",
+      "DS": "you frequently review your experiences and your part in them. Reflection may be less regular when things go well or when time is short.",
+      "DC": "you reflect on some experiences, most likely the ones that stand out. Reviewing ordinary situations as well would show you more of your patterns.",
+      "GO": "you look back on your experiences only occasionally. Without regular review, the same situations can repeat without the reason becoming clear.",
+      "PD": "you seldom look back on what you did and why. A few minutes of review at the end of a day or a week is a manageable way to begin."
+    },
+    "IN03": {
+      "ES": "you very consistently take stock of what you do well and where your limits are, and check your view against other people's. This supports realistic commitments and well-timed requests for help.",
+      "DS": "you frequently take stock of your strengths and limits. Asking for other people's views more regularly could bring out things that are hard to see alone.",
+      "DC": "you have a working sense of your strengths and limits and test it now and then. Feedback that surprises you is useful: it shows where your picture is incomplete.",
+      "GO": "you take stock of your strengths and limits, or ask how others see them, only occasionally. A clearer picture would help you choose where to rely on yourself and where to ask for support.",
+      "PD": "you seldom take stock of your strengths and limits or ask how others see them. One conversation with someone you trust is a good first step."
+    },
+    "IN04": {
+      "ES": "you very consistently consider how your words, mood and decisions affect other people, and that you ask them directly. This may make it easier for people to raise concerns with you.",
+      "DS": "you frequently consider your effect on other people. Asking them directly, instead of relying on your own reading, would add to what you already notice.",
+      "DC": "you consider your effect on others in some situations, most likely the ones where it is plain to see. A quick check after ordinary conversations would fill in the rest.",
+      "GO": "you consider how your behavior affects others only occasionally. You may sometimes learn that something bothered a person well after it happened.",
+      "PD": "you seldom stop to consider how your words, mood and decisions affect other people. Asking one person how a recent conversation came across is a simple way to start."
+    },
+    "RG": {
+      "ES": "you very consistently choose how to respond when emotions run high, manage stress, adjust to change and act on your values under pressure. This gives you steadiness to draw on in difficult moments.",
+      "DS": "you frequently manage your responses, your stress and your reactions to change. Your subcompetency scores show which of these holds up best under pressure.",
+      "DC": "you manage your responses and stress well in some situations and find it harder in others. Your subcompetency scores show where a small change in routine would help most.",
+      "GO": "choosing your response, managing stress and adjusting to change are occasional practices for you at present. Starting with one of them, in one kind of situation, is more workable than changing everything at once.",
+      "PD": "you seldom pause to choose a response, manage stress or adjust your approach when things change. This is a workable starting point, and short, regular practice is the usual way to build from it. The activities in this report suggest where to begin."
+    },
+    "RG01": {
+      "ES": "you very consistently pause and choose your response when emotions are strong. This helps you act on what you want to happen, not only on what you feel in the moment.",
+      "DS": "you frequently pause and choose how to respond when emotions are strong. The pause may be harder to find when you are surprised or short of time.",
+      "DC": "you choose your response in some emotional moments and react quickly in others. Noticing which situations go which way is a useful next step.",
+      "GO": "you pause to choose a response only occasionally when emotions are strong. You may sometimes wish afterward that you had said or done something differently.",
+      "PD": "you seldom pause before responding when emotions are strong. One simple pause, such as a slow breath before you speak, is a practical place to begin."
+    },
+    "RG02": {
+      "ES": "you very consistently use strategies to manage stress and to recover after difficult experiences. This helps you stay effective through demanding periods.",
+      "DS": "you frequently use strategies to manage stress and recover from setbacks. Your routines may slip during the busiest periods, when they are needed most.",
+      "DC": "you manage stress and recover well at some times and less so at others. Deciding what you will do before pressure builds would make this steadier.",
+      "GO": "you use strategies to manage stress or recover from difficult experiences only occasionally. Stress may build for some time before you act on it.",
+      "PD": "you seldom use a strategy to manage stress or to recover after a difficult experience. One small routine, such as a short break at a set time, is a good first step."
+    },
+    "RG03": {
+      "ES": "you very consistently adjust your approach when plans, priorities or information change. This helps you stay effective when circumstances shift.",
+      "DS": "you frequently adjust your approach when things change. Changes you did not want or expect may take longer to work with.",
+      "DC": "you adjust readily to some changes and hold to your original plan in others. It can help to notice which kinds of change are hardest for you.",
+      "GO": "you adjust your approach only occasionally when circumstances change. You may find yourself continuing with a plan after the situation has moved on.",
+      "PD": "you seldom change your approach when circumstances change. Asking one question, \"What is different now?\", is a simple way to begin."
+    },
+    "RG04": {
+      "ES": "you very consistently act on your values when you are under pressure. This may give others a clear sense of what to expect from you.",
+      "DS": "you frequently act on your values under pressure. Fatigue or frustration may sometimes pull your actions away from what matters to you.",
+      "DC": "you act on your values under pressure in some situations and less in others. Naming the values that matter most to you would make them easier to act on in the moment.",
+      "GO": "you check your actions against your values only occasionally when you are under pressure. You may sometimes act in a way that you later feel does not represent you.",
+      "PD": "you seldom check your actions against your values when you are under pressure. Writing down two or three values that matter to you is a useful place to start."
+    },
+    "MO": {
+      "ES": "you very consistently connect your effort to what matters to you, follow through on goals, start things without being asked and look for what is possible. This sustains your effort over long or difficult stretches.",
+      "DS": "you frequently direct and sustain your effort toward goals that matter to you. Your subcompetency scores show which part of that is strongest.",
+      "DC": "you direct and sustain your effort well in some areas and less in others. Your subcompetency scores show whether purpose, follow-through, starting or outlook would benefit most from attention.",
+      "GO": "connecting your effort to a purpose, following through and starting things yourself are occasional practices for you at present. One clear goal that matters to you is a practical place to start.",
+      "PD": "you seldom connect your effort to a purpose, follow goals through or start things without being asked. This is a workable starting point, and short, regular practice is the usual way to build from it. The activities in this report suggest where to begin."
+    },
+    "MO01": {
+      "ES": "you very consistently connect what you do to a purpose that matters to you. This helps you keep going when a task is routine or goes unnoticed.",
+      "DS": "you frequently connect your effort to what matters to you. The link may be harder to see in routine tasks.",
+      "DC": "you connect some of your effort to a purpose that matters to you, while other tasks feel like obligations. Making the link explicit for more of your work would help.",
+      "GO": "you connect your effort to a personal purpose only occasionally. Much of what you do may feel driven by other people's expectations.",
+      "PD": "you seldom connect your effort to a purpose that matters to you. Naming one thing you care about in your work or daily life is a good first step."
+    },
+    "MO02": {
+      "ES": "you very consistently keep working toward your goals, through obstacles and after the first enthusiasm fades. You also step back and change course when an approach is not working.",
+      "DS": "you frequently keep working toward your goals when obstacles arise. Progress may slow when several demands compete for your time.",
+      "DC": "you follow through on some goals and lose direction on others. Tracking your progress more regularly would show you where effort is slipping.",
+      "GO": "you keep working toward a goal through obstacles only occasionally. Goals may fade once other demands arrive.",
+      "PD": "you seldom keep working toward a goal once obstacles or other demands appear. One small goal with a weekly check is a manageable way to begin."
+    },
+    "MO03": {
+      "ES": "you very consistently act on what needs doing without waiting to be asked. Problems and opportunities you notice get attention early.",
+      "DS": "you frequently take the first step on problems and improvements you notice. You may hold back when you are unsure whether it is your place to act.",
+      "DC": "you take the first step in some situations and wait for direction in others. Being clear about where you are free to act would help.",
+      "GO": "you take the first step on a problem or an idea only occasionally. You may more often wait until someone asks.",
+      "PD": "you seldom act on a problem or an idea before someone asks you to. Raising one thing you have noticed with a person who can act on it is a simple way to begin."
+    },
+    "MO04": {
+      "ES": "you very consistently look for what is possible in a difficult situation while keeping the risks in view. This helps you move from a problem to a next step.",
+      "DS": "you frequently look for realistic possibilities when you face a challenge. This may be harder when a setback is unexpected.",
+      "DC": "you look for possibilities in some challenges and focus mainly on the difficulties in others. A habit of asking what you can influence would make this steadier.",
+      "GO": "you look for what is possible in a difficult situation only occasionally. Your attention may go first to what could go wrong.",
+      "PD": "you seldom look for what is possible when you face a challenge. Asking one question, \"What part of this can I influence?\", is a practical place to start."
+    },
+    "AT": {
+      "ES": "you very consistently check how others are feeling, respond with consideration, look for other perspectives and take the setting into account. This gives you a well-grounded understanding of the people you deal with.",
+      "DS": "you frequently pay attention to others' feelings, perspectives and circumstances. Your subcompetency scores show where that attention is steadiest.",
+      "DC": "you pay close attention to others in some situations and rely on your own assumptions in others. Your subcompetency scores show where checking and asking would add most.",
+      "GO": "checking how others feel, asking about their perspective and considering their situation are occasional practices for you at present. Asking one more question in each conversation is a practical place to start.",
+      "PD": "you seldom check how others feel, ask about their perspective or consider their situation. This is a workable starting point, and short, regular practice is the usual way to build from it. The activities in this report suggest where to begin."
+    },
+    "AT01": {
+      "ES": "you very consistently notice signs of how others are feeling and check your reading before acting on it. Checking keeps misunderstandings from taking hold.",
+      "DS": "you frequently notice how others are feeling and check your interpretation. Checking may drop away when you feel sure of your reading.",
+      "DC": "you sometimes notice and check how others are feeling, and at other times act on a first impression. Asking more often would make your reading more reliable.",
+      "GO": "you check how others are feeling only occasionally. You may find that a first impression sometimes turns out to be mistaken.",
+      "PD": "you seldom check how others are feeling before you act. One direct question, such as \"How are you finding this?\", is a simple way to start."
+    },
+    "AT02": {
+      "ES": "you very consistently acknowledge how others feel and respond with consideration. This may make it easier for people to bring difficulties to you.",
+      "DS": "you frequently acknowledge others' feelings and respond with consideration. Under time pressure you may move to solutions sooner than the other person wants.",
+      "DC": "you acknowledge others' feelings in some situations and move past them in others. Pausing to acknowledge before you respond would make this steadier.",
+      "GO": "you acknowledge how others feel only occasionally. Conversations may tend to move quickly to the task or the solution.",
+      "PD": "you seldom acknowledge how others feel before responding. One sentence of acknowledgment, such as \"That sounds difficult\", is a good first step."
+    },
+    "AT03": {
+      "ES": "you very consistently seek out other people's views and adjust to their different needs. This helps you make decisions that work for more of the people affected.",
+      "DS": "you frequently consider other viewpoints and needs. This may be harder when you feel strongly about an issue.",
+      "DC": "you consider other viewpoints and needs in some situations and assume others see things as you do in others. Asking more questions would close the gap.",
+      "GO": "you ask about other people's views or needs only occasionally. You may find that others see a situation differently than you expected.",
+      "PD": "you seldom ask how others see a situation or what they need. Asking one person \"How do you see this?\" is a practical place to begin."
+    },
+    "AT04": {
+      "ES": "you very consistently take account of the setting, the pressures on people and who has a stake before you act. This helps you choose the right moment and approach.",
+      "DS": "you frequently consider the setting and the pressures on people. This may be harder in groups or settings that are new to you.",
+      "DC": "you consider the setting and its pressures in some situations and look only at the individuals in others. Asking what is going on around a person would add to your understanding.",
+      "GO": "you consider how the setting affects people's behavior only occasionally. You may more often explain behavior by the person than by their situation.",
+      "PD": "you seldom consider how the setting affects what people do. Asking \"What is going on around this person?\" is a simple way to begin."
+    },
+    "CN": {
+      "ES": "you very consistently communicate clearly, address disagreements, contribute to shared work and act in ways that build trust. These habits support strong working relationships.",
+      "DS": "you frequently communicate clearly, work through disagreements and support the people you work with. Your subcompetency scores show which of these is most consistent.",
+      "DC": "you build constructive relationships in some situations and find it harder in others. Your subcompetency scores show whether communication, conflict, collaboration or trust would benefit most from attention.",
+      "GO": "raising concerns, addressing disagreements and supporting others are occasional practices for you at present. Choosing one relationship to work on is a practical place to start.",
+      "PD": "you seldom raise concerns directly, address disagreements or offer support to others. This is a workable starting point, and short, regular practice is the usual way to build from it. The activities in this report suggest where to begin."
+    },
+    "CN01": {
+      "ES": "you very consistently say what you need, listen fully and check that you were understood. Checking keeps small misunderstandings from growing.",
+      "DS": "you frequently communicate clearly and listen fully. Raising something that bothers you may be harder than sharing information.",
+      "DC": "you communicate clearly in some situations and hold back or assume you were understood in others. Checking that your message was received as you intended would help.",
+      "GO": "you state what you need or check that you were understood only occasionally. Others may sometimes be unsure what you want from them.",
+      "PD": "you seldom state what you need directly or check that you were understood. Ending one conversation a day with \"What did you take from that?\" is a simple start."
+    },
+    "CN02": {
+      "ES": "you very consistently address disagreements early and look for outcomes that meet the needs of those involved. Dealing with them early keeps them manageable.",
+      "DS": "you frequently address disagreements and consider what others need. You may wait longer when the relationship or the stakes feel significant.",
+      "DC": "you address some disagreements directly and leave others. Agreeing on a next step, even when a disagreement is not settled, would help.",
+      "GO": "you address disagreements directly only occasionally. They may go unspoken for some time.",
+      "PD": "you seldom address a disagreement directly. Asking the other person what matters most to them is a gentle way to begin."
+    },
+    "CN03": {
+      "ES": "you very consistently share information, follow through for the group and support other people's learning. This gives others something dependable to build on.",
+      "DS": "you frequently contribute to shared work and support others. When your own deadlines press, you may have less attention for what others need.",
+      "DC": "you contribute and offer support in some situations and work more on your own in others. Asking what others need from you would show where to do more.",
+      "GO": "you share information, invite input or support others' learning only occasionally. You may tend to complete your part on your own.",
+      "PD": "you seldom share information, invite input or support others' learning. Asking one person \"What do you need from me?\" is a good first step."
+    },
+    "CN04": {
+      "ES": "you very consistently explain your reasons, keep confidences and own your mistakes. These are the habits that trust is built on.",
+      "DS": "you frequently act in ways that build trust. Admitting a mistake or a missed commitment may be the hardest part.",
+      "DC": "you build trust through some habits more than others. Being open about your reasons and your mistakes would strengthen it.",
+      "GO": "you explain your reasons or acknowledge your mistakes to others only occasionally. People may sometimes be unsure why you are asking something of them.",
+      "PD": "you seldom explain your reasons or acknowledge your mistakes to others. Giving the reason behind your next request is a simple way to begin."
+    }
+  },
+  "strength": {
+    "IN01": "Use your clarity early in a tense moment. Name the feeling to yourself before you respond, and say it aloud when that would help others understand you.",
+    "IN02": "Share what you learn. Offering your observations after a project or a difficult conversation helps the people around you reflect as well.",
+    "IN03": "Put your self-knowledge to work when you plan. Take on the parts that fit your strengths, and arrange support for the rest before you need it.",
+    "IN04": "When you make a decision that affects other people, tell them how you weighed its effect on them. It builds trust and shows others how to do the same.",
+    "RG01": "Offer your steadiness to others. In a tense discussion, suggest a short break or restate the goal, so that everyone has room to choose a response.",
+    "RG02": "Tell others what works for you. Describing your own routines makes it easier for the people around you to build theirs.",
+    "RG03": "Help others through change. Share how you work out what is different and what you will do next.",
+    "RG04": "Say what you stand for. Naming the value behind a decision helps others understand it and makes it easier for them to do the same.",
+    "MO01": "Help others find the purpose in shared work. Say why a task matters to you, and ask what matters to them.",
+    "MO02": "Use your follow-through to keep shared goals in view. Offer to track progress, and raise it when a group's attention drifts.",
+    "MO03": "Bring others with you. When you start something, tell the people it affects and invite them to shape it.",
+    "MO04": "Offer your outlook when a group is stuck. Name the risks plainly, then point to what can still be done.",
+    "AT01": "Make checking normal in your group. When you ask how something is coming across, others see that it is fine to ask.",
+    "AT02": "Use your consideration where it counts most: with someone who is new, under strain or reluctant to speak.",
+    "AT03": "Use your habit of asking to bring in people who have not yet been heard.",
+    "AT04": "Share what you see. Explaining the pressures or expectations at work in a situation helps others make sense of it.",
+    "CN01": "Use your clarity for the group. Summarize what was agreed at the end of a discussion, so that everyone leaves with the same understanding.",
+    "CN02": "Offer to help when others are stuck in a disagreement. Asking each person what matters most to them can open a way forward.",
+    "CN03": "Look for someone whose confidence would grow with your support, and offer it without waiting to be asked.",
+    "CN04": "Use the trust you have built to raise things others find hard to say, and to back people who take that risk."
+  },
+  "activities": {
+    "IN01": [
+      "Three times a day, pause and name what you are feeling in one or two words. Choose a specific word over a general one: \"disappointed\" tells you more than \"bad\".",
+      "After a strong reaction, write one line about what happened just before it.",
+      "When a feeling is strong, ask what you are telling yourself about the event, and whether another reading of it is possible.",
+      "Keep a short list of situations that reliably affect your mood, and review it once a week."
+    ],
+    "IN02": [
+      "At the end of each week, write down one thing that went well, one that did not, and what you did in each.",
+      "After an important conversation, take two minutes to note what you intended, what happened, and what you would keep or change.",
+      "Once a month, read back through your notes and look for a situation that keeps recurring.",
+      "When something goes well, identify the specific action of yours that helped, so that you can use it again."
+    ],
+    "IN03": [
+      "Ask two people who see you in different settings to name one thing you do well and one thing you could do differently.",
+      "Before starting a task, rate how confident you are that it will go well. Afterward, compare the rating with what happened.",
+      "When feedback surprises you, write it down and look for one example that supports it before deciding what you think.",
+      "List three strengths and three limits, with a recent example of each. Update the list every few months."
+    ],
+    "IN04": [
+      "Before a meeting or an important conversation, note your mood and consider how it might come across.",
+      "After a conversation that mattered, ask the other person: \"How did that come across?\"",
+      "Before making a decision, list who it affects and how each person is likely to experience it.",
+      "When someone's reaction surprises you, ask about it before drawing a conclusion."
+    ],
+    "RG01": [
+      "When you feel a strong emotion, take one slow breath before you speak or act.",
+      "When you are upset, wait before replying to a message. Draft it, leave it, and reread it before sending.",
+      "Before a conversation you expect to be tense, decide what result you want and one thing you will avoid saying.",
+      "After a moment you handled well, note what helped you pause, so that you can use it again."
+    ],
+    "RG02": [
+      "List three early signs that you are under stress, such as tension, short replies or trouble concentrating.",
+      "Choose one strategy that helps you, such as a short walk or a few minutes away from your work, and use it at the first sign.",
+      "During demanding periods, schedule short breaks in advance instead of waiting until you need one.",
+      "After an upsetting event, use one method to work through it, such as talking with someone or writing for five minutes."
+    ],
+    "RG03": [
+      "When a plan changes, write down what is different now and what stays the same.",
+      "When your usual approach is not working, list two other ways to reach the same goal and try one.",
+      "Give yourself a set amount of time to react to an unwelcome change, then decide on one next step.",
+      "Once a week, review your plans against any new information and adjust one of them."
+    ],
+    "RG04": [
+      "Write down the three values that matter most to you in how you treat people and do your work.",
+      "Before a difficult conversation, choose the one value you most want your behavior to show.",
+      "After a pressured moment, ask whether your actions matched your values, and what you would repeat or change.",
+      "When you are tired or frustrated, review your commitments and tell people early about any you cannot keep."
+    ],
+    "MO01": [
+      "Write down what matters most to you in your work or daily life, in two or three sentences.",
+      "At the start of each week, choose one task and write one line on how it connects to something you care about.",
+      "When a task feels routine, name the person or the result it serves.",
+      "Once a month, look at where your time went and how much of it fit what matters to you."
+    ],
+    "MO02": [
+      "Choose one goal that matters to you and write down the next step you can take this week.",
+      "Set a weekly time to check your progress and decide the next step.",
+      "Protect one block of time each week for your most important goal.",
+      "When your effort is not producing results, write down what you have tried and decide whether to continue, change approach or stop."
+    ],
+    "MO03": [
+      "Each week, pick one thing you have noticed that needs doing, within your role, and take the first step.",
+      "When you see a better way to do something, write it down and share it with someone who can act on it.",
+      "When you are unsure whether to act, ask yourself: \"Is this mine to do, or should I raise it with someone?\"",
+      "Choose one skill you will need soon and spend twenty minutes on it this week."
+    ],
+    "MO04": [
+      "When you face a problem, write two lists: what you can influence and what you cannot. Start with the first.",
+      "For each risk you identify, write down one thing that could go well.",
+      "Recall a past difficulty you worked through and note what helped.",
+      "At the end of a hard week, write down one thing the difficulty made possible or taught you."
+    ],
+    "AT01": [
+      "Once a day, ask someone a direct question about how they are finding a situation.",
+      "When you think you know how someone feels, say what you have noticed and ask whether you have it right.",
+      "When a message seems curt or upset, ask the sender before assuming what they meant.",
+      "When someone responds differently from their usual way, mention it privately and ask how they are."
+    ],
+    "AT02": [
+      "When someone describes a difficulty, acknowledge it in one sentence before saying anything else.",
+      "Ask \"What would be most helpful right now?\" before offering advice.",
+      "When someone is upset, let them finish before you respond.",
+      "When someone shares good news, ask one question about it."
+    ],
+    "AT03": [
+      "In a disagreement, restate the other person's view and ask whether you have it right before giving your own.",
+      "When someone's behavior puzzles you, write down two explanations other than your first one.",
+      "Ask one person you work with how they prefer to receive information and to be asked for input.",
+      "When you share information with a group, offer it in more than one form, such as written and spoken."
+    ],
+    "AT04": [
+      "Before raising an issue, decide on the best time and setting for it.",
+      "When someone acts out of character, list what may be happening around them before drawing a conclusion.",
+      "For a decision you are involved in, write down who has a stake in it and what each person needs.",
+      "In a group you belong to, name two unwritten expectations that shape how people behave."
+    ],
+    "CN01": [
+      "Before an important conversation, write down the one thing you need the other person to know or do.",
+      "In each conversation, let the other person finish before you reply.",
+      "After explaining something, ask the other person what they took from it.",
+      "When something is bothering you, raise it with the person involved within two days."
+    ],
+    "CN02": [
+      "When you become aware of a disagreement, raise it with the person within a few days.",
+      "Open by asking what matters most to the other person, and say what matters most to you.",
+      "During a disagreement, describe the issue without describing the person.",
+      "When you cannot settle something, agree on one next step and a time to return to it."
+    ],
+    "CN03": [
+      "At the start of shared work, ask each person what they need from you and by when.",
+      "Each week, share one piece of information or knowledge that would help someone else.",
+      "Before finishing your part of shared work, ask one other person for their view.",
+      "When someone is trying something new, tell them one specific thing they are doing well."
+    ],
+    "CN04": [
+      "Each time you ask someone to do something, give your reason.",
+      "When you make a mistake that affects someone, tell them within a day and say what you will do about it.",
+      "When you cannot meet a commitment, tell the person as soon as you know.",
+      "When you want support for an idea, show how it connects to what matters to the other person, and name its drawbacks."
+    ]
+  },
+  "plan": {
+    "IN01": [
+      "Check in three times a day and note the feeling in a word or two.",
+      "For each strong reaction, also note what set it off and how you interpreted the event.",
+      "In at least one situation a day, name the feeling in the moment, before you respond."
+    ],
+    "IN02": [
+      "Hold a ten-minute weekly review: one thing that went well, one that did not, and your part in each.",
+      "Add a two-minute note after each important conversation or decision.",
+      "Choose one pattern from your notes and try a different approach the next time it comes up."
+    ],
+    "IN03": [
+      "Write your list of three strengths and three limits, each with a recent example.",
+      "Ask two people for their view and compare it with your list. Note anything that surprised you.",
+      "Choose one limit and one strength. Arrange support for the first and find a new use for the second."
+    ],
+    "IN04": [
+      "Before each important conversation, note your mood. Afterward, note how the other person responded.",
+      "Once a week, ask someone how a recent conversation or decision of yours came across.",
+      "Before each decision that affects others, list who is affected and how."
+    ],
+    "RG01": [
+      "Notice the moments when you react quickly, and write down what was happening.",
+      "Use one pause, such as a slow breath, in each tense moment.",
+      "Before each difficult conversation, decide the result you want and respond with that in mind."
+    ],
+    "RG02": [
+      "Learn your early signs of stress and note when they appear.",
+      "Use one chosen strategy each time you notice a sign.",
+      "Add a recovery routine after difficult days, and ask for support when demands are more than you can manage alone."
+    ],
+    "RG03": [
+      "Each time something changes, write down what is different and what stays the same.",
+      "For each change, choose one next step within a day.",
+      "Review your plans weekly and revise them when new information calls for it."
+    ],
+    "RG04": [
+      "Name your three most important values and notice when pressure pulls you away from them.",
+      "Before each demanding situation, choose the value you want to act on.",
+      "Each week, review one pressured moment against your values and decide what to keep or change."
+    ],
+    "MO01": [
+      "Write down what matters most to you and reread it each week.",
+      "Each week, link one task to that purpose before you begin it.",
+      "Move one piece of your time or effort toward work that fits what you care about."
+    ],
+    "MO02": [
+      "Choose one goal, define the next step each week and record what you did.",
+      "Protect a weekly block of time for the goal and keep it.",
+      "When you meet an obstacle, decide within a week whether to continue, change approach or stop."
+    ],
+    "MO03": [
+      "Keep a list of things you notice that need doing or could be improved.",
+      "Each week, act on one item or raise it with someone who can.",
+      "Start one improvement of your own and see it through."
+    ],
+    "MO04": [
+      "For each challenge, list what you can and cannot influence.",
+      "Choose one item you can influence and act on it within a week.",
+      "After each setback, write down what you learned and one opportunity it opened."
+    ],
+    "AT01": [
+      "Notice the moments when you assume how someone feels, and note them.",
+      "In one conversation a day, check your reading by asking.",
+      "Check before acting on any impression that matters."
+    ],
+    "AT02": [
+      "Notice how you respond when people tell you about a difficulty or a success.",
+      "In each such conversation, acknowledge first, in one sentence.",
+      "Ask what would help before offering advice, and adjust to the answer."
+    ],
+    "AT03": [
+      "Each week, ask two people how they see a situation you are involved in.",
+      "Ask the people you work with most how they prefer to work and communicate.",
+      "Change one regular practice, such as how you share information, to fit what you learned."
+    ],
+    "AT04": [
+      "Before each issue you raise, choose the time and setting on purpose.",
+      "For each decision, list who has a stake and what they need.",
+      "When behavior surprises you, look at the situation first and the person second."
+    ],
+    "CN01": [
+      "Before important conversations, write down the one thing you need to say.",
+      "Check understanding at the end of each important conversation.",
+      "Raise concerns with the person involved soon after they arise, and say how the situation affects you."
+    ],
+    "CN02": [
+      "Notice the disagreements you leave unaddressed, and note what holds you back.",
+      "Raise one of them, starting with what matters to each of you.",
+      "Address new disagreements within a few days, and close each with an agreed next step."
+    ],
+    "CN03": [
+      "Ask the people you work with what they need from you, and deliver it.",
+      "Invite input on your own work once a week.",
+      "Choose one person to support in learning something, and check in with them regularly."
+    ],
+    "CN04": [
+      "Give the reason with every request you make.",
+      "Tell people promptly about mistakes and about commitments you cannot meet.",
+      "When seeking support for an idea, present its drawbacks alongside its benefits."
+    ]
+  },
+  "text": {
+    "competenciesIntro": [
+      "The EIDI looks at how consistently you apply emotional intelligence through ",
+      "five connected competencies: Insight, Regulation, Momentum, Attunement and Connection",
+      ". Each competency is one part of the definition above, and each is made up of four subcompetencies."
+    ],
+    "labelsIntro": "Every score runs from 0 to 100 and has one of five labels. A label describes how often you reported a behavior over the past three months.",
+    "overallNote": "Your overall score is the average of your five competency scores. It describes how often you reported these behaviors over the past three months. It is not a percentage of emotional intelligence and does not compare you with other people.",
+    "detailIntro": "Each subcompetency that scored 70 or above is followed by a way to use that strength. Each one under 70 is followed by four activities to try.",
+    "notEnough": [
+      "Not enough answers.",
+      "Too many of these statements were marked Not Applicable to give a score. This is not a low score."
+    ],
+    "planOpening": "Your plan is built from your three lowest subcompetencies, lowest first. You do not need to work on all of them at once. The first is a good place to start.",
+    "planStages": [
+      "Days 1 to 30: Build awareness",
+      "Days 31 to 60: Practice",
+      "Days 61 to 90: Apply and ask for feedback"
+    ],
+    "planFeedback": "Ask one or two people you trust what they have noticed.",
+    "planDay90": [
+      "Day 90:",
+      "Retake the assessment and compare your results with care. Small changes in a score can come from answering a few statements differently."
+    ],
+    "keepOpening": "All of your bottom three scored 70 or above, so your plan is about keeping these habits steady.",
+    "keepStages": [
+      [
+        "Days 1 to 30",
+        "Choose the two subcompetencies you most want to keep strong, and note what you do that keeps them so."
+      ],
+      [
+        "Days 31 to 60",
+        "Use one of your strengths in a new setting, or to support someone else."
+      ],
+      [
+        "Days 61 to 90",
+        "Ask one or two people you trust where they see room for you to grow."
+      ]
+    ],
+    "bottomNote": "These three shape your 90-day plan at the end of this report.",
+    "finePrint": "This report describes what you reported doing. It does not diagnose, compare you with other people, or measure ability. The labels are not norms and have not been validated. This assessment is for learning and development. It is not a diagnostic tool and is not designed for hiring, promotion or performance decisions."
+  }
+}

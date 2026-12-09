@@ -1,0 +1,505 @@
+{
+  "version": "Draft 2, 2026-12-09",
+  "items": [
+    {
+      "id": "IN01-Q01",
+      "sub": "IN01",
+      "text": "I identify the specific emotion I am experiencing before deciding how to respond."
+    },
+    {
+      "id": "IN01-Q02",
+      "sub": "IN01",
+      "text": "When I feel upset, I work out whether it is closer to anger, worry, disappointment, or something else."
+    },
+    {
+      "id": "IN01-Q03",
+      "sub": "IN01",
+      "text": "I notice a change in my mood soon after it begins."
+    },
+    {
+      "id": "IN01-Q04",
+      "sub": "IN01",
+      "text": "When I have a strong reaction, I identify what set it off."
+    },
+    {
+      "id": "IN01-Q05",
+      "sub": "IN01",
+      "text": "I notice when the way I am interpreting an event is shaping how I feel about it."
+    },
+    {
+      "id": "IN02-Q01",
+      "sub": "IN02",
+      "text": "After an important interaction, I think back on what I did and why."
+    },
+    {
+      "id": "IN02-Q02",
+      "sub": "IN02",
+      "text": "When something goes poorly, I look at how my own choices contributed."
+    },
+    {
+      "id": "IN02-Q03",
+      "sub": "IN02",
+      "text": "I look for patterns in how I have handled similar situations in the past."
+    },
+    {
+      "id": "IN02-Q04",
+      "sub": "IN02",
+      "text": "When something goes well, I work out what I did that helped."
+    },
+    {
+      "id": "IN02-Q05",
+      "sub": "IN02",
+      "text": "I set aside time to think about recent experiences and what they show me."
+    },
+    {
+      "id": "IN03-Q01",
+      "sub": "IN03",
+      "text": "I recognize when a task is beyond my current skills."
+    },
+    {
+      "id": "IN03-Q02",
+      "sub": "IN03",
+      "text": "I ask others how they see my strengths and limitations."
+    },
+    {
+      "id": "IN03-Q03",
+      "sub": "IN03",
+      "text": "When feedback differs from how I see myself, I consider that it may be accurate."
+    },
+    {
+      "id": "IN03-Q04",
+      "sub": "IN03",
+      "text": "I acknowledge my mistakes to myself, even when doing so is uncomfortable."
+    },
+    {
+      "id": "IN03-Q05",
+      "sub": "IN03",
+      "text": "I choose how to approach a task based on what I know I do well."
+    },
+    {
+      "id": "IN04-Q01",
+      "sub": "IN04",
+      "text": "I notice how my mood affects the people around me."
+    },
+    {
+      "id": "IN04-Q02",
+      "sub": "IN04",
+      "text": "After a conversation, I consider how what I said may have affected the other person."
+    },
+    {
+      "id": "IN04-Q03",
+      "sub": "IN04",
+      "text": "Before making a decision, I consider how it will affect the people involved."
+    },
+    {
+      "id": "IN04-Q04",
+      "sub": "IN04",
+      "text": "I ask people how my actions have affected them."
+    },
+    {
+      "id": "IN04-Q05",
+      "sub": "IN04",
+      "text": "I recognize when something I said came across differently than I intended."
+    },
+    {
+      "id": "RG01-Q01",
+      "sub": "RG01",
+      "text": "When a conversation becomes tense, I intentionally adjust how I respond."
+    },
+    {
+      "id": "RG01-Q02",
+      "sub": "RG01",
+      "text": "When I feel a strong emotion, I pause before I speak or act."
+    },
+    {
+      "id": "RG01-Q03",
+      "sub": "RG01",
+      "text": "When I am frustrated, I decide what I want to say before I say it."
+    },
+    {
+      "id": "RG01-Q04",
+      "sub": "RG01",
+      "text": "When I am upset, I wait before replying to a message."
+    },
+    {
+      "id": "RG01-Q05",
+      "sub": "RG01",
+      "text": "When I am under emotional pressure, I think about the result I want before I respond."
+    },
+    {
+      "id": "RG02-Q01",
+      "sub": "RG02",
+      "text": "When I notice I am under stress, I use a strategy that helps me manage it."
+    },
+    {
+      "id": "RG02-Q02",
+      "sub": "RG02",
+      "text": "I take short breaks to reset during demanding periods."
+    },
+    {
+      "id": "RG02-Q03",
+      "sub": "RG02",
+      "text": "I ask for help or support when demands become more than I can manage alone."
+    },
+    {
+      "id": "RG02-Q04",
+      "sub": "RG02",
+      "text": "After an upsetting event, I return my attention to what I need to do."
+    },
+    {
+      "id": "RG02-Q05",
+      "sub": "RG02",
+      "text": "I use a method, such as talking with someone or writing, to work through difficult feelings."
+    },
+    {
+      "id": "RG03-Q01",
+      "sub": "RG03",
+      "text": "When plans change, I adjust my approach to fit the new situation."
+    },
+    {
+      "id": "RG03-Q02",
+      "sub": "RG03",
+      "text": "When my usual way of doing something is not working, I try a different way."
+    },
+    {
+      "id": "RG03-Q03",
+      "sub": "RG03",
+      "text": "When priorities shift, I move my attention to the new priority."
+    },
+    {
+      "id": "RG03-Q04",
+      "sub": "RG03",
+      "text": "I revise my plan when new information shows that it needs to change."
+    },
+    {
+      "id": "RG03-Q05",
+      "sub": "RG03",
+      "text": "When a change I did not want happens, I work out how to operate in the new situation."
+    },
+    {
+      "id": "RG04-Q01",
+      "sub": "RG04",
+      "text": "When I am under pressure, my actions match the values I say are important to me."
+    },
+    {
+      "id": "RG04-Q02",
+      "sub": "RG04",
+      "text": "I keep my commitments even when I am tired or frustrated."
+    },
+    {
+      "id": "RG04-Q03",
+      "sub": "RG04",
+      "text": "I treat people with respect when I am upset with them."
+    },
+    {
+      "id": "RG04-Q04",
+      "sub": "RG04",
+      "text": "In a heated moment, I check whether what I am about to do fits my values."
+    },
+    {
+      "id": "RG04-Q05",
+      "sub": "RG04",
+      "text": "I stay with my principles when I feel pressured to set them aside."
+    },
+    {
+      "id": "MO01-Q01",
+      "sub": "MO01",
+      "text": "I connect my daily tasks to a purpose that matters to me."
+    },
+    {
+      "id": "MO01-Q02",
+      "sub": "MO01",
+      "text": "I put effort into tasks because they matter to me, whether or not anyone will notice."
+    },
+    {
+      "id": "MO01-Q03",
+      "sub": "MO01",
+      "text": "When a task feels routine, I remind myself why it is worth doing."
+    },
+    {
+      "id": "MO01-Q04",
+      "sub": "MO01",
+      "text": "When deciding where to put my energy, I consider what matters most to me."
+    },
+    {
+      "id": "MO01-Q05",
+      "sub": "MO01",
+      "text": "I look for work or activities that fit what I care about."
+    },
+    {
+      "id": "MO02-Q01",
+      "sub": "MO02",
+      "text": "I take meaningful steps toward my goals even when my initial enthusiasm has faded."
+    },
+    {
+      "id": "MO02-Q02",
+      "sub": "MO02",
+      "text": "I track my progress toward goals that matter to me."
+    },
+    {
+      "id": "MO02-Q03",
+      "sub": "MO02",
+      "text": "When other demands compete for my time, I protect time for my most important goals."
+    },
+    {
+      "id": "MO02-Q04",
+      "sub": "MO02",
+      "text": "When I hit an obstacle, I keep working toward the goal."
+    },
+    {
+      "id": "MO02-Q05",
+      "sub": "MO02",
+      "text": "When my effort is not producing results, I step back and decide whether to change course."
+    },
+    {
+      "id": "MO03-Q01",
+      "sub": "MO03",
+      "text": "When I see something that needs to be done, I act on it without waiting to be asked."
+    },
+    {
+      "id": "MO03-Q02",
+      "sub": "MO03",
+      "text": "When I notice a problem, I take a first step toward solving it."
+    },
+    {
+      "id": "MO03-Q03",
+      "sub": "MO03",
+      "text": "I suggest improvements when I see a better way to do something."
+    },
+    {
+      "id": "MO03-Q04",
+      "sub": "MO03",
+      "text": "I start learning a new skill when I see that I will need it."
+    },
+    {
+      "id": "MO03-Q05",
+      "sub": "MO03",
+      "text": "When I need information to move forward, I go and find it."
+    },
+    {
+      "id": "MO04-Q01",
+      "sub": "MO04",
+      "text": "When I face a challenge, I look for what is still possible."
+    },
+    {
+      "id": "MO04-Q02",
+      "sub": "MO04",
+      "text": "In a difficult situation, I identify the parts I can influence."
+    },
+    {
+      "id": "MO04-Q03",
+      "sub": "MO04",
+      "text": "When I assess a problem, I consider what could go well as well as what could go wrong."
+    },
+    {
+      "id": "MO04-Q04",
+      "sub": "MO04",
+      "text": "When facing a setback, I remind myself of similar difficulties I have worked through before."
+    },
+    {
+      "id": "MO04-Q05",
+      "sub": "MO04",
+      "text": "When something goes wrong, I look for an opportunity the situation might open."
+    },
+    {
+      "id": "AT01-Q01",
+      "sub": "AT01",
+      "text": "I check my interpretation of another person's feelings before acting on it."
+    },
+    {
+      "id": "AT01-Q02",
+      "sub": "AT01",
+      "text": "When I am unsure how someone feels, I ask them."
+    },
+    {
+      "id": "AT01-Q03",
+      "sub": "AT01",
+      "text": "I notice signs that someone's mood has changed."
+    },
+    {
+      "id": "AT01-Q04",
+      "sub": "AT01",
+      "text": "When I read a written message, I consider how the sender may be feeling."
+    },
+    {
+      "id": "AT01-Q05",
+      "sub": "AT01",
+      "text": "I notice when someone responds differently from their usual way."
+    },
+    {
+      "id": "AT02-Q01",
+      "sub": "AT02",
+      "text": "When someone tells me about a difficulty, I acknowledge how they feel."
+    },
+    {
+      "id": "AT02-Q02",
+      "sub": "AT02",
+      "text": "When someone is having a hard time, I ask what would be helpful to them."
+    },
+    {
+      "id": "AT02-Q03",
+      "sub": "AT02",
+      "text": "When someone is upset, I give them room to say what they are experiencing."
+    },
+    {
+      "id": "AT02-Q04",
+      "sub": "AT02",
+      "text": "I take a person's circumstances into account when deciding how to approach them."
+    },
+    {
+      "id": "AT02-Q05",
+      "sub": "AT02",
+      "text": "When someone shares good news, I respond with interest."
+    },
+    {
+      "id": "AT03-Q01",
+      "sub": "AT03",
+      "text": "When someone disagrees with me, I work to understand the reasoning behind their view."
+    },
+    {
+      "id": "AT03-Q02",
+      "sub": "AT03",
+      "text": "I ask questions to learn how another person sees a situation."
+    },
+    {
+      "id": "AT03-Q03",
+      "sub": "AT03",
+      "text": "When someone's behavior puzzles me, I consider explanations other than my first one."
+    },
+    {
+      "id": "AT03-Q04",
+      "sub": "AT03",
+      "text": "I ask people how they prefer to work or communicate."
+    },
+    {
+      "id": "AT03-Q05",
+      "sub": "AT03",
+      "text": "I adjust how I share information so that different people can use it."
+    },
+    {
+      "id": "AT04-Q01",
+      "sub": "AT04",
+      "text": "I consider how a group's norms or expectations may be affecting how people behave."
+    },
+    {
+      "id": "AT04-Q02",
+      "sub": "AT04",
+      "text": "Before raising an issue, I consider the timing and setting."
+    },
+    {
+      "id": "AT04-Q03",
+      "sub": "AT04",
+      "text": "I notice when workload or pressure in a group is affecting how people interact."
+    },
+    {
+      "id": "AT04-Q04",
+      "sub": "AT04",
+      "text": "I take into account who has a stake in an issue before I act on it."
+    },
+    {
+      "id": "AT04-Q05",
+      "sub": "AT04",
+      "text": "When someone acts out of character, I consider what may be happening around them."
+    },
+    {
+      "id": "CN01-Q01",
+      "sub": "CN01",
+      "text": "I say what I need in clear and direct terms."
+    },
+    {
+      "id": "CN01-Q02",
+      "sub": "CN01",
+      "text": "I listen until the other person has finished before I respond."
+    },
+    {
+      "id": "CN01-Q03",
+      "sub": "CN01",
+      "text": "I check that my message was understood as I intended."
+    },
+    {
+      "id": "CN01-Q04",
+      "sub": "CN01",
+      "text": "When something is bothering me, I raise it with the person involved."
+    },
+    {
+      "id": "CN01-Q05",
+      "sub": "CN01",
+      "text": "I tell people how a situation is affecting me when it is relevant."
+    },
+    {
+      "id": "CN02-Q01",
+      "sub": "CN02",
+      "text": "When disagreements occur, I work to identify an outcome that addresses the needs of those involved."
+    },
+    {
+      "id": "CN02-Q02",
+      "sub": "CN02",
+      "text": "In a disagreement, I ask what matters most to the other person."
+    },
+    {
+      "id": "CN02-Q03",
+      "sub": "CN02",
+      "text": "I address a disagreement soon after I become aware of it."
+    },
+    {
+      "id": "CN02-Q04",
+      "sub": "CN02",
+      "text": "In a conflict, I keep my comments on the issue at hand."
+    },
+    {
+      "id": "CN02-Q05",
+      "sub": "CN02",
+      "text": "When a disagreement cannot be settled right away, I agree with the other person on a next step."
+    },
+    {
+      "id": "CN03-Q01",
+      "sub": "CN03",
+      "text": "I share information that others need to do their part."
+    },
+    {
+      "id": "CN03-Q02",
+      "sub": "CN03",
+      "text": "I follow through on what I have agreed to do for a group."
+    },
+    {
+      "id": "CN03-Q03",
+      "sub": "CN03",
+      "text": "I invite input from others when working toward a shared goal."
+    },
+    {
+      "id": "CN03-Q04",
+      "sub": "CN03",
+      "text": "I share knowledge or skills that could help someone else learn."
+    },
+    {
+      "id": "CN03-Q05",
+      "sub": "CN03",
+      "text": "I encourage others when they are trying something new or difficult."
+    },
+    {
+      "id": "CN04-Q01",
+      "sub": "CN04",
+      "text": "I am open about my reasons when I ask others to take action."
+    },
+    {
+      "id": "CN04-Q02",
+      "sub": "CN04",
+      "text": "When I want others to support an idea, I explain how it connects to what matters to them."
+    },
+    {
+      "id": "CN04-Q03",
+      "sub": "CN04",
+      "text": "I keep private what people share with me in confidence."
+    },
+    {
+      "id": "CN04-Q04",
+      "sub": "CN04",
+      "text": "I tell others when I have made a mistake."
+    },
+    {
+      "id": "CN04-Q05",
+      "sub": "CN04",
+      "text": "I tell people when I cannot meet a commitment I made to them."
+    }
+  ]
+}
