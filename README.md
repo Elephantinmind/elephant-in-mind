@@ -1,6 +1,6 @@
 # Elephant in Mind
 
-The website at elephantinmind.com. It hosts assessments for professional development programs: the DISC Assessment at `/disc/`, the Emotional Intelligence Development Inventory (EIDI) at `/eidi/` and the Professional Conflict Navigation Inventory (PCNI) at `/pcni/`.
+The website at elephantinmind.com. It hosts assessments for professional development programs: the DISC Assessment at `/disc/`, the Emotional Intelligence Development Inventory (EIDI) at `/eidi/`, the Professional Conflict Navigation Inventory (PCNI) at `/pcni/` and the Change Adaptability and Management Inventory (CAMI) at `/cami/`.
 
 It runs on Cloudflare as a single Worker with static files. Pushing to the `main` branch deploys it.
 
@@ -8,8 +8,8 @@ It runs on Cloudflare as a single Worker with static files. Pushing to the `main
 
 | Path | What it holds |
 | --- | --- |
-| `public/` | The pages people see: the landing page, the DISC pages (`public/disc/`), the EIDI pages (`public/eidi/`), the PCNI pages (`public/pcni/`), styles, fonts and logo |
-| `src/index.js` | Entry point. Sends `/api/disc/*` to the DISC code, `/api/eidi/*` to the EIDI code, `/api/pcni/*` to the PCNI code and everything else to the static files |
+| `public/` | The pages people see: the landing page, the DISC pages (`public/disc/`), the EIDI pages (`public/eidi/`), the PCNI pages (`public/pcni/`), the CAMI pages (`public/cami/`), styles, fonts and logo |
+| `src/index.js` | Entry point. Sends `/api/disc/*` to the DISC code, `/api/eidi/*` to the EIDI code, `/api/pcni/*` to the PCNI code, `/api/cami/*` to the CAMI code and everything else to the static files |
 | `src/disc/api.js` | DISC server code: sign-in, question delivery, scoring, report, PDF, email, admin |
 | `src/disc/scoring.mjs` | The scoring rules. Every cutoff is in `SETTINGS` at the top |
 | `src/disc/render.mjs` | Builds the report HTML |
@@ -22,8 +22,12 @@ It runs on Cloudflare as a single Worker with static files. Pushing to the `main
 | `src/pcni/scoring.mjs` | The PCNI scoring rules. Every cutoff is in `SETTINGS` at the top |
 | `src/pcni/render.mjs` | Builds the PCNI report HTML |
 | `src/pcni/data/` | The PCNI framework (approaches, competencies, labels, parts), the 75 statements and 10 scenarios, and all report wording |
+| `src/cami/api.js` | CAMI server code: sign-in, item delivery, scoring, report, PDF, email, admin |
+| `src/cami/scoring.mjs` | The CAMI scoring rules. Every cutoff is in `SETTINGS` at the top |
+| `src/cami/render.mjs` | Builds the CAMI report HTML |
+| `src/cami/data/` | The CAMI framework (domains, competencies, labels, parts), the 96 statements and 24 scenarios with their points and reasons, and all report wording |
 | `src/lib/` | Shared pieces: signed tokens, PDF rendering, email sending |
-| `src/generated/` | Built files: report styles with fonts embedded, the logo, and the EIDI and PCNI report styles. Rebuild with `npm run build:assets` |
+| `src/generated/` | Built files: report styles with fonts embedded, the logo, and the EIDI, PCNI and CAMI report styles. Rebuild with `npm run build:assets` |
 | `test/` | `npm test` runs the server checks. `node test/dev-server.mjs` runs the site locally with email and PDF stubbed |
 
 ## How a participant's answers are handled
@@ -56,9 +60,20 @@ The PCNI works the same way as the EIDI, with these differences:
 - The PCNI pages reuse `/disc/report.css` and `/disc/app.css` for the shared look and add `/pcni/report.css` and `/pcni/app.css`. After changing `public/pcni/report.css`, run `npm run build:assets` so the PDF matches.
 - The report notes written for each scenario response (`report_content.json`, `scenario`) describe the original responses. If a response is reworded on the admin page so that its meaning changes, update its note there too.
 
+## The CAMI
+
+The CAMI works the same way as the PCNI, with these differences:
+
+- It has its own participant password and administrator email, stored under `cami:settings`. Its admin page is at `/cami/#admin` and uses the same `ADMIN_PASSWORD`. A sign-in to one assessment does not open another.
+- It has two parts: 96 statements (four for each of 24 subcompetencies) and 24 scenarios (one for each subcompetency) with four responses each. Statements are shuffled inside Part 1, scenarios inside Part 2, and each scenario's responses are shuffled.
+- A subcompetency score comes from its four statements. A competency score is 80% its behavioral score (the average of its subcompetencies) and 20% its situational score (the average of its four scenarios). Domains average two competencies and the overall score averages all six.
+- The report explains a scenario response with the `reason` stored beside it in `src/cami/data/questions.json`. If a response is reworded on the admin page so that its meaning changes, update its reason there too.
+- Stored keys are `cami:settings`, `cami:overrides` and short-lived `cami:sent:*` markers that stop a double email.
+- The CAMI pages reuse `/disc/report.css` and `/disc/app.css` for the shared look and add `/cami/report.css` and `/cami/app.css`. After changing `public/cami/report.css`, run `npm run build:assets` so the PDF matches.
+
 ## Cloudflare settings this site relies on
 
-- **Secret `ADMIN_PASSWORD`**: the administrator's password for `/disc/#admin`, `/eidi/#admin` and `/pcni/#admin`. Set in the Cloudflare dashboard under the Worker's Settings, Variables and Secrets. Changing it signs everyone out.
+- **Secret `ADMIN_PASSWORD`**: the administrator's password for `/disc/#admin`, `/eidi/#admin`, `/pcni/#admin` and `/cami/#admin`. Set in the Cloudflare dashboard under the Worker's Settings, Variables and Secrets. Changing it signs everyone out.
 - **KV namespace bound as `STORE`**: created automatically on first deploy.
 - **Browser Run bound as `BROWSER`**: renders the PDF.
 - **Email Sending bound as `EMAIL`**: the domain must be onboarded under Email Service, Email Sending. Emailing participants needs the Workers Paid plan.
@@ -66,8 +81,8 @@ The PCNI works the same way as the EIDI, with these differences:
 
 ## Adding another assessment
 
-Give it its own folder under `src/` and `public/`, its own `/api/<name>/` prefix in `src/index.js`, its own keys in the store (prefix them with `<name>:`), and a tile on the landing page.
+Give it its own folder under `src/` and `public/`, its own `/api/<name>/` prefix in `src/index.js`, its own keys in the store (prefix them with `<name>:`), and a tile on the landing page. The tiles appear in the order they are written in `public/index.html`, so the order can be changed there at any time.
 
 ## Changing wording
 
-Question wording can be changed on each assessment's admin page. Report wording lives in `src/disc/data/report_content.json`, `src/eidi/data/report_content.json` and `src/pcni/data/report_content.json`. The printed booklet, answer key and paper report copies are produced separately and need reissuing after any wording change.
+Question wording can be changed on each assessment's admin page. Report wording lives in `src/disc/data/report_content.json`, `src/eidi/data/report_content.json`, `src/pcni/data/report_content.json` and `src/cami/data/report_content.json`. The printed booklet, answer key and paper report copies are produced separately and need reissuing after any wording change.

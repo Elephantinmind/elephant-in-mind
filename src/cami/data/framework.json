@@ -1,0 +1,332 @@
+{
+ "assessmentName": "Change Adaptability and Management Inventory",
+ "shortName": "CAMI",
+ "version": "1.0-draft1",
+ "scenarioQuestion": "What is the most appropriate initial response?",
+ "responses": [
+  "Never",
+  "Rarely",
+  "Sometimes",
+  "Often",
+  "Almost Always"
+ ],
+ "labels": [
+  {
+   "min": 85,
+   "range": "85 to 100",
+   "name": "Established Strength",
+   "means": "You reported doing this almost every time"
+  },
+  {
+   "min": 70,
+   "range": "70 to under 85",
+   "name": "Demonstrated Strength",
+   "means": "You reported doing this often"
+  },
+  {
+   "min": 50,
+   "range": "50 to under 70",
+   "name": "Developing Competency",
+   "means": "You reported doing this some of the time"
+  },
+  {
+   "min": 25,
+   "range": "25 to under 50",
+   "name": "Growth Opportunity",
+   "means": "You reported doing this now and then"
+  },
+  {
+   "min": 0,
+   "range": "0 to under 25",
+   "name": "Priority Development Area",
+   "means": "You reported doing this seldom, or had little chance to"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "title": "What you do",
+   "kind": "scale",
+   "perPage": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "instruction": "Think about your work over the past six months and choose how often you actually did what each statement describes. If little has changed at your work, think about the most recent changes you went through. Choose Not Applicable only if you have not had a reasonable opportunity to do what the statement describes."
+  },
+  {
+   "n": 2,
+   "title": "What you would do",
+   "kind": "scenario",
+   "perPage": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "instruction": "Each scenario describes a situation at work and four possible responses. Choose the response you consider most appropriate as a first step, given the circumstances and responsibilities described. Answer each scenario as it is written, even if your own job is different. Every scenario needs an answer."
+  }
+ ],
+ "domains": [
+  {
+   "id": "PN",
+   "name": "Personal Change Navigation",
+   "line": "How you make sense of change and adjust to it yourself",
+   "competencies": [
+    "CA",
+    "AR"
+   ]
+  },
+  {
+   "id": "IM",
+   "name": "Change Implementation",
+   "line": "How you turn a change into working practice",
+   "competencies": [
+    "CP",
+    "EI"
+   ]
+  },
+  {
+   "id": "CL",
+   "name": "Change Leadership",
+   "line": "How you help other people through change, whatever your job title",
+   "competencies": [
+    "CE",
+    "TS"
+   ]
+  }
+ ],
+ "competencies": [
+  {
+   "id": "CA",
+   "domain": "PN",
+   "name": "Change Awareness",
+   "line": "Noticing change, weighing the reasons for it, and understanding its effect on you",
+   "subs": [
+    {
+     "id": "CA01",
+     "name": "Change Recognition",
+     "definition": "Identifying emerging changes and implications for responsibilities and environment."
+    },
+    {
+     "id": "CA02",
+     "name": "Purpose Evaluation",
+     "definition": "Examining rationale, evidence, benefits and potential consequences."
+    },
+    {
+     "id": "CA03",
+     "name": "Personal Impact Awareness",
+     "definition": "Recognizing effects on emotions, expectations, priorities and working conditions."
+    },
+    {
+     "id": "CA04",
+     "name": "Uncertainty Navigation",
+     "definition": "Identifying information gaps and making reasoned decisions with incomplete information."
+    }
+   ]
+  },
+  {
+   "id": "AR",
+   "domain": "PN",
+   "name": "Adaptive Resilience",
+   "line": "Adjusting how you work and looking after yourself while change is under way",
+   "subs": [
+    {
+     "id": "AR01",
+     "name": "Behavioral Flexibility",
+     "definition": "Adjusting established approaches as circumstances change."
+    },
+    {
+     "id": "AR02",
+     "name": "Emotional Adjustment",
+     "definition": "Recognizing and constructively responding to emotions associated with change."
+    },
+    {
+     "id": "AR03",
+     "name": "Adaptive Agency",
+     "definition": "Acting on aspects of a situation one can reasonably influence."
+    },
+    {
+     "id": "AR04",
+     "name": "Sustainable Recovery",
+     "definition": "Using appropriate recovery, support and workload-management strategies."
+    }
+   ]
+  },
+  {
+   "id": "CP",
+   "domain": "IM",
+   "name": "Change Planning",
+   "line": "Getting clear on the goal, the effects, the steps and what you will need",
+   "subs": [
+    {
+     "id": "CP01",
+     "name": "Outcome Clarification",
+     "definition": "Understanding intended outcomes and success criteria."
+    },
+    {
+     "id": "CP02",
+     "name": "Impact Assessment",
+     "definition": "Identifying effects on processes, responsibilities, resources and stakeholders."
+    },
+    {
+     "id": "CP03",
+     "name": "Action Structuring",
+     "definition": "Organizing priorities, activities, dependencies and responsibilities."
+    },
+    {
+     "id": "CP04",
+     "name": "Readiness Preparation",
+     "definition": "Identifying and obtaining knowledge, skills, resources and support."
+    }
+   ]
+  },
+  {
+   "id": "EI",
+   "domain": "IM",
+   "name": "Execution and Integration",
+   "line": "Carrying a change through, learning as you go, and making it last",
+   "subs": [
+    {
+     "id": "EI01",
+     "name": "Implementation Discipline",
+     "definition": "Carrying out agreed actions within one's responsibilities."
+    },
+    {
+     "id": "EI02",
+     "name": "Applied Learning",
+     "definition": "Acquiring and applying new knowledge or skills."
+    },
+    {
+     "id": "EI03",
+     "name": "Iterative Improvement",
+     "definition": "Using feedback and evidence to adjust implementation."
+    },
+    {
+     "id": "EI04",
+     "name": "Sustainability",
+     "definition": "Incorporating effective changes into routine practice and identifying needed adjustments."
+    }
+   ]
+  },
+  {
+   "id": "CE",
+   "domain": "CL",
+   "name": "Change Engagement",
+   "line": "Communicating about change, understanding other views, and speaking up constructively",
+   "subs": [
+    {
+     "id": "CE01",
+     "name": "Purpose Communication",
+     "definition": "Communicating rationale, expectations and implications accurately and clearly."
+    },
+    {
+     "id": "CE02",
+     "name": "Stakeholder Understanding",
+     "definition": "Recognizing different needs, concerns and experiences."
+    },
+    {
+     "id": "CE03",
+     "name": "Participatory Engagement",
+     "definition": "Supporting meaningful contribution by affected individuals."
+    },
+    {
+     "id": "CE04",
+     "name": "Constructive Advocacy",
+     "definition": "Communicating support, concerns and recommendations through appropriate ethical channels."
+    }
+   ]
+  },
+  {
+   "id": "TS",
+   "domain": "CL",
+   "name": "Transition Support",
+   "line": "Helping colleagues cope, learn, get past obstacles and keep going",
+   "subs": [
+    {
+     "id": "TS01",
+     "name": "Empathetic Support",
+     "definition": "Acknowledging and responding appropriately to others' experiences."
+    },
+    {
+     "id": "TS02",
+     "name": "Capability Enablement",
+     "definition": "Helping others access knowledge, tools and resources."
+    },
+    {
+     "id": "TS03",
+     "name": "Barrier Navigation",
+     "definition": "Identifying and helping address obstacles to adjustment or implementation."
+    },
+    {
+     "id": "TS04",
+     "name": "Reinforcement and Follow-Through",
+     "definition": "Recognizing progress, supporting effective practices and revisiting unresolved needs."
+    }
+   ]
+  }
+ ],
+ "patterns": [
+  [
+   "comp",
+   "CP",
+   "comp",
+   "EI"
+  ],
+  [
+   "comp",
+   "EI",
+   "sub",
+   "CA02"
+  ],
+  [
+   "sub",
+   "AR01",
+   "sub",
+   "AR04"
+  ],
+  [
+   "comp",
+   "CE",
+   "sub",
+   "CE02"
+  ],
+  [
+   "sub",
+   "TS01",
+   "sub",
+   "TS03"
+  ],
+  [
+   "sub",
+   "CA02",
+   "sub",
+   "CA04"
+  ],
+  [
+   "dom",
+   "PN",
+   "dom",
+   "CL"
+  ],
+  [
+   "dom",
+   "CL",
+   "comp",
+   "AR"
+  ],
+  [
+   "osit",
+   "",
+   "obeh",
+   ""
+  ]
+ ]
+}

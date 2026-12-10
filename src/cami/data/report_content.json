@@ -1,0 +1,806 @@
+{
+ "opening": {
+  "definition": [
+   "Change capability is the capacity to understand, respond to, adapt to, implement, and support transitions in ways that maintain personal effectiveness, promote constructive engagement, and contribute to sustainable outcomes.",
+   "This report describes how often, over the past six months, you reported doing the things that help people handle change at work. It also shows which responses you judged most appropriate in 24 workplace scenarios."
+  ],
+  "notAgreement": [
+   "Handling change well does not mean accepting every change without question. Asking why, raising a concern through the right channel, setting a reasonable boundary and asking for support are all part of change capability, and this assessment counts them as such.",
+   "A lower score does not mean you resist change. It may reflect a heavy workload, limited authority, little recent change, or few chances to do what a statement describes."
+  ],
+  "overallNote": "Your overall score is the average of your six competency scores. Each competency score combines what you reported doing (80%) with the responses you chose in the scenarios (20%). It is not a percentage of your ability, and it does not compare you with other people."
+ },
+ "overall": {
+  "interp": [
+   "Your responses indicate that you handle change with consistent skill across your own adjustment, putting change into practice and supporting others. Look at your three lowest subcompetencies for the few places where there is still room to grow.",
+   "Your responses indicate that you often handle change well across most of the areas this assessment covers. Your 90-day plan points to the areas where steadier practice would add the most.",
+   "Your responses indicate that you use the skills of handling change some of the time, with strengths in some areas and gaps in others. Start with the first item in your 90-day plan instead of working on everything at once.",
+   "Your responses indicate that the skills of handling change are an occasional part of how you work at present. Choose one activity from your plan this week, and consider whether workload or limited opportunity has played a part.",
+   "Your responses indicate that you have seldom used these skills in the past six months, or have had little chance to. Talk your results through with a supervisor, coach or instructor and agree one small first step."
+  ]
+ },
+ "overallBeh": {
+  "interp": [
+   "Your responses indicate that you almost always do the things that help people handle change at work. Keep these habits in place when the pace of change rises, which is when they are easiest to drop.",
+   "Your responses indicate that you often do the things that help people handle change at work. Look for the situations where you do them less, and make those your focus.",
+   "Your responses indicate that you do the things that help people handle change some of the time. Making two or three of them routine will do more than trying to change everything.",
+   "Your responses indicate that these habits show up only now and then in your work at present. Begin with the first activity in your plan and repeat it until it feels normal.",
+   "Your responses indicate that you have seldom done these things in the past six months, or have had little opportunity to. If little has changed at your work, that may be the reason; if a lot has, agree one first step with someone you trust."
+  ]
+ },
+ "overallSit": {
+  "interp": [
+   "Your responses indicate that you chose the best-fitting response in nearly all of the 24 scenarios. Your judgment about what a situation calls for is strong, so the question to ask is how often you act on it.",
+   "Your responses indicate that you chose the best-fitting response in most of the scenarios. Read the scenarios where you chose differently to see what the best-fitting response adds.",
+   "Your responses indicate that your choices in the scenarios were mixed, with the best-fitting response in some and weaker ones in others. The scenario notes in this report show what each of those choices leaves out.",
+   "Your responses indicate that you often chose responses that deal with only part of the situation in the scenario. Read each scenario note and ask yourself what made the response you chose appealing.",
+   "Your responses indicate that you chose the least effective response in many of the scenarios. Go through the scenario notes with a coach or instructor, because the reasoning behind each best-fitting response applies to many situations."
+  ]
+ },
+ "dom": {
+  "PN": {
+   "interp": [
+    "Your responses indicate that you almost always make sense of change early and adjust to it in a way you can sustain. Use this steadiness to notice how change is landing for the people around you.",
+    "Your responses indicate that you often make sense of change and adjust to it well. Check the two competencies below to see whether awareness or resilience is carrying more of the load.",
+    "Your responses indicate that you make sense of change and adjust to it some of the time. Notice which comes harder for you, understanding a change or adapting to it, and start there.",
+    "Your responses indicate that understanding change and adjusting to it are occasional for you at present. Start with one question each time something changes: what does this mean for me?",
+    "Your responses indicate that you have seldom stopped to make sense of change or adjust your approach in the past six months. Begin by naming one current change and writing down what you know about it and how you feel about it."
+   ]
+  },
+  "IM": {
+   "interp": [
+    "Your responses indicate that you almost always plan change carefully and carry it through until it becomes routine. Others can learn from how you do this, so consider showing them your method.",
+    "Your responses indicate that you often plan change well and follow through on it. Look below to see whether planning or follow-through is the stronger half.",
+    "Your responses indicate that you plan and carry out change well some of the time. Work out whether changes tend to go wrong for you at the start, in planning, or later, in follow-through.",
+    "Your responses indicate that planning and carrying through change are occasional for you at present. For the next change you are part of, write down the goal and your first three steps.",
+    "Your responses indicate that you have seldom planned or followed through on a change in the past six months, or have had little chance to. Start with a small change of your own choosing and take it from goal to routine."
+   ]
+  },
+  "CL": {
+   "interp": [
+    "Your responses indicate that you almost always communicate clearly about change and help others through it. This does not depend on your job title, so keep making room for other people's views as you do it.",
+    "Your responses indicate that you often communicate well about change and support the people affected. See below whether engaging others or supporting them comes more easily to you.",
+    "Your responses indicate that you help others with change some of the time. You do not need authority to do more, and asking a colleague how a change is going for them is a start.",
+    "Your responses indicate that helping others with change is occasional for you at present. Choose one colleague affected by a current change and ask what would make it easier.",
+    "Your responses indicate that you have seldom been involved in helping others with change in the past six months, or have had little chance to. Begin by listening: ask one colleague how a recent change has affected them."
+   ]
+  }
+ },
+ "comp": {
+  "CA": {
+   "interp": [
+    "Your responses indicate that you almost always notice change early, weigh the reasons for it and understand its effect on you. This clear view is a sound base for every other part of handling change.",
+    "Your responses indicate that you often notice change, weigh the reasons for it and understand its effect on you. The four scores below show which of these you could do more consistently.",
+    "Your responses indicate that you take stock of change some of the time, and at other times it catches you unprepared. Slowing down when a change is first announced is the simplest way to improve this.",
+    "Your responses indicate that you take stock of change only now and then at present. Pick one change under way and write down what is changing, why, and what it means for you.",
+    "Your responses indicate that you have seldom taken stock of a change in the past six months, or have had little reason to. Start with the next announcement you receive and ask what is changing and why."
+   ],
+   "support": "Ask for the reasons behind a change, and for what is still undecided, in writing where possible."
+  },
+  "AR": {
+   "interp": [
+    "Your responses indicate that you almost always adjust how you work, manage the feelings that change brings, and protect your capacity to keep going. This strength includes knowing when to ask for support.",
+    "Your responses indicate that you often adjust well to change and look after yourself while it is under way. The four scores below show whether flexibility, emotions, initiative or recovery needs the most attention.",
+    "Your responses indicate that you adjust well to change some of the time, and at other times it takes a toll on you. Resilience is not putting up with everything, so begin by noticing what change is costing you.",
+    "Your responses indicate that adjusting to change is hard going for you at present, or that you have had limited room to adjust. Choose one thing within your control this week and one person to ask for support.",
+    "Your responses indicate that you have seldom been able to adjust to change in a way that works for you in the past six months. This can reflect the amount of change as much as your response to it, so talk with someone you trust about both."
+   ],
+   "support": "Ask what can be paused, simplified or shared while a change is under way, and what support is available."
+  },
+  "CP": {
+   "interp": [
+    "Your responses indicate that you almost always get clear on the goal, the effects, the steps and what you will need before a change begins. Your planning can steady a whole team, so offer it when a change is being prepared.",
+    "Your responses indicate that you often prepare well for a change before it begins. The four scores below show which part of planning you could do more consistently.",
+    "Your responses indicate that you plan for change some of the time and at other times start before things are clear. Before your next change, write down the goal and who it will affect.",
+    "Your responses indicate that you tend to begin a change with little planning at present, or have had few changes to plan. For the next one, spend fifteen minutes on the goal, the steps and what you will need.",
+    "Your responses indicate that you have seldom planned for a change in the past six months, or have had little chance to. Choose one upcoming change, however small, and write a three-line plan for it."
+   ],
+   "support": "Ask for a clear statement of the goal, time to prepare, and the training or resources the change requires."
+  },
+  "EI": {
+   "interp": [
+    "Your responses indicate that you almost always carry a change through, learn what it requires, improve it as you go and keep it in place. Changes you work on are likely to last, and colleagues can rely on your follow-through.",
+    "Your responses indicate that you often carry a change through and keep it in place. The four scores below show which part of follow-through could be steadier.",
+    "Your responses indicate that you follow through on change some of the time, and at other times a change fades or stalls. Notice the point at which changes tend to slip for you: doing, learning, adjusting or keeping going.",
+    "Your responses indicate that changes you start tend to fade before they become routine at present. Choose one recent change and decide on a daily or weekly moment to use it.",
+    "Your responses indicate that you have seldom carried a change through to routine in the past six months, or have had little chance to. Pick one small new practice and use it every working day for two weeks."
+   ],
+   "support": "Ask for time to practice, for feedback on how the change is going, and for a way to report what is not working."
+  },
+  "CE": {
+   "interp": [
+    "Your responses indicate that you almost always communicate accurately about change, seek out other views, involve the people affected and speak up constructively. This holds whatever your job title, and it helps a change belong to more than the people leading it.",
+    "Your responses indicate that you often communicate well about change and involve the people it affects. The four scores below show which of these could be steadier.",
+    "Your responses indicate that you engage others in change some of the time and keep your views and questions to yourself at other times. Asking one colleague what they think of a change is an easy start.",
+    "Your responses indicate that you tend to stay on the edge of conversations about change at present, or have had few to join. Choose one change that affects your team and ask one question about it in the open.",
+    "Your responses indicate that you have seldom taken part in conversations about change in the past six months, or have had little chance to. Start small: tell one colleague one confirmed fact about a current change, or ask them one question."
+   ],
+   "support": "Ask for accurate information you can pass on, and for a clear route for raising concerns and suggestions."
+  },
+  "TS": {
+   "interp": [
+    "Your responses indicate that you almost always acknowledge what colleagues are going through, help them learn, clear obstacles and follow up. People around you are likely to find change easier because of it.",
+    "Your responses indicate that you often support colleagues through change. The four scores below show which kind of support you could offer more consistently.",
+    "Your responses indicate that you support colleagues through change some of the time, and at other times focus on your own adjustment. One check-in with one colleague each week is a realistic start.",
+    "Your responses indicate that supporting others through change is occasional for you at present, or that you have had few chances to. Ask one colleague what is hardest about a current change and listen to the answer.",
+    "Your responses indicate that you have seldom supported others through change in the past six months, or have had little chance to. Begin by noticing who around you is affected by a current change."
+   ],
+   "support": "Ask who is responsible for removing obstacles, and for time to help colleagues learn the new way."
+  }
+ },
+ "sub": {
+  "CA01": {
+   "interp": [
+    "Your responses indicate that you almost always spot changes early and work out what they mean for your work. Others may benefit from your early read, so consider sharing what you notice.",
+    "Your responses indicate that you often spot changes early and work out what they mean for your work. To build on this, look one step further to how a change could affect your team.",
+    "Your responses indicate that you spot changes and their effect on your work some of the time. A weekly habit of asking \"what is shifting around me?\" is a good place to start.",
+    "Your responses indicate that changes tend to reach you late, after they are announced or already under way. Each time something is announced, work out what it means for your own tasks.",
+    "Your responses indicate that you have seldom looked ahead for changes or worked out their effect on your work in the past six months. Begin with one source of news about your organization and check it once a week."
+   ],
+   "strength": "Share what you notice early with your team, so that others have time to prepare.",
+   "activities": [
+    "At the end of each week, write down one thing at work that is starting to shift.",
+    "When a change is announced, list three ways it could affect your daily tasks.",
+    "Read one update from your organization each week and note anything that touches your team.",
+    "Ask your supervisor once a month what changes may be coming."
+   ],
+   "plan": [
+    "Keep a weekly note of what is starting to change around you.",
+    "For each change you noted, write down what it means for your own work.",
+    "Raise one early observation with your supervisor or team and ask whether they see it too."
+   ]
+  },
+  "CA02": {
+   "interp": [
+    "Your responses indicate that you almost always look into the reasons and evidence for a change before you make up your mind. Your questions can help others see a change more clearly, so ask them where colleagues can hear the answers.",
+    "Your responses indicate that you often look into the reasons and evidence for a change before you make up your mind. To build on this, weigh the costs as carefully as the benefits.",
+    "Your responses indicate that you look into the reasons for a change some of the time and at other times go with your first reaction. Asking \"what problem is this meant to solve?\" is a good habit to start with.",
+    "Your responses indicate that you tend to form a view of a change before you know the reasons for it. Next time, hold your view until you have asked one question about why the change is being made.",
+    "Your responses indicate that you have seldom examined the reasons for a change in the past six months, whether you welcomed it or not. Begin with one current change and find out what it is meant to achieve."
+   ],
+   "strength": "Ask your questions about a change in the open, so that colleagues hear the answers too.",
+   "activities": [
+    "For one current change, write down the problem it is meant to solve.",
+    "List two likely benefits and two likely costs of a proposed change before you discuss it.",
+    "Ask the person responsible for a change what evidence supports it.",
+    "When your first reaction to a change is strong, wait a day and then write down what you still need to know."
+   ],
+   "plan": [
+    "For each change you hear about, write down the reason given for it, or note that none was given.",
+    "Ask one question about the reasons or evidence behind a change before you form your view.",
+    "Explain to a colleague the case for and against one change, and ask whether you have been fair to both."
+   ]
+  },
+  "CA03": {
+   "interp": [
+    "Your responses indicate that you almost always recognize how a change is affecting your feelings, expectations and working conditions. Knowing this lets you say clearly what you need, so use it when you talk with your supervisor.",
+    "Your responses indicate that you often recognize how a change is affecting you. To build on this, name the specific part of a change that is behind each reaction.",
+    "Your responses indicate that you recognize how a change is affecting you some of the time. A short pause to ask \"what exactly is bothering me about this?\" will sharpen the picture.",
+    "Your responses indicate that the effects of change on you tend to go unexamined at present. When you notice a shift in your mood or energy at work, ask whether a recent change could be part of the cause.",
+    "Your responses indicate that you have seldom stopped to consider how change is affecting you in the past six months. Start by writing down one change at work and one way it has altered your day."
+   ],
+   "strength": "Tell your supervisor specifically what a change has altered for you, so that support can be aimed at the right thing.",
+   "activities": [
+    "Write down one current change and three ways it affects your day, your priorities or your mood.",
+    "When a change bothers you, finish the sentence \"The part that bothers me is...\"",
+    "Compare what you expected from your role six months ago with what it asks of you now.",
+    "Once a week, rate your energy and focus from 1 to 5 and note what has changed at work."
+   ],
+   "plan": [
+    "Keep a short weekly note of how current changes are affecting your energy, focus and priorities.",
+    "For each strong reaction, identify the specific part of the change behind it.",
+    "Tell your supervisor or a colleague one effect a change has had on you and what would help."
+   ]
+  },
+  "CA04": {
+   "interp": [
+    "Your responses indicate that you almost always work out what you need to know and make sound decisions when information is incomplete. Colleagues who stall when things are unclear could learn from how you do this.",
+    "Your responses indicate that you often handle incomplete information well, finding the gaps and still deciding. To build on this, set a review date whenever you decide without the full picture.",
+    "Your responses indicate that you handle incomplete information well some of the time, and at other times either wait too long or decide on a guess. Separating what is known from what is not is the place to start.",
+    "Your responses indicate that unclear situations tend to stall your decisions or push you to guess at present. For your next unclear decision, list what you know, what you do not, and what can safely be decided now.",
+    "Your responses indicate that you have seldom decided, or been in a position to decide, with incomplete information in the past six months. Practice on a small decision: write down what is known and unknown, decide, and review it in two weeks."
+   ],
+   "strength": "Show colleagues how you separate what is known from what is not when a change is still unclear.",
+   "activities": [
+    "For one unclear change, make two lists: what is confirmed and what is still unknown.",
+    "Write down the questions you need answered before a decision, and who could answer each.",
+    "Sort your pending decisions into those that can be reversed later and those that cannot.",
+    "When you decide without the full picture, put a review date in your calendar."
+   ],
+   "plan": [
+    "For each unclear situation, write down the facts, your assumptions and your unanswered questions.",
+    "Identify which decisions can be reversed, make those, and set a date to review each one.",
+    "Use this approach during a real change at work and ask a colleague for feedback on your decisions."
+   ]
+  },
+  "AR01": {
+   "interp": [
+    "Your responses indicate that you almost always change your methods when the work calls for it. Help colleagues see what you let go of and what you kept, since both matter.",
+    "Your responses indicate that you often change your methods when the work calls for it. To build on this, notice the routines you still hold on to after they have stopped fitting.",
+    "Your responses indicate that you change your methods some of the time and stay with familiar ones at other times. Pick one routine that no longer fits and try a different way for two weeks.",
+    "Your responses indicate that you tend to keep familiar methods after the work has changed. Start with a small task and do it the new way three times before you judge it.",
+    "Your responses indicate that you have seldom changed how you work in the past six months, or have had little call to. Ask a colleague which of your routines the work has moved past, and try changing one."
+   ],
+   "strength": "Tell colleagues what you kept from the old way as well as what you dropped, so that they can adjust with less risk.",
+   "activities": [
+    "List three of your routines and mark any that no longer fit how the work is now done.",
+    "Do one familiar task a different way this week and note what happened.",
+    "When your priorities change, rewrite your task list the same day.",
+    "Ask a colleague how they have adapted to a recent change and try one of their methods."
+   ],
+   "plan": [
+    "Notice which of your working methods no longer fit, and list them.",
+    "Replace one of them and stay with the new method for a month.",
+    "Ask your supervisor or a colleague whether your way of working now matches what the work needs."
+   ]
+  },
+  "AR02": {
+   "interp": [
+    "Your responses indicate that you almost always recognize the feelings that change brings and respond to them constructively. This is not the same as hiding them, and your example can make it easier for others to be honest.",
+    "Your responses indicate that you often recognize and manage the feelings that change brings. To build on this, notice the situations in which a strong feeling still shapes how you respond.",
+    "Your responses indicate that you manage the feelings that change brings some of the time. Naming the feeling to yourself before you respond is a simple and effective first step.",
+    "Your responses indicate that difficult feelings about change tend to go unaddressed, or to spill into how you respond, at present. Give yourself a set pause, such as an hour or a night, before replying to unwelcome news.",
+    "Your responses indicate that you have seldom used a deliberate way of handling difficult feelings about change in the past six months. Choose one thing that helps you settle, such as a walk or a conversation, and use it once this week."
+   ],
+   "strength": "Say plainly how a change feels and what you are doing about it, which makes it easier for colleagues to do the same.",
+   "activities": [
+    "When a change upsets you, write down the feeling in one word before you do anything else.",
+    "Choose two things that help you settle, such as a walk or a talk with a friend, and use one this week.",
+    "Wait at least an hour before replying to unwelcome news about a change.",
+    "Before raising a strong reaction, write down what you want the other person to understand."
+   ],
+   "plan": [
+    "Each time a change stirs a strong feeling, name the feeling and note what set it off.",
+    "Use a settling strategy before you respond, and note which ones work for you.",
+    "Raise one difficult reaction with the right person in a calm and fair way, then ask how it came across."
+   ]
+  },
+  "AR03": {
+   "interp": [
+    "Your responses indicate that you almost always find what you can influence in a change and act on it. Colleagues who feel stuck may need help finding their own choices within a change.",
+    "Your responses indicate that you often find what you can influence in a change and act on it. To build on this, take your first step a little sooner.",
+    "Your responses indicate that you act on what you can influence some of the time, and at other times wait for direction. Asking \"what part of this is mine to decide?\" is a good place to start.",
+    "Your responses indicate that you tend to wait for others to decide how a change will go. For one current change, list two things you can affect and act on one.",
+    "Your responses indicate that you have seldom acted on your own initiative during a change in the past six months, or have had little room to. Look for one small choice that is yours within a current change and make it."
+   ],
+   "strength": "Help a colleague who feels stuck to list what is within their control.",
+   "activities": [
+    "For one current change, draw two columns: what you can influence and what you cannot.",
+    "Choose one item from the \"can influence\" column and act on it this week.",
+    "Suggest one practical improvement to how a change is being carried out.",
+    "When you catch yourself waiting for direction, ask what first step you could take without it."
+   ],
+   "plan": [
+    "For each change that affects you, list what is within your influence.",
+    "Take one practical step on each list without waiting to be asked.",
+    "Propose one improvement to a change in progress, and ask your supervisor what else is yours to decide."
+   ]
+  },
+  "AR04": {
+   "interp": [
+    "Your responses indicate that you almost always notice the strain of change early and use rest, support and workload conversations to stay well. Keep these habits visible, because colleagues may take their cue from you.",
+    "Your responses indicate that you often look after your energy and ask for support when change is demanding. To build on this, raise workload sooner, before the strain shows.",
+    "Your responses indicate that you look after yourself during change some of the time and push through at other times. Learn your own early warning signs, such as small mistakes or shorter patience.",
+    "Your responses indicate that you tend to push through demanding periods of change without adjusting your rest or your load. Name one early warning sign and decide now what you will do when you see it.",
+    "Your responses indicate that you have seldom adjusted your rest, support or workload when change was demanding in the past six months. Tell your supervisor or someone you trust what the current pace is costing, and ask what can give."
+   ],
+   "strength": "Speak openly about how you manage your load during change, so that asking for help is seen as normal.",
+   "activities": [
+    "Write down your three early signs of strain, such as small mistakes, poor sleep or shorter patience.",
+    "Name two people you can ask for help when the demands of change rise.",
+    "When a change adds work, list what you could pause and take the list to your supervisor.",
+    "Protect one block of recovery time each week during a demanding change."
+   ],
+   "plan": [
+    "Track your early signs of strain each week and note what was happening at work.",
+    "Agree realistic priorities with your supervisor and identify who can support you.",
+    "Review your workload and recovery every two weeks, and ask someone you trust whether they see a difference."
+   ]
+  },
+  "CP01": {
+   "interp": [
+    "Your responses indicate that you almost always establish what a change is meant to achieve, and how success will be judged, before you start. Share that picture of success with others working on the change.",
+    "Your responses indicate that you often establish what a change is meant to achieve before you start. To build on this, confirm how success will be measured as well as what it looks like.",
+    "Your responses indicate that you clarify the goal of a change some of the time and at other times begin on your own assumption. Ask \"what should be different when this is done?\" before you start.",
+    "Your responses indicate that you tend to start work on a change before its goal is clear. For the next change, ask the person who requested it how they will judge success.",
+    "Your responses indicate that you have seldom clarified the intended outcome of a change in the past six months, or have had little chance to. Begin by writing down, for one current task, what a successful result would look like."
+   ],
+   "strength": "Write the goal and the measure of success where everyone working on the change can see them.",
+   "activities": [
+    "Before starting a change, write one sentence describing what will be different when it is done.",
+    "Ask the person who requested a change how they will judge whether it worked.",
+    "Repeat the goal of a change back to its owner in your own words and ask whether you have it right.",
+    "For one change under way, list what \"finished\" means."
+   ],
+   "plan": [
+    "For every new change or task, write down the intended result before you begin.",
+    "Confirm that result, and how it will be measured, with the person responsible.",
+    "At the end of one change, compare the outcome with the stated goal and ask its owner for feedback."
+   ]
+  },
+  "CP02": {
+   "interp": [
+    "Your responses indicate that you almost always work out who and what a change will affect before you act. Your habit of checking with the people affected can prevent problems for the whole team.",
+    "Your responses indicate that you often work out who and what a change will affect before you act. To build on this, look beyond your own team to the people who rely on your work.",
+    "Your responses indicate that you consider the effects of a change some of the time and discover them afterward at other times. Listing who depends on the work being changed is a good first step.",
+    "Your responses indicate that the effects of a change on other people and processes tend to come to light only after it is made. Before your next change, name two people who rely on the current way and ask them what would be affected.",
+    "Your responses indicate that you have seldom looked at who or what a change would affect in the past six months, or have had little chance to. Start with one task you do and list who uses its results."
+   ],
+   "strength": "Share your list of who and what a change affects, so that nobody is surprised.",
+   "activities": [
+    "For one planned change, list everyone who relies on the work as it is done now.",
+    "Ask one of those people what the change would mean for them.",
+    "Note which other processes use the same information, tools or deadlines.",
+    "Check what the change will need in time, money or equipment, and whether it is available."
+   ],
+   "plan": [
+    "For each change you work on, list the people and processes it touches.",
+    "Talk with at least one affected person before the change is made.",
+    "After one change, ask those affected what you missed, and add it to your checklist."
+   ]
+  },
+  "CP03": {
+   "interp": [
+    "Your responses indicate that you almost always break a change into ordered steps with clear responsibilities. Offer your plan as a starting point when a group is unsure how to begin.",
+    "Your responses indicate that you often break a change into ordered steps with clear responsibilities. To build on this, mark which steps depend on others being finished first.",
+    "Your responses indicate that you organize the work of a change some of the time and work it out as you go at other times. Writing the steps down in order is enough to start.",
+    "Your responses indicate that you tend to take on a change as one large task, without a set order. For the next one, list five steps and decide which comes first.",
+    "Your responses indicate that you have seldom organized the work of a change into steps in the past six months, or have had little chance to. Practice on a small task: list its steps, put them in order, and tick them off."
+   ],
+   "strength": "Offer your step-by-step plan as a draft the group can change.",
+   "activities": [
+    "Break one change into steps small enough to finish in a day or less.",
+    "Number the steps in the order they must happen.",
+    "Mark any step that cannot start until another is finished.",
+    "When working with others, write a name beside every step."
+   ],
+   "plan": [
+    "Write a step list for each change or project you take on.",
+    "Add the order, the dependencies and who is responsible for each step.",
+    "Run one change from your plan and ask those involved what would have made it clearer."
+   ]
+  },
+  "CP04": {
+   "interp": [
+    "Your responses indicate that you almost always identify and obtain the knowledge, resources and support a change requires before it begins. Tell others early what you found you needed, since they may need it too.",
+    "Your responses indicate that you often prepare what you will need before a change begins. To build on this, ask for what is missing earlier, while there is time to arrange it.",
+    "Your responses indicate that you prepare for a change some of the time and learn what you needed partway through at other times. A short list of \"what I need before day one\" will close most of the gap.",
+    "Your responses indicate that you tend to find out what a change requires after it has started. For the next one, ask a week ahead what access, training or guidance you will need.",
+    "Your responses indicate that you have seldom prepared in advance for a change in the past six months, or have had little notice of one. When the next change is announced, ask straight away what you will need and who can help."
+   ],
+   "strength": "Pass your \"what I needed\" list to colleagues who face the same change.",
+   "activities": [
+    "For one coming change, list the skills, access and tools you will need on day one.",
+    "Request anything missing from that list at least a week ahead.",
+    "Find one person who already works the new way and ask them what to expect.",
+    "Set aside practice time before a new process or tool goes live."
+   ],
+   "plan": [
+    "For each coming change, write down what you will need to know and to have.",
+    "Request what is missing and arrange time to practice.",
+    "After the change starts, note what you were still missing and tell your supervisor what would help next time."
+   ]
+  },
+  "EI01": {
+   "interp": [
+    "Your responses indicate that you almost always do what you agreed to do for a change, and say so when you cannot. This reliability is what makes a shared change work.",
+    "Your responses indicate that you often complete the change-related actions you have agreed to. To build on this, tell people early when one of them is at risk.",
+    "Your responses indicate that you complete agreed change-related actions some of the time and let them slip when you are busy at other times. Putting each agreed action in your calendar is a simple fix.",
+    "Your responses indicate that agreed change-related actions tend to give way to your regular work at present. Pick the one that matters most this week and finish it first.",
+    "Your responses indicate that you have seldom completed agreed change-related actions in the past six months, or have had few assigned. If the load is the reason, say so to the person relying on you and agree what is realistic."
+   ],
+   "strength": "Let people know early when an agreed action is at risk, which protects the trust your reliability has built.",
+   "activities": [
+    "List the change-related actions you have agreed to and put a date beside each.",
+    "Use the agreed new process each time this week, including when the old way is quicker.",
+    "When you cannot do what you agreed, tell the person relying on it the same day.",
+    "At the end of each week, check your list and move any unfinished action to a set day."
+   ],
+   "plan": [
+    "Keep a list of every change-related action you agree to, with its due date.",
+    "Complete each one on time, or tell the person relying on it before the date passes.",
+    "Ask a colleague or your supervisor how reliable your follow-through on changes has been."
+   ]
+  },
+  "EI02": {
+   "interp": [
+    "Your responses indicate that you almost always learn what a change requires and put it to use in real work straight away. You could help others by showing them how you practice.",
+    "Your responses indicate that you often learn new skills and apply them when a change requires it. To build on this, shorten the gap between learning something and using it.",
+    "Your responses indicate that you apply new learning some of the time and return to what you know at other times. Using a new skill on real work within a week of learning it makes it far more likely to stay.",
+    "Your responses indicate that new skills tend to go unused after training at present. Choose one thing you were recently taught and use it on a real task this week.",
+    "Your responses indicate that you have seldom needed, or been able, to learn and apply a new skill in the past six months. Ask what your work will require next and arrange to learn one part of it."
+   ],
+   "strength": "Show a colleague how you practice a new skill on real work.",
+   "activities": [
+    "Within a week of any training, use one thing you learned on a real task.",
+    "Keep a list of questions as you use a new tool, and get them answered each week.",
+    "After a mistake with a new process, write down what you will do differently.",
+    "Ask someone skilled in the new way to watch you once and give feedback."
+   ],
+   "plan": [
+    "Identify one skill a current change requires and find a way to learn it.",
+    "Use that skill on real work at least once a week, and note your questions.",
+    "Ask someone experienced to review your work with the new skill and tell you what to improve."
+   ]
+  },
+  "EI03": {
+   "interp": [
+    "Your responses indicate that you almost always check how a change is working and use what you find to improve it. Share what you learn, so that the change gets better for everyone.",
+    "Your responses indicate that you often use feedback and results to adjust how you carry out a change. To build on this, ask the people affected instead of waiting for them to tell you.",
+    "Your responses indicate that you use feedback to adjust a change some of the time and carry on as planned at other times. A set check, two weeks in, is an easy way to begin.",
+    "Your responses indicate that you tend to carry out a change as first planned, whatever the early results show. Two weeks into your next change, ask one affected person how it is working.",
+    "Your responses indicate that you have seldom checked on or adjusted a change once it was under way in the past six months, or have had little chance to. Start with one question about a recent change: is it doing what it was meant to do?"
+   ],
+   "strength": "Report what you learn from early results to the people who can improve the change for everyone.",
+   "activities": [
+    "Two weeks into a change, write down what is working and what is not.",
+    "Ask one person affected by a change how it is going for them.",
+    "Choose one piece of feedback and change how you do something because of it.",
+    "Report a problem with a new process to the person who can fix it, with one example."
+   ],
+   "plan": [
+    "Set a date to check the early results of each change you are part of.",
+    "Collect feedback from at least two people and make one adjustment within your role.",
+    "Report what you learned and what you changed, and ask whether the adjustment helped."
+   ]
+  },
+  "EI04": {
+   "interp": [
+    "Your responses indicate that you almost always build effective changes into your routine and keep checking that they still work. Your attention is what stops good changes from fading.",
+    "Your responses indicate that you often make effective changes part of your routine. To build on this, set a time to check that each one still fits.",
+    "Your responses indicate that you keep new practices going some of the time and drift back to old ones at other times. Linking a new practice to something you already do each day helps it hold.",
+    "Your responses indicate that new practices tend to fade for you after the first few weeks. Pick one worth keeping and attach it to a fixed point in your day or week.",
+    "Your responses indicate that you have seldom kept a new practice going or reviewed one in the past six months, or have had few to keep. Choose one recent change that helped and decide how you will make sure you keep doing it."
+   ],
+   "strength": "Suggest a regular review of changes that worked, so that the team keeps them current.",
+   "activities": [
+    "Attach one new practice to something you already do each day.",
+    "Update your notes, checklist or instructions to match the new way of working.",
+    "Each month, pick one adopted practice and ask whether it still works.",
+    "When you notice yourself slipping back to an old way, note what triggered it."
+   ],
+   "plan": [
+    "Choose one recent change worth keeping and build it into your routine.",
+    "Update the notes or instructions that go with it, and watch for slipping back.",
+    "Review whether it still works, adjust it if needed, and ask a colleague whether they have kept it too."
+   ]
+  },
+  "CE01": {
+   "interp": [
+    "Your responses indicate that you almost always explain change accurately, giving the reason, what it means in practice and what is still unknown. People can rely on what you tell them.",
+    "Your responses indicate that you often explain change accurately and clearly. To build on this, say plainly which parts are confirmed and which are not.",
+    "Your responses indicate that you explain change clearly some of the time and leave out the reason or the practical effect at other times. Add one sentence on \"why\" each time you pass on news of a change.",
+    "Your responses indicate that when you talk about a change, the reason, the practical effect or the limits of what is known tend to be missing. Before passing on news, check which parts have been confirmed.",
+    "Your responses indicate that you have seldom explained a change to others in the past six months, or have had little occasion to. When you next mention a change, say what is confirmed and where to find out more."
+   ],
+   "strength": "Keep separating what is confirmed from what is not, which is why people trust what you tell them.",
+   "activities": [
+    "Before passing on news of a change, mark each point as confirmed or unconfirmed.",
+    "Add the reason for a change whenever you describe it.",
+    "Tell one colleague what a change will mean for their own work, in one or two sentences.",
+    "When you do not know the answer to a question about a change, say so and say who might."
+   ],
+   "plan": [
+    "Each time you talk about a change, state what is confirmed and what is not.",
+    "Include the reason for the change and what it means in practice for the listener.",
+    "Ask one colleague whether your explanations of recent changes have been clear and accurate."
+   ]
+  },
+  "CE02": {
+   "interp": [
+    "Your responses indicate that you almost always find out how a change affects different people instead of assuming. This understanding makes your contributions to any change better informed.",
+    "Your responses indicate that you often find out how a change affects different people. To build on this, include people outside your own team.",
+    "Your responses indicate that you look into how a change affects others some of the time and go by your own experience of it at other times. Ask one colleague what concerns them before you form a view.",
+    "Your responses indicate that you tend to judge how a change affects others from your own experience of it. Ask two colleagues in different roles what the change means for them.",
+    "Your responses indicate that you have seldom asked how a change affects other people in the past six months, or have had little chance to. Begin with one question to one colleague: how is this change affecting your work?"
+   ],
+   "strength": "Bring what you have learned about other people's needs into the discussions where decisions are made.",
+   "activities": [
+    "Ask two colleagues in different roles how the same change affects them.",
+    "Write down one way a change that suits you may be harder for someone else.",
+    "Find out what another team needs from a change you are part of.",
+    "Before giving your view of a change, ask one person what concerns them about it."
+   ],
+   "plan": [
+    "For one current change, ask three people how it affects them.",
+    "Note where their needs differ from yours, and from each other's.",
+    "Use what you learned in one discussion about the change, and ask whether you represented their views fairly."
+   ]
+  },
+  "CE03": {
+   "interp": [
+    "Your responses indicate that you almost always help the people affected by a change to contribute to it. Changes shaped this way are better designed and more willingly adopted.",
+    "Your responses indicate that you often encourage the people affected by a change to contribute. To build on this, invite views from those who have not yet spoken.",
+    "Your responses indicate that you invite others' input on change some of the time. Asking for ideas before a plan is fixed, and not after, makes the input count.",
+    "Your responses indicate that changes you are involved in tend to go ahead with little input from the people affected. Ask one affected colleague for one idea on how a change could be carried out.",
+    "Your responses indicate that you have seldom invited or passed on others' input on a change in the past six months, or have had little chance to. Start by passing one colleague's suggestion to someone who can act on it."
+   ],
+   "strength": "Keep asking for input early, and tell people what happened to their ideas.",
+   "activities": [
+    "Ask an affected colleague for one idea on how a change could be carried out.",
+    "Offer more than one way to give input, such as in writing or in conversation.",
+    "Pass a colleague's suggestion to someone who can act on it, with their name on it.",
+    "Tell someone what became of an idea they offered."
+   ],
+   "plan": [
+    "For one change, ask at least two affected people for their ideas before plans are fixed.",
+    "Pass those ideas to the people who can act on them and report back on the result.",
+    "Ask the people you consulted whether they felt their input was used."
+   ]
+  },
+  "CE04": {
+   "interp": [
+    "Your responses indicate that you almost always voice your support, concerns and suggestions about change to the people who can act on them. Speaking up in this way is a contribution to a change, not opposition to it.",
+    "Your responses indicate that you often raise your support, concerns and suggestions about change through the right channels. To build on this, bring a suggestion with each concern.",
+    "Your responses indicate that you raise your views about change through the right channels some of the time and keep them among peers at other times. Take one concern to the person who can act on it.",
+    "Your responses indicate that your concerns about change tend to stay unspoken or to be shared only with peers. Write one concern down with an example, and decide who needs to hear it.",
+    "Your responses indicate that you have seldom raised support, concerns or suggestions about a change in the past six months, or have had little reason to. Find out where concerns about change are meant to go in your workplace, so that the route is ready when you need it."
+   ],
+   "strength": "Encourage colleagues to take their own concerns to the people who can act on them.",
+   "activities": [
+    "Find out who can act on concerns about a current change and how to reach them.",
+    "Write down one concern with a specific example and a suggested way forward.",
+    "Raise that concern with the right person instead of only with peers.",
+    "When you think a change is sound, say so to the people leading it."
+   ],
+   "plan": [
+    "Identify the right channel for concerns and suggestions about change in your workplace.",
+    "Raise one concern there, with an example and a suggestion.",
+    "Ask the person you raised it with how useful it was, and what would make your input more useful next time."
+   ]
+  },
+  "TS01": {
+   "interp": [
+    "Your responses indicate that you almost always acknowledge what colleagues are going through during change and respond with care. Being heard makes change easier to bear, and you provide that.",
+    "Your responses indicate that you often acknowledge what colleagues are going through during change. To build on this, listen a little longer before you offer a solution.",
+    "Your responses indicate that you acknowledge colleagues' difficulties with change some of the time. When someone tells you a change is hard, say that you have heard it before you say anything else.",
+    "Your responses indicate that colleagues' difficulties with change tend to go unacknowledged in your conversations at present. Ask one colleague how a recent change has been for them, and listen without advising.",
+    "Your responses indicate that you have seldom acknowledged or asked about colleagues' experience of change in the past six months, or have had little chance to. Start with one simple question to one colleague: how has this change been for you?"
+   ],
+   "strength": "Keep listening first, which shows others that reactions to change can be talked about.",
+   "activities": [
+    "Ask one colleague how a current change has been for them, and listen without advising.",
+    "When someone shares a worry, repeat back what you heard before you respond.",
+    "Check in a second time with someone who had a hard time with a change.",
+    "When a colleague reacts to a change differently from you, ask what is behind it."
+   ],
+   "plan": [
+    "Each week, ask one colleague how a current change is going for them.",
+    "Practice listening first: reflect back what you heard before you offer any view.",
+    "Ask a colleague you have supported whether your response helped, and what would help more."
+   ]
+  },
+  "TS02": {
+   "interp": [
+    "Your responses indicate that you almost always help colleagues find the knowledge, tools and people they need to work in a new way. You help them become able, which lasts longer than doing it for them.",
+    "Your responses indicate that you often help colleagues find what they need to work in a new way. To build on this, point them to resources they can use without you.",
+    "Your responses indicate that you help colleagues learn a new way of working some of the time. Sharing one tip you have learned about a new tool or process is an easy place to begin.",
+    "Your responses indicate that you tend to keep what you learn about a new way of working to yourself, or have had little chance to share it. Pass one useful tip or resource to one colleague this week.",
+    "Your responses indicate that you have seldom helped a colleague learn a new process or tool in the past six months, or have had little chance to. Notice one colleague who is learning something you know, and offer to show them."
+   ],
+   "strength": "Keep pointing colleagues to resources as well as answers, so that they can solve the next problem themselves.",
+   "activities": [
+    "Share one tip about a new tool or process with a colleague.",
+    "When someone asks how to do something, show them and then point to where the answer is kept.",
+    "Find out who the right contact is for common questions about a change, and tell your team.",
+    "Offer ten minutes to a colleague who is learning something you already know."
+   ],
+   "plan": [
+    "Collect the guides, contacts and tips that have helped you with a current change.",
+    "Share them with at least two colleagues, and show one person how to do a new task.",
+    "Ask those colleagues what else would help them, and pass any gaps to the right person."
+   ]
+  },
+  "TS03": {
+   "interp": [
+    "Your responses indicate that you almost always help find what is getting in the way of a change and get it dealt with. This practical help is often what lets a change succeed.",
+    "Your responses indicate that you often help identify and address obstacles to a change. To build on this, take obstacles to the people who can remove them, with a specific example.",
+    "Your responses indicate that you help with obstacles to change some of the time. Asking colleagues \"what is getting in your way?\" brings problems to the surface early.",
+    "Your responses indicate that obstacles colleagues face with a change tend to stay where they are at present. Ask one colleague what makes a current change hard to adopt, and pass it on.",
+    "Your responses indicate that you have seldom helped identify or address an obstacle to change in the past six months, or have had little chance to. Start by noticing one thing that makes a new way of working harder than it needs to be."
+   ],
+   "strength": "Keep bringing obstacles forward with examples, which gives decision-makers something they can act on.",
+   "activities": [
+    "Ask two colleagues what is getting in their way with a current change.",
+    "Write down one obstacle with a specific example of its effect.",
+    "Take that obstacle to the person or team who can remove it.",
+    "Work with a colleague on a practical fix for one problem with a new process."
+   ],
+   "plan": [
+    "Ask colleagues what makes a current change hard to adopt, and keep a list.",
+    "Take the most common obstacle to someone who can address it, with examples.",
+    "Check whether it was addressed, and ask colleagues what still stands in the way."
+   ]
+  },
+  "TS04": {
+   "interp": [
+    "Your responses indicate that you almost always notice progress, keep supporting a change after its launch, and go back to needs that were left open. This follow-through is what makes changes hold.",
+    "Your responses indicate that you often follow up on change, recognizing progress and returning to open issues. To build on this, keep a note of what was promised so that nothing is lost.",
+    "Your responses indicate that you follow up on change some of the time and move on once the launch has passed at other times. Returning to one unresolved issue each month is a good habit to build.",
+    "Your responses indicate that once a change has launched, progress and leftover problems tend to go unremarked. Tell one colleague about progress you have seen, and ask whether one earlier problem was fixed.",
+    "Your responses indicate that you have seldom followed up on a change after it launched in the past six months, or have had little chance to. Think of one change from earlier this year and ask a colleague whether it is still working for them."
+   ],
+   "strength": "Keep returning to open issues after others have moved on, and say so when progress deserves notice.",
+   "activities": [
+    "Tell one colleague about specific progress you have seen them make with a change.",
+    "List the problems raised when a change launched, and check which are still open.",
+    "Follow up on one commitment you made to help someone with a change.",
+    "A month after a change, ask whether the new way is still being used."
+   ],
+   "plan": [
+    "List the open issues and commitments from one recent change.",
+    "Follow up on each, and tell colleagues about the progress you see.",
+    "Ask the people affected whether their earlier difficulties have been dealt with, and raise any that remain."
+   ]
+  }
+ },
+ "scenario": {
+  "CA01-S01": {
+   "title": "The new director's questions",
+   "recap": "A new director kept asking about a figure your team had never tracked, and nothing had been announced."
+  },
+  "CA02-S01": {
+   "title": "The second approval",
+   "recap": "A second approval was added to purchase requests with no reason given, and colleagues called it pointless."
+  },
+  "CA03-S01": {
+   "title": "After the merger news",
+   "recap": "Since learning that your team would merge, you had been short-tempered and putting off routine tasks."
+  },
+  "CA04-S01": {
+   "title": "Planning around an unknown system",
+   "recap": "You had to commit to a training plan that depended partly on a system not yet chosen."
+  },
+  "AR01-S01": {
+   "title": "The monthly report",
+   "recap": "A shared dashboard replaced the spreadsheet you had used for years to build a monthly report."
+  },
+  "AR02-S01": {
+   "title": "The cancelled project",
+   "recap": "A project you had led for a year was cancelled, and you were to meet your new team the next morning."
+  },
+  "AR03-S01": {
+   "title": "The hiring freeze",
+   "recap": "A hiring freeze left a post on your team empty for six months, with the workload unchanged."
+  },
+  "AR04-S01": {
+   "title": "Three changes in one month",
+   "recap": "Three changes arrived at once, and after four weeks of late evenings you were making small mistakes."
+  },
+  "CP01-S01": {
+   "title": "Improving onboarding",
+   "recap": "Your supervisor asked you to \"improve the onboarding experience\" and gave no further detail."
+  },
+  "CP02-S01": {
+   "title": "The earlier cut-off",
+   "recap": "You were asked to move your team's cut-off time for orders from 5 p.m. to 2 p.m."
+  },
+  "CP03-S01": {
+   "title": "Moving the shared files",
+   "recap": "Three of you were moving files to a new system, each on a different part, and nothing connected."
+  },
+  "CP04-S01": {
+   "title": "Taking over refunds",
+   "recap": "You were due to take over customer refunds in a month, and no training had been scheduled."
+  },
+  "EI01-S01": {
+   "title": "The contact log",
+   "recap": "Your team had agreed to log client contacts the same day, and some colleagues had stopped."
+  },
+  "EI02-S01": {
+   "title": "After the course",
+   "recap": "A week after a course on a new project tool you had not used it, and a new project was starting."
+  },
+  "EI03-S01": {
+   "title": "The handover form",
+   "recap": "Colleagues found one section of a new handover form confusing, and information had been missed twice."
+  },
+  "EI04-S01": {
+   "title": "The closing checklist",
+   "recap": "A checklist that had cut errors was being skipped on busy days, and two of its steps were out of date."
+  },
+  "CE01-S01": {
+   "title": "What is going on?",
+   "recap": "A merger had been confirmed, job cuts were only rumored, and a colleague asked you what was happening."
+  },
+  "CE02-S01": {
+   "title": "The rotating schedule",
+   "recap": "You were asked to gather your team's views on a new rotating schedule that you liked."
+  },
+  "CE03-S01": {
+   "title": "The booking procedure",
+   "recap": "You were asked to draft a booking procedure for equipment that six colleagues use every day."
+  },
+  "CE04-S01": {
+   "title": "The 24-hour rule",
+   "recap": "A new rule meant that complex complaints would be closed before they were resolved."
+  },
+  "TS01-S01": {
+   "title": "After the manager leaves",
+   "recap": "A colleague told you they were finding a manager's departure hard and no longer felt they fit in."
+  },
+  "TS02-S01": {
+   "title": "The receipt question",
+   "recap": "A colleague asked you for the third time how to attach a receipt in a new system."
+  },
+  "TS03-S01": {
+   "title": "The workflow launch",
+   "recap": "A new workflow was launching in a week, and several colleagues said their training was inadequate."
+  },
+  "TS04-S01": {
+   "title": "The archived records",
+   "recap": "Two months after you raised colleagues' trouble finding archived records, no one had mentioned it again."
+  }
+ },
+ "scen": {
+  "open": "You chose the best-fitting response in [number] of the 24 scenarios.",
+  "some": "The scenarios below are the ones where you chose a different response. A different choice is not a wrong answer; each note says what that response leaves out.",
+  "all": "You chose the best-fitting response in every scenario, so there is nothing further to review here.",
+  "close": "Choosing well in a scenario shows judgment. Your behavioral scores show how often you reported acting on it."
+ },
+ "patternsLead": "These are questions to reflect on, not conclusions about you.",
+ "patterns": [
+  {
+   "title": "Planning and follow-through",
+   "text": "You report planning change carefully and following through on it less often. What tends to happen between your plan and the routine?"
+  },
+  {
+   "title": "Doing and asking why",
+   "text": "You report carrying change through reliably and looking into the reasons for it less often. What might you learn by asking what a change is meant to achieve before you begin?"
+  },
+  {
+   "title": "Flexibility and recovery",
+   "text": "You report adjusting readily to new ways of working and attending less often to rest, support and workload. Could the demands of repeated change be adding up without your noticing?"
+  },
+  {
+   "title": "Speaking and listening",
+   "text": "You report being active in conversations about change and asking less often how it affects other people. Whose experience of a current change do you know least about?"
+  },
+  {
+   "title": "Caring and clearing the way",
+   "text": "You report acknowledging what colleagues are going through and acting less often on the obstacles in their way. What is one practical barrier you could help remove?"
+  },
+  {
+   "title": "Asking why and deciding anyway",
+   "text": "You report examining the reasons for change carefully and finding it harder to decide when information is incomplete. Which decision could you make now and review later?"
+  },
+  {
+   "title": "Your own change and other people's",
+   "text": "You report handling change well yourself and being less involved in helping others with it. Who near you could use what you have learned?"
+  },
+  {
+   "title": "Supporting others and yourself",
+   "text": "You report giving a lot to others during change while your own adjustment gets less attention. What support do you need for yourself?"
+  },
+  {
+   "title": "Knowing and doing",
+   "text": "You chose effective responses in the scenarios and reported these behaviors less often in your own work. What gets in the way of doing what you judge to be best: time, authority, opportunity or habit?"
+  }
+ ],
+ "plan": {
+  "opening": "Your plan is built from your three lowest subcompetencies, lowest first. You do not need to work on all of them at once. The first is a good place to start.",
+  "shared": "Not everything that makes change hard is yours to fix. Missing information, too little time or training, and too many changes at once are conditions of the workplace. Each item in your plan includes something to ask for as well as something to do.",
+  "activitiesHead": "Activities to try",
+  "stages": [
+   "Days 1 to 30: Build awareness",
+   "Days 31 to 60: Practice",
+   "Days 61 to 90: Apply and ask for feedback"
+  ],
+  "supportHead": "Support to ask for",
+  "fewer": "Your plan has fewer than three items because fewer than three of your subcompetency scores are under 70.",
+  "steadyLead": "None of your subcompetency scores is under 70, so your plan is to keep these habits steady.",
+  "steady": [
+   "Choose the two habits from this report that you most want to protect when work gets busy.",
+   "Share one of your methods with a colleague who is finding a change hard.",
+   "Ask a colleague or your supervisor where they would like to see more from you during change."
+  ],
+  "lookbackLead": "At day 90, answer three questions.",
+  "lookback": [
+   "What am I doing now that I was not doing 90 days ago?",
+   "What has someone else noticed?",
+   "Which one habit will I keep?"
+  ]
+ },
+ "notScored": "Too many statements in this area were marked Not Applicable to give a score.",
+ "use": "The Change Adaptability and Management Inventory (CAMI) is an independently developed professional development assessment informed by established research in organizational psychology, adaptive performance, change readiness, emotion regulation, implementation science, and change leadership. Its competency framework, operational definitions, assessment items, scoring methodology, interpretations, and developmental recommendations are developed specifically for this instrument. CAMI is not affiliated with, endorsed by, or a reproduction of any existing proprietary change management assessment or methodology. It is intended for educational and developmental purposes, not as a clinical diagnostic tool, validated employee selection instrument, or standardized measure of organizational change readiness. Results reflect self-reported behaviors and responses to hypothetical workplace scenarios and should be interpreted in context of individual circumstances, resources, organizational conditions and opportunities."
+}

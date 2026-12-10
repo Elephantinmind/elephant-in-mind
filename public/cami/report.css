@@ -1,0 +1,100 @@
+/* CAMI report styles. Loaded after /disc/report.css, which holds the shared palette, masthead and tables.
+   Used on screen and, through src/generated/cami_assets.js, in the PDF. After changing this file run: npm run build:assets */
+.cami h2 { margin-top: 16pt; }
+.cami h2.page-break { margin-top: 0; }
+.cami .lead { font-size: 10pt; }
+.cami .mast .logo { border-radius: 50%; background: #fff; }
+.cami .keep, .cami .bars { break-inside: avoid; }
+.cami .bars { margin-top: 12pt; }
+.cami .after { margin-top: 8pt; }
+.cami .gh { margin-top: 12pt; }
+
+.cami .tiles3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10pt; margin-top: 8pt; }
+.cami .tiles3 .tile .big, .cami .sjh .tile .big { font-size: 24pt; }
+.cami .crow, .cami .axis2 { display: grid; grid-template-columns: 150pt 1fr 34pt 122pt; gap: 8pt; align-items: center; }
+.cami .crow { margin: 5pt 0; }
+.cami .crow .nm { font-weight: 600; }
+.cami .crow .sc { font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+.cami .crow .lb { font-size: 8.3pt; color: var(--mute); }
+.cami .track { position: relative; height: 11pt; background: var(--track); }
+.cami .track .fill { height: 100%; background: var(--green); }
+.cami .track i { position: absolute; top: -2pt; bottom: -2pt; border-left: 1pt dashed #7d857f; }
+.cami .axis2 { font-size: 6.8pt; color: var(--mute); }
+.cami .axis2 div { position: relative; height: 9pt; }
+.cami .axis2 span { position: absolute; transform: translateX(-50%); }
+.cami .axis2 span.end { left: 100%; transform: translateX(-100%); }
+/* markers for the everyday (circle) and heated (diamond) scores on an approach bar */
+.cami .mk { position: absolute; top: 2pt; width: 7pt; height: 7pt; transform: translateX(-50%); box-sizing: border-box; }
+.cami .mk.e { border-radius: 50%; background: #fff; border: 1.4pt solid var(--ink); }
+.cami .mk.h { background: var(--ink); transform: translateX(-50%) rotate(45deg); border: 1pt solid #fff; }
+.cami .mk.k { position: static; display: inline-block; transform: none; vertical-align: -1pt; margin: 0 3pt 0 8pt; }
+.cami .mk.h.k { transform: rotate(45deg); }
+.cami .keyline .mk.k:first-child { margin-left: 0; }
+.cami .leg { font-size: 7.6pt; margin-top: 8pt; }
+.cami .leg th { width: 118pt; font-size: 7.6pt; border-bottom: 0.6pt solid var(--rule); }
+.cami .leg td { font-size: 7.6pt; }
+
+.cami .tb { display: grid; grid-template-columns: 1fr 1fr; gap: 18pt; margin-top: 12pt; break-inside: avoid; }
+.cami .tb ol { padding-left: 15pt; }
+.cami .tb li { margin: 3pt 0; }
+
+.cami .chead { display: flex; align-items: baseline; justify-content: space-between; gap: 10pt; background: var(--ink); color: #fff; padding: 6pt 11pt; border-left: 5pt solid var(--green-2); margin-top: 16pt; break-after: avoid; }
+.cami .chead .nm { font-size: 13pt; font-weight: 700; }
+.cami .chead .sv { font-weight: 600; font-size: 9.6pt; white-space: nowrap; }
+.cami .cint { margin-top: 5pt; }
+.cami .sub2 { border-top: 1pt solid var(--rule); padding-top: 7pt; margin-top: 9pt; break-inside: avoid; }
+.cami .sub2 .hd { display: grid; grid-template-columns: 1fr 120pt 34pt; gap: 8pt; align-items: center; }
+.cami .sub2 .hd b { font-size: 10.4pt; }
+.cami .sub2 .hd .sc { font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+.cami .sub2 .lab { font-size: 7.4pt; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; color: var(--green); margin: 1pt 0 3pt; }
+.cami .strength { border-left: 3pt solid var(--green); padding: 3pt 9pt; background: #f6faf7; }
+.cami .vw { font-size: 9pt; color: #333; }
+.cami .heat { border-left: 3pt solid var(--ink); padding: 2pt 9pt; background: #f4f5f4; }
+
+.cami .sjh { display: grid; grid-template-columns: 150pt 1fr; gap: 16pt; align-items: start; margin: 6pt 0 8pt; }
+.cami .sf { border-top: 1pt solid var(--rule); padding-top: 5pt; margin-top: 7pt; break-inside: avoid; }
+.cami .sf h4 { font-size: 10.4pt; margin: 0 0 1pt; }
+.cami .sf p { margin: 0 0 3pt; }
+
+.cami .pl { border: 1pt solid var(--rule); border-top: 3pt solid var(--green); padding: 7pt 10pt 8pt; margin: 9pt 0; break-inside: avoid; }
+.cami .plh { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; margin-bottom: 4pt; }
+.cami .plh b { font-size: 11pt; }
+.cami .plh span { font-size: 9pt; color: var(--mute); white-space: nowrap; }
+.cami .plg { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16pt; align-items: start; }
+.cami .plg.even { grid-template-columns: 1fr 1fr; }
+.cami .plg h4, .cami .mv h4 { font-size: 7.4pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mute); margin: 5pt 0 2pt; font-weight: 700; }
+.cami .plg h4:first-child { margin-top: 0; }
+.cami .plg ol, .cami .plg ul { margin: 0 0 2pt; padding-left: 14pt; }
+.cami .plg li { margin: 1.5pt 0; }
+.cami table.stg { width: 100%; border-collapse: collapse; }
+.cami .stg td { border-bottom: 0.6pt solid var(--rule); padding: 3.2pt 8pt 3.2pt 0; vertical-align: top; }
+.cami .stg td:first-child { font-weight: 600; white-space: nowrap; width: 70pt; }
+
+.cami .mv { border: 1pt solid var(--rule); border-left: 4pt solid var(--green); padding: 7pt 10pt 8pt; margin: 9pt 0; break-inside: avoid; }
+.cami .mvh { display: flex; flex-wrap: wrap; gap: 4pt 9pt; align-items: baseline; margin-bottom: 4pt; }
+.cami .mvh b { font-size: 11.5pt; }
+.cami .shb { flex: none; white-space: nowrap; align-self: center; background: var(--green); color: #fff; font-size: 7pt; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 2pt 6pt; border-radius: 2pt; }
+.cami .cm { margin-top: 9pt; break-inside: avoid; }
+.cami .cm td { vertical-align: top; }
+.cami .note2 { border: 1pt solid var(--rule); border-left: 3pt solid var(--green); padding: 6pt 10pt; margin: 8pt 0; background: #fafcfb; break-inside: avoid; }
+.cami .fine { font-size: 8pt; color: var(--mute); margin-top: 14pt; }
+
+/* CAMI only */
+.cami .crow.d { margin-top: 9pt; }
+.cami .crow.d .nm { font-weight: 700; }
+.cami .crow.c .nm { font-weight: 500; padding-left: 9pt; }
+.cami .tiles3 .tile .lab { min-height: 2.5em; }
+.cami .dc td { vertical-align: top; }
+.cami .dhead { display: flex; align-items: baseline; justify-content: space-between; gap: 10pt; border-bottom: 2pt solid var(--ink); padding-bottom: 3pt; margin-top: 20pt; break-after: avoid; }
+.cami .dhead .nm { font-size: 14.5pt; font-weight: 700; }
+.cami .dhead .sv { font-weight: 600; font-size: 9.6pt; white-space: nowrap; }
+.cami .bs { margin: 2pt 0 0; }
+.cami .plg h4 { margin-top: 7pt; }
+.cami .plg p { margin: 0; }
+.cami .note2 ol { margin: 3pt 0 0; padding-left: 15pt; }
+.cami .note2 li { margin: 1.5pt 0; }
+.cami .leg th { width: 66pt; vertical-align: top; }
+.cami .leg td { vertical-align: top; }
+.cami h2 { margin-top: 14pt; }
+
+.cami .bars .tablewrap { margin-top: 9pt; }

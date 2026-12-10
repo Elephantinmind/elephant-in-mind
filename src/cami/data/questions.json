@@ -1,0 +1,1159 @@
+{
+ "version": "1.0-draft1",
+ "statements": [
+  {
+   "id": "CA01-Q01",
+   "sub": "CA01",
+   "text": "When new expectations emerge, I identify which aspects of my work may need to change."
+  },
+  {
+   "id": "CA01-Q02",
+   "sub": "CA01",
+   "text": "I notice early signs that a process, tool or priority at work is about to change."
+  },
+  {
+   "id": "CA01-Q03",
+   "sub": "CA01",
+   "text": "When a change is announced, I work out what it means for my day-to-day responsibilities."
+  },
+  {
+   "id": "CA01-Q04",
+   "sub": "CA01",
+   "text": "I keep track of changes in my organization that could affect my team's work."
+  },
+  {
+   "id": "CA02-Q01",
+   "sub": "CA02",
+   "text": "I seek evidence about the intended benefits of a proposed change before forming a conclusion about it."
+  },
+  {
+   "id": "CA02-Q02",
+   "sub": "CA02",
+   "text": "I ask what problem a change is meant to solve."
+  },
+  {
+   "id": "CA02-Q03",
+   "sub": "CA02",
+   "text": "I weigh both the likely benefits and the likely costs of a proposed change."
+  },
+  {
+   "id": "CA02-Q04",
+   "sub": "CA02",
+   "text": "When I dislike a change at first, I still look into the reasons behind it."
+  },
+  {
+   "id": "CA03-Q01",
+   "sub": "CA03",
+   "text": "I identify which aspects of a transition are contributing to my emotional response."
+  },
+  {
+   "id": "CA03-Q02",
+   "sub": "CA03",
+   "text": "During a change, I notice how it is affecting my energy and focus."
+  },
+  {
+   "id": "CA03-Q03",
+   "sub": "CA03",
+   "text": "I recognize when a change is at odds with what I expected for my role."
+  },
+  {
+   "id": "CA03-Q04",
+   "sub": "CA03",
+   "text": "I take stock of how a change affects my working conditions, such as my schedule, workload or location."
+  },
+  {
+   "id": "CA04-Q01",
+   "sub": "CA04",
+   "text": "When information is incomplete, I identify what I need to know before making consequential decisions."
+  },
+  {
+   "id": "CA04-Q02",
+   "sub": "CA04",
+   "text": "When details of a change are unclear, I list the questions I still need answered."
+  },
+  {
+   "id": "CA04-Q03",
+   "sub": "CA04",
+   "text": "I move ahead with a decision when I have enough information, even if some details are unsettled."
+  },
+  {
+   "id": "CA04-Q04",
+   "sub": "CA04",
+   "text": "When I must decide with incomplete information, I plan a point to review the decision."
+  },
+  {
+   "id": "AR01-Q01",
+   "sub": "AR01",
+   "text": "I adjust established working methods when they no longer meet changing requirements."
+  },
+  {
+   "id": "AR01-Q02",
+   "sub": "AR01",
+   "text": "I try a different way of doing a task when circumstances change."
+  },
+  {
+   "id": "AR01-Q03",
+   "sub": "AR01",
+   "text": "I let go of a familiar routine when it no longer fits how the work is now done."
+  },
+  {
+   "id": "AR01-Q04",
+   "sub": "AR01",
+   "text": "When my priorities are changed, I reorganize my work to match."
+  },
+  {
+   "id": "AR02-Q01",
+   "sub": "AR02",
+   "text": "I use constructive strategies to manage difficult emotions associated with change."
+  },
+  {
+   "id": "AR02-Q02",
+   "sub": "AR02",
+   "text": "When a change frustrates or worries me, I name the feeling to myself."
+  },
+  {
+   "id": "AR02-Q03",
+   "sub": "AR02",
+   "text": "I give myself time to settle before I respond to unwelcome news about a change."
+  },
+  {
+   "id": "AR02-Q04",
+   "sub": "AR02",
+   "text": "When I have strong feelings about a change, I express them in a way that is fair to others."
+  },
+  {
+   "id": "AR03-Q01",
+   "sub": "AR03",
+   "text": "During transitions, I identify actions that are within my ability to influence."
+  },
+  {
+   "id": "AR03-Q02",
+   "sub": "AR03",
+   "text": "I put my effort into the parts of a change I can affect."
+  },
+  {
+   "id": "AR03-Q03",
+   "sub": "AR03",
+   "text": "When a change is outside my control, I look for the choices I still have within it."
+  },
+  {
+   "id": "AR03-Q04",
+   "sub": "AR03",
+   "text": "During a change, I take a practical first step before anyone asks me to."
+  },
+  {
+   "id": "AR04-Q01",
+   "sub": "AR04",
+   "text": "I adjust my recovery or support strategies when the demands of change increase."
+  },
+  {
+   "id": "AR04-Q02",
+   "sub": "AR04",
+   "text": "I notice early signs that the pace of change is wearing me down."
+  },
+  {
+   "id": "AR04-Q03",
+   "sub": "AR04",
+   "text": "I ask for help or support when the demands of a change exceed what I can manage."
+  },
+  {
+   "id": "AR04-Q04",
+   "sub": "AR04",
+   "text": "When a change adds to my workload, I speak up about what can realistically be done."
+  },
+  {
+   "id": "CP01-Q01",
+   "sub": "CP01",
+   "text": "Before implementing a change, I clarify what a successful outcome would look like."
+  },
+  {
+   "id": "CP01-Q02",
+   "sub": "CP01",
+   "text": "I ask how the results of a change will be measured or judged."
+  },
+  {
+   "id": "CP01-Q03",
+   "sub": "CP01",
+   "text": "I check my understanding of a change's goals with the people responsible for it."
+  },
+  {
+   "id": "CP01-Q04",
+   "sub": "CP01",
+   "text": "Before I start work on a change, I find out what must be different when it is complete."
+  },
+  {
+   "id": "CP02-Q01",
+   "sub": "CP02",
+   "text": "I consider how a proposed change may affect people who depend on my work."
+  },
+  {
+   "id": "CP02-Q02",
+   "sub": "CP02",
+   "text": "I work out which existing processes a change will disrupt."
+  },
+  {
+   "id": "CP02-Q03",
+   "sub": "CP02",
+   "text": "Before acting on a change, I check how it affects the time, budget or tools available."
+  },
+  {
+   "id": "CP02-Q04",
+   "sub": "CP02",
+   "text": "I identify whose responsibilities will shift because of a change."
+  },
+  {
+   "id": "CP03-Q01",
+   "sub": "CP03",
+   "text": "I organize change-related activities into manageable steps."
+  },
+  {
+   "id": "CP03-Q02",
+   "sub": "CP03",
+   "text": "I decide which change-related tasks need to happen first."
+  },
+  {
+   "id": "CP03-Q03",
+   "sub": "CP03",
+   "text": "I identify which steps in a change depend on other steps being finished."
+  },
+  {
+   "id": "CP03-Q04",
+   "sub": "CP03",
+   "text": "When I work on a change with others, I confirm who is responsible for each task."
+  },
+  {
+   "id": "CP04-Q01",
+   "sub": "CP04",
+   "text": "I identify resources I will need before beginning a new process."
+  },
+  {
+   "id": "CP04-Q02",
+   "sub": "CP04",
+   "text": "I work out which new skills or knowledge a change will require of me."
+  },
+  {
+   "id": "CP04-Q03",
+   "sub": "CP04",
+   "text": "I seek out training, guidance or practice before a change takes effect."
+  },
+  {
+   "id": "CP04-Q04",
+   "sub": "CP04",
+   "text": "Before I begin working in a new way, I find out who I can go to for help."
+  },
+  {
+   "id": "EI01-Q01",
+   "sub": "EI01",
+   "text": "I complete agreed change-related actions within my responsibilities."
+  },
+  {
+   "id": "EI01-Q02",
+   "sub": "EI01",
+   "text": "I keep using an agreed new process when the old way would be quicker."
+  },
+  {
+   "id": "EI01-Q03",
+   "sub": "EI01",
+   "text": "I meet the deadlines I have agreed to for change-related tasks."
+  },
+  {
+   "id": "EI01-Q04",
+   "sub": "EI01",
+   "text": "When I cannot complete an agreed change-related action, I let the people relying on it know."
+  },
+  {
+   "id": "EI02-Q01",
+   "sub": "EI02",
+   "text": "I practice newly acquired skills when my work requires a different approach."
+  },
+  {
+   "id": "EI02-Q02",
+   "sub": "EI02",
+   "text": "I apply what I learn in training to my real work soon afterward."
+  },
+  {
+   "id": "EI02-Q03",
+   "sub": "EI02",
+   "text": "I look for answers when I do not understand part of a new tool or process."
+  },
+  {
+   "id": "EI02-Q04",
+   "sub": "EI02",
+   "text": "When I make a mistake with a new tool or process, I work out what to do differently."
+  },
+  {
+   "id": "EI03-Q01",
+   "sub": "EI03",
+   "text": "I use implementation feedback to refine my approach."
+  },
+  {
+   "id": "EI03-Q02",
+   "sub": "EI03",
+   "text": "I check the early results of a change to see whether it is working as intended."
+  },
+  {
+   "id": "EI03-Q03",
+   "sub": "EI03",
+   "text": "I ask the people affected by a change how it is working for them."
+  },
+  {
+   "id": "EI03-Q04",
+   "sub": "EI03",
+   "text": "When part of a new approach is not working, I adjust what is within my role to change."
+  },
+  {
+   "id": "EI04-Q01",
+   "sub": "EI04",
+   "text": "I revisit newly adopted practices to determine whether they remain effective."
+  },
+  {
+   "id": "EI04-Q02",
+   "sub": "EI04",
+   "text": "I build a new practice into my normal routine once it has proved useful."
+  },
+  {
+   "id": "EI04-Q03",
+   "sub": "EI04",
+   "text": "I notice when I am drifting back to an old way of working."
+  },
+  {
+   "id": "EI04-Q04",
+   "sub": "EI04",
+   "text": "I update my notes, checklists or instructions to match how the work is now done."
+  },
+  {
+   "id": "CE01-Q01",
+   "sub": "CE01",
+   "text": "When discussing a change, I distinguish confirmed information from assumptions."
+  },
+  {
+   "id": "CE01-Q02",
+   "sub": "CE01",
+   "text": "When I explain a change to others, I include the reason for it."
+  },
+  {
+   "id": "CE01-Q03",
+   "sub": "CE01",
+   "text": "I describe what a change will mean in practice for the people I am talking to."
+  },
+  {
+   "id": "CE01-Q04",
+   "sub": "CE01",
+   "text": "I say so when I do not know the answer to a question about a change."
+  },
+  {
+   "id": "CE02-Q01",
+   "sub": "CE02",
+   "text": "I seek to understand how the same change may affect different people."
+  },
+  {
+   "id": "CE02-Q02",
+   "sub": "CE02",
+   "text": "I ask colleagues what concerns them about a change before I draw conclusions."
+  },
+  {
+   "id": "CE02-Q03",
+   "sub": "CE02",
+   "text": "I keep in mind that a change that is easy for me may be hard for someone else."
+  },
+  {
+   "id": "CE02-Q04",
+   "sub": "CE02",
+   "text": "I find out what other teams or groups need from a change."
+  },
+  {
+   "id": "CE03-Q01",
+   "sub": "CE03",
+   "text": "I encourage affected colleagues to contribute ideas about how a change could be implemented."
+  },
+  {
+   "id": "CE03-Q02",
+   "sub": "CE03",
+   "text": "I invite views on a change from colleagues who have not yet spoken."
+  },
+  {
+   "id": "CE03-Q03",
+   "sub": "CE03",
+   "text": "I pass colleagues' suggestions about a change to the people who can act on them."
+  },
+  {
+   "id": "CE03-Q04",
+   "sub": "CE03",
+   "text": "I welcome input on a change in more than one form, such as in writing or in conversation."
+  },
+  {
+   "id": "CE04-Q01",
+   "sub": "CE04",
+   "text": "I communicate concerns about a proposed change through appropriate channels."
+  },
+  {
+   "id": "CE04-Q02",
+   "sub": "CE04",
+   "text": "When I raise a concern about a change, I offer a suggestion with it."
+  },
+  {
+   "id": "CE04-Q03",
+   "sub": "CE04",
+   "text": "I say so openly when I believe a change is a sound one."
+  },
+  {
+   "id": "CE04-Q04",
+   "sub": "CE04",
+   "text": "I take my disagreement with a change to the people who can act on it."
+  },
+  {
+   "id": "TS01-Q01",
+   "sub": "TS01",
+   "text": "I acknowledge the difficulties others experience during transitions."
+  },
+  {
+   "id": "TS01-Q02",
+   "sub": "TS01",
+   "text": "When a colleague is worried about a change, I listen before offering solutions."
+  },
+  {
+   "id": "TS01-Q03",
+   "sub": "TS01",
+   "text": "I check in with colleagues who have had a hard time with a change."
+  },
+  {
+   "id": "TS01-Q04",
+   "sub": "TS01",
+   "text": "I respect a colleague's reaction to a change when it differs from my own."
+  },
+  {
+   "id": "TS02-Q01",
+   "sub": "TS02",
+   "text": "When colleagues are learning a new process, I help them identify useful resources."
+  },
+  {
+   "id": "TS02-Q02",
+   "sub": "TS02",
+   "text": "I share tips I have learned about a new tool or process."
+  },
+  {
+   "id": "TS02-Q03",
+   "sub": "TS02",
+   "text": "I show a colleague how to do a new task when they ask for help."
+  },
+  {
+   "id": "TS02-Q04",
+   "sub": "TS02",
+   "text": "I point colleagues to the right person or team when I cannot answer their question about a change."
+  },
+  {
+   "id": "TS03-Q01",
+   "sub": "TS03",
+   "text": "I help identify obstacles that make new working practices difficult to adopt."
+  },
+  {
+   "id": "TS03-Q02",
+   "sub": "TS03",
+   "text": "I ask colleagues what is getting in their way when a change is hard to adopt."
+  },
+  {
+   "id": "TS03-Q03",
+   "sub": "TS03",
+   "text": "I bring obstacles my colleagues face to the people who can remove them."
+  },
+  {
+   "id": "TS03-Q04",
+   "sub": "TS03",
+   "text": "I work with colleagues to find a practical fix for a problem with a new process."
+  },
+  {
+   "id": "TS04-Q01",
+   "sub": "TS04",
+   "text": "I check whether previously identified transition difficulties have been addressed."
+  },
+  {
+   "id": "TS04-Q02",
+   "sub": "TS04",
+   "text": "I tell colleagues when I see progress they have made with a change."
+  },
+  {
+   "id": "TS04-Q03",
+   "sub": "TS04",
+   "text": "I keep backing a new practice after the early attention to it has faded."
+  },
+  {
+   "id": "TS04-Q04",
+   "sub": "TS04",
+   "text": "I follow up on commitments I made to help others with a change."
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "CA01-S01",
+   "sub": "CA01",
+   "comp": "CA",
+   "text": "A new director joins your department. In her first two meetings she asks several times how long customer requests take to resolve, a figure your team has never tracked. Nothing has been announced.",
+   "options": [
+    {
+     "text": "Work out how your own tasks affect resolution time, and ask your supervisor whether expectations are changing.",
+     "score": 100,
+     "reason": "Reads the early signal, relates it to your own work and checks it."
+    },
+    {
+     "text": "Start keeping a private record of how long your own requests take, in case it is needed.",
+     "score": 50,
+     "reason": "Useful preparation, but it does not check what is changing or what it means for your work."
+    },
+    {
+     "text": "Tell colleagues that the director is planning to set resolution targets for everyone in the department.",
+     "score": 0,
+     "reason": "Treats a guess as fact and spreads it."
+    },
+    {
+     "text": "Carry on as usual, on the basis that any real change will be formally announced to the team.",
+     "score": 25,
+     "reason": "Misses an early sign that expectations may be shifting."
+    }
+   ]
+  },
+  {
+   "id": "CA02-S01",
+   "sub": "CA02",
+   "comp": "CA",
+   "text": "Your organization announces that all purchase requests will now need a second approval. The announcement gives no reason. Several colleagues call it pointless bureaucracy, and your first reaction is the same.",
+   "options": [
+    {
+     "text": "Read the announcement again and list the likely benefits and costs yourself before deciding what you think.",
+     "score": 50,
+     "reason": "Weighs the change, but without any new information about why it was made."
+    },
+    {
+     "text": "Ask the policy's owner what problem it solves and what supports it, then form your view.",
+     "score": 100,
+     "reason": "Looks for the reasons and the evidence before reaching a conclusion."
+    },
+    {
+     "text": "Agree that it is pointless and look for ways to avoid the extra step.",
+     "score": 0,
+     "reason": "Reaches a conclusion with no evidence and acts on it."
+    },
+    {
+     "text": "Accept the policy without question, on the basis that leadership must have a good reason for it.",
+     "score": 25,
+     "reason": "No evaluation takes place. Accepting a change is not the same as examining it."
+    }
+   ]
+  },
+  {
+   "id": "CA03-S01",
+   "sub": "CA03",
+   "comp": "CA",
+   "text": "Your team is being merged with another, and you will report to a manager you have not worked with. Since the news, you have been short-tempered in meetings and are putting off routine tasks.",
+   "options": [
+    {
+     "text": "Work out which parts of the merger are bothering you, such as your role or workload.",
+     "score": 100,
+     "reason": "Identifies what is behind the reaction, which shows what could be addressed."
+    },
+    {
+     "text": "Conclude that your colleagues in the meetings are the problem and wait for them to change.",
+     "score": 0,
+     "reason": "Places the cause elsewhere and leaves the real effect unrecognized."
+    },
+    {
+     "text": "Push the feelings aside for now and concentrate on getting your routine tasks done on time.",
+     "score": 25,
+     "reason": "The effect of the change on you goes unexamined and is likely to continue."
+    },
+    {
+     "text": "Tell a trusted colleague that the merger is getting to you, and leave it there for now.",
+     "score": 50,
+     "reason": "Acknowledges the effect on you, but does not identify what is causing it."
+    }
+   ]
+  },
+  {
+   "id": "CA04-S01",
+   "sub": "CA04",
+   "comp": "CA",
+   "text": "Your organization will replace its scheduling system, but the vendor and launch date are not decided. You must commit this week to a training plan for next quarter that depends partly on the new system.",
+   "options": [
+    {
+     "text": "Build the full plan around your best guess of what the new system and its launch date will be.",
+     "score": 25,
+     "reason": "Decides, but treats a guess as settled and plans no review."
+    },
+    {
+     "text": "Ask for the deadline to be moved until the vendor and the launch date have both been confirmed.",
+     "score": 50,
+     "reason": "A fair request, but it puts off the decision instead of working with what is known."
+    },
+    {
+     "text": "Commit now to what does not depend on the system, and set a date to revisit the rest.",
+     "score": 100,
+     "reason": "Separates what is known from what is not, decides what can be decided and plans a review."
+    },
+    {
+     "text": "Submit last quarter's plan unchanged and deal with any problems as they come up next quarter.",
+     "score": 0,
+     "reason": "Ignores both the change and the gaps in information."
+    }
+   ]
+  },
+  {
+   "id": "AR01-S01",
+   "sub": "AR01",
+   "comp": "AR",
+   "text": "For years you have prepared a monthly report by hand in a spreadsheet. Your organization now requires the figures to be entered in a shared dashboard, which builds the report on its own. Your spreadsheet method still works.",
+   "options": [
+    {
+     "text": "Continue with the spreadsheet and explain to your supervisor that your method is proven and reliable.",
+     "score": 0,
+     "reason": "No adjustment to a changed requirement."
+    },
+    {
+     "text": "Use the dashboard as required, and keep preparing the full spreadsheet alongside it as a permanent backup.",
+     "score": 50,
+     "reason": "Meets the requirement, but holds on to the old routine and doubles the work."
+    },
+    {
+     "text": "Keep working in the spreadsheet and paste the finished figures into the dashboard at the end of each month.",
+     "score": 25,
+     "reason": "The old method stays in place and the new one is used only for show."
+    },
+    {
+     "text": "Move your figures to the dashboard now, and note anything useful the old method did.",
+     "score": 100,
+     "reason": "Adjusts the established method to the new requirement and keeps what was useful."
+    }
+   ]
+  },
+  {
+   "id": "AR02-S01",
+   "sub": "AR02",
+   "comp": "AR",
+   "text": "A project you have led for a year is cancelled in a budget review, and you are reassigned to support another team's work. You feel angry and discouraged. A first meeting with the new team is tomorrow morning.",
+   "options": [
+    {
+     "text": "Admit to yourself that you are angry, do something that helps you settle, then prepare for the meeting.",
+     "score": 100,
+     "reason": "Recognizes the emotion and responds to it constructively before acting."
+    },
+    {
+     "text": "Go to the meeting and act as if the cancellation does not bother you at all.",
+     "score": 25,
+     "reason": "Hides the emotion instead of dealing with it. Resilience is not suppression."
+    },
+    {
+     "text": "Use the meeting to tell the new team how badly the cancellation was handled.",
+     "score": 0,
+     "reason": "Lets the emotion drive behavior toward people who had no part in the decision."
+    },
+    {
+     "text": "Ask to postpone the meeting by a few days so that you can come to terms with the decision first.",
+     "score": 50,
+     "reason": "A reasonable boundary, but it delays the adjustment without a plan for managing the feeling."
+    }
+   ]
+  },
+  {
+   "id": "AR03-S01",
+   "sub": "AR03",
+   "comp": "AR",
+   "text": "Your organization freezes hiring, so a vacant post on your team will stay empty for at least six months. The team's workload is unchanged. You cannot alter the freeze.",
+   "options": [
+    {
+     "text": "Take on as much of the vacant post's work as you can so that nothing is dropped.",
+     "score": 50,
+     "reason": "Takes action, but in a way that cannot be kept up and leaves the wider problem untouched."
+    },
+    {
+     "text": "Tell colleagues there is no point trying to keep up until the post is filled.",
+     "score": 0,
+     "reason": "Gives up influence over the situation and discourages others."
+    },
+    {
+     "text": "Propose to your supervisor which of your tasks could be paused or simplified for now.",
+     "score": 100,
+     "reason": "Acts on the part of the situation that is within reach."
+    },
+    {
+     "text": "Wait for your supervisor to decide how the team will cope, since the freeze was not your decision.",
+     "score": 25,
+     "reason": "Leaves every choice to someone else, including the ones that are yours."
+    }
+   ]
+  },
+  {
+   "id": "AR04-S01",
+   "sub": "AR04",
+   "comp": "AR",
+   "text": "Three changes land on your team in the same month: a new system, a new manager and a revised process. You have been working late most evenings for four weeks and are making small mistakes you would not normally make.",
+   "options": [
+    {
+     "text": "Tell your manager what the current load is costing, and agree what can be paused or shared.",
+     "score": 100,
+     "reason": "Treats the mistakes as a warning sign and uses support and workload management."
+    },
+    {
+     "text": "Keep up the extra hours until all three changes have settled down and things return to normal.",
+     "score": 25,
+     "reason": "Tolerates an unsustainable load. Resilience does not mean enduring it."
+    },
+    {
+     "text": "Say nothing and quietly stop doing the parts of the new process that take the longest.",
+     "score": 0,
+     "reason": "Reduces the load in a way that hides the problem and puts the work at risk."
+    },
+    {
+     "text": "Protect your evenings for the next two weeks to catch up on rest, without raising the workload with anyone.",
+     "score": 50,
+     "reason": "Recovery helps, but the cause is left in place and no support is sought."
+    }
+   ]
+  },
+  {
+   "id": "CP01-S01",
+   "sub": "CP01",
+   "comp": "CP",
+   "text": "Your supervisor asks you to \"improve the onboarding experience\" for new staff by the end of the quarter. No further detail is given, and you have several ideas you are keen to try.",
+   "options": [
+    {
+     "text": "Start with the idea you like most, and see how it is received before planning further.",
+     "score": 25,
+     "reason": "Work begins with no agreed outcome to measure it against."
+    },
+    {
+     "text": "Write down what you think success would look like and start work on that basis.",
+     "score": 50,
+     "reason": "Sets a clear outcome, but one that has not been checked with the person who asked."
+    },
+    {
+     "text": "Wait until your supervisor gives you more detailed instructions before doing anything on it.",
+     "score": 0,
+     "reason": "The outcome stays unclear and no step is taken to clarify it."
+    },
+    {
+     "text": "Ask your supervisor what should be different at the end and how success will be judged.",
+     "score": 100,
+     "reason": "Establishes the intended outcome and the success criteria before work begins."
+    }
+   ]
+  },
+  {
+   "id": "CP02-S01",
+   "sub": "CP02",
+   "comp": "CP",
+   "text": "Your team has agreed to move its cut-off time for orders from 5 p.m. to 2 p.m. so that processing can finish the same day. You have been asked to put the change in place.",
+   "options": [
+    {
+     "text": "Make the change on the agreed date and adjust it afterward if complaints come in.",
+     "score": 25,
+     "reason": "Effects are found only after they have caused problems."
+    },
+    {
+     "text": "Make the change without notice, since the benefit to your team is clear.",
+     "score": 0,
+     "reason": "Considers one team's benefit and no one else's."
+    },
+    {
+     "text": "Announce the new time two weeks ahead so that anyone who is affected can raise problems with you.",
+     "score": 50,
+     "reason": "Gives people a chance to respond, but leaves it to them to discover the effects."
+    },
+    {
+     "text": "Find out who submits orders after 2 p.m. and which other processes rely on the current time.",
+     "score": 100,
+     "reason": "Identifies the people and processes affected before the change is made."
+    }
+   ]
+  },
+  {
+   "id": "CP03-S01",
+   "sub": "CP03",
+   "comp": "CP",
+   "text": "You and two colleagues are asked to move your team's shared files to a new storage system within six weeks. Everyone is willing, but after a week each of you has started on a different part and nothing connects.",
+   "options": [
+    {
+     "text": "Carry on with your own part and suggest a catch-up meeting once that part is finished.",
+     "score": 25,
+     "reason": "The work stays unconnected until it is late to fix."
+    },
+    {
+     "text": "Write a task list and a schedule yourself, and send them to the other two to follow.",
+     "score": 50,
+     "reason": "Gives the work a structure, but responsibilities are assigned without agreement."
+    },
+    {
+     "text": "Bring the three of you together to list the tasks, order them and agree who does what.",
+     "score": 100,
+     "reason": "Organizes the activities, their order and the responsibilities, with the people doing the work."
+    },
+    {
+     "text": "Leave things as they are, since everyone is busy and six weeks is plenty of time.",
+     "score": 0,
+     "reason": "No structure is put in place."
+    }
+   ]
+  },
+  {
+   "id": "CP04-S01",
+   "sub": "CP04",
+   "comp": "CP",
+   "text": "In one month you will start handling customer refunds, a task that uses software you have never opened and rules you have not read. No training has been scheduled for you.",
+   "options": [
+    {
+     "text": "Ask a colleague who handles refunds to show you the basics at some point before you start.",
+     "score": 50,
+     "reason": "Some preparation, but informal and unlikely to cover access or the rules."
+    },
+    {
+     "text": "Plan to learn the software on the job during your first week of handling refunds.",
+     "score": 25,
+     "reason": "Preparation is left until the work has already begun."
+    },
+    {
+     "text": "List what you will need, such as system access and the refund rules, and request it now.",
+     "score": 100,
+     "reason": "Identifies the knowledge, resources and support needed and acts to obtain them in time."
+    },
+    {
+     "text": "Assume that training will be arranged for you nearer the time, and wait to be told.",
+     "score": 0,
+     "reason": "No step is taken to find out what is needed or to get it."
+    }
+   ]
+  },
+  {
+   "id": "EI01-S01",
+   "sub": "EI01",
+   "comp": "EI",
+   "text": "Your team agreed that from this month everyone logs each client contact in a shared record on the same day. Two weeks in, you are busy, the logging takes ten minutes a day, and you notice some colleagues have stopped.",
+   "options": [
+    {
+     "text": "Keep logging your contacts the same day, and raise the time it takes at the next team meeting.",
+     "score": 100,
+     "reason": "Carries out the agreed action and takes the difficulty to the place where it can be changed."
+    },
+    {
+     "text": "Log only the contacts you judge to be important enough for the team to know about.",
+     "score": 25,
+     "reason": "Replaces the agreement with a private rule."
+    },
+    {
+     "text": "Log your contacts in a single batch at the end of each week, when you have more time.",
+     "score": 50,
+     "reason": "The action is done, but not as agreed, and the record is out of date for days."
+    },
+    {
+     "text": "Stop logging, since others have stopped and the agreement no longer seems to hold.",
+     "score": 0,
+     "reason": "Drops an agreed action without saying so."
+    }
+   ]
+  },
+  {
+   "id": "EI02-S01",
+   "sub": "EI02",
+   "comp": "EI",
+   "text": "You attended a half-day course on your organization's new project-tracking tool. A week later you have not used it, and a new project starts tomorrow that could be run either in the tool or in your old spreadsheet.",
+   "options": [
+    {
+     "text": "Use the spreadsheet for this project and plan to learn the tool when things are quieter.",
+     "score": 0,
+     "reason": "The new skill goes unused and is likely to fade."
+    },
+    {
+     "text": "Run this project in the spreadsheet while you practice with the tool on a small test example.",
+     "score": 50,
+     "reason": "Practice continues, but applying it to real work is put off."
+    },
+    {
+     "text": "Ask to attend the course again before you use the tool on real work.",
+     "score": 25,
+     "reason": "Repeats instruction in place of practice."
+    },
+    {
+     "text": "Set the new project up in the tool and note the questions that come up as you go.",
+     "score": 100,
+     "reason": "Applies the new skill to real work while it is fresh and plans how to fill the gaps."
+    }
+   ]
+  },
+  {
+   "id": "EI03-S01",
+   "sub": "EI03",
+   "comp": "EI",
+   "text": "A month ago your team introduced a new form for handing work over between shifts. Three colleagues have told you that one section is confusing, and twice this week information was missed at handover.",
+   "options": [
+    {
+     "text": "Add your own explanatory notes to that section whenever you fill in the form yourself.",
+     "score": 50,
+     "reason": "Adjusts your own practice, but the form stays confusing for everyone else."
+    },
+    {
+     "text": "Suggest that the team go back to the old handover method, which did not have this problem.",
+     "score": 0,
+     "reason": "Discards the whole change over a fault in one part of it."
+    },
+    {
+     "text": "Remind everyone at the next team meeting to fill in every section of the form carefully.",
+     "score": 25,
+     "reason": "Does not use what the feedback says about the form itself."
+    },
+    {
+     "text": "Find out exactly what is confusing about the section and propose a revision to the team.",
+     "score": 100,
+     "reason": "Uses the feedback and the evidence to adjust the change."
+    }
+   ]
+  },
+  {
+   "id": "EI04-S01",
+   "sub": "EI04",
+   "comp": "EI",
+   "text": "Six months ago your team adopted a short checklist for closing each case, and errors dropped. Lately you notice the checklist is being skipped on busy days, and two of its steps refer to a system that has since been replaced.",
+   "options": [
+    {
+     "text": "Keep using the checklist as it is, skipping the steps that no longer apply.",
+     "score": 25,
+     "reason": "The practice continues but is left to go out of date."
+    },
+    {
+     "text": "Raise both points with the team so that the steps are updated and the checklist stays in use.",
+     "score": 100,
+     "reason": "Keeps an effective practice in routine use and makes the adjustments it needs."
+    },
+    {
+     "text": "Correct the two out-of-date steps in your own copy and keep using it for your own cases.",
+     "score": 50,
+     "reason": "Sustains the practice for one person only."
+    },
+    {
+     "text": "Treat the checklist as having done its job, since errors are already down and the team is busy.",
+     "score": 0,
+     "reason": "Lets an effective practice lapse."
+    }
+   ]
+  },
+  {
+   "id": "CE01-S01",
+   "sub": "CE01",
+   "comp": "CE",
+   "text": "Your organization has confirmed that two departments will merge in the spring. Nothing else is confirmed, though there are rumors of job cuts. A colleague from another team asks you what is going on.",
+   "options": [
+    {
+     "text": "Tell them what has been confirmed, say which parts are rumor, and point them to official updates.",
+     "score": 100,
+     "reason": "Accurate and clear, and separates confirmed information from the rest."
+    },
+    {
+     "text": "Say that you do not know anything about it, to avoid the risk of saying the wrong thing.",
+     "score": 25,
+     "reason": "Withholds information that has been confirmed."
+    },
+    {
+     "text": "Say only that a merger has been confirmed and that you would rather not discuss anything else.",
+     "score": 50,
+     "reason": "Accurate, but leaves the colleague unable to tell rumor from fact."
+    },
+    {
+     "text": "Pass on what you have heard about job cuts so that they can prepare.",
+     "score": 0,
+     "reason": "Presents rumor as information."
+    }
+   ]
+  },
+  {
+   "id": "CE02-S01",
+   "sub": "CE02",
+   "comp": "CE",
+   "text": "Your team is moving from fixed hours to a rotating schedule. You like the change. In a meeting, one colleague says little and another objects strongly. You are asked to help gather the team's views.",
+   "options": [
+    {
+     "text": "Send everyone a short survey asking whether or not they support the new schedule.",
+     "score": 50,
+     "reason": "Collects views, but a yes or no does not show how people are affected."
+    },
+    {
+     "text": "Ask each colleague how the new schedule affects them and what they would need from it.",
+     "score": 100,
+     "reason": "Seeks out each person's needs and concerns instead of assuming them."
+    },
+    {
+     "text": "Talk with the colleague who objected to understand their view, and take the others' silence as agreement.",
+     "score": 25,
+     "reason": "Understands one person and assumes the rest."
+    },
+    {
+     "text": "Report that the team is broadly in favor, based on your impression of the meeting.",
+     "score": 0,
+     "reason": "Reports your own view of the change as the team's."
+    }
+   ]
+  },
+  {
+   "id": "CE03-S01",
+   "sub": "CE03",
+   "comp": "CE",
+   "text": "You are asked to draft a new procedure for booking shared equipment. Six colleagues use the equipment every day. You already have a clear idea of what would work, and the draft is due in two weeks.",
+   "options": [
+    {
+     "text": "Write the procedure and announce it, since the deadline is close and you know what is needed.",
+     "score": 0,
+     "reason": "The people affected have no part in it."
+    },
+    {
+     "text": "Ask the six colleagues what works and what does not, and build their ideas into the draft.",
+     "score": 100,
+     "reason": "The people affected contribute while their input can still shape the result."
+    },
+    {
+     "text": "Write the draft yourself and circulate it to the six for comments before it is final.",
+     "score": 50,
+     "reason": "Input is invited, but only after the main decisions are made."
+    },
+    {
+     "text": "Write the draft and ask one colleague you trust to look it over before you submit it.",
+     "score": 25,
+     "reason": "One person's view stands in for six."
+    }
+   ]
+  },
+  {
+   "id": "CE04-S01",
+   "sub": "CE04",
+   "comp": "CE",
+   "text": "A new policy requires your team to close customer complaints within 24 hours. You can see that complex complaints will be closed before they are resolved, and customers will be told a complaint is resolved when it is not. Your supervisor announced the policy and is open to questions.",
+   "options": [
+    {
+     "text": "Share your concerns with colleagues and wait to see whether someone else raises them with the supervisor.",
+     "score": 25,
+     "reason": "The concern never reaches anyone who can act on it."
+    },
+    {
+     "text": "Tell your supervisor you disagree with the policy and leave the next step to them.",
+     "score": 50,
+     "reason": "Uses the right channel, but gives nothing specific to act on."
+    },
+    {
+     "text": "Ignore the policy for complex complaints and handle them your own way without telling anyone.",
+     "score": 0,
+     "reason": "Goes around the policy instead of raising the concern."
+    },
+    {
+     "text": "Bring your supervisor specific examples of the problem and a suggested alternative for complex complaints.",
+     "score": 100,
+     "reason": "Raises the concern through the right channel, with evidence and a recommendation."
+    }
+   ]
+  },
+  {
+   "id": "TS01-S01",
+   "sub": "TS01",
+   "comp": "TS",
+   "text": "A long-serving manager has left. A colleague who worked closely with them tells you they are finding the change hard and are not sure they fit in anymore. You are busy, and you adjusted quickly yourself.",
+   "options": [
+    {
+     "text": "Tell them you are sorry they feel that way and suggest talking when you are less busy.",
+     "score": 50,
+     "reason": "Acknowledges the difficulty, but puts off the response."
+    },
+    {
+     "text": "Point out that you have adapted without difficulty and that they will need to do the same.",
+     "score": 0,
+     "reason": "Dismisses their experience by comparing it with your own."
+    },
+    {
+     "text": "Stop and listen, acknowledge that the change is hard for them, and ask what would help.",
+     "score": 100,
+     "reason": "Acknowledges the colleague's experience and responds to it."
+    },
+    {
+     "text": "Reassure them that everyone adjusts in time and that the new manager seems fine.",
+     "score": 25,
+     "reason": "Well meant, but it plays down what they have said."
+    }
+   ]
+  },
+  {
+   "id": "TS02-S01",
+   "sub": "TS02",
+   "comp": "TS",
+   "text": "A new expenses system went live last week. A colleague asks you, for the third time, how to attach a receipt. You know that a short video guide and a help desk exist, and you are in the middle of your own work.",
+   "options": [
+    {
+     "text": "Attach the receipt for them this time so that you can both move on quickly.",
+     "score": 25,
+     "reason": "Solves today's problem and leaves them no more able tomorrow."
+    },
+    {
+     "text": "Tell them that after three explanations they should know how to do this by now.",
+     "score": 0,
+     "reason": "No help and no resource."
+    },
+    {
+     "text": "Show them once more, then point them to the video guide and the help desk.",
+     "score": 100,
+     "reason": "Helps now and connects them with resources they can use on their own."
+    },
+    {
+     "text": "Send them the link to the video guide and return to your own work straight away.",
+     "score": 50,
+     "reason": "Gives a useful resource, but no help with the immediate difficulty."
+    }
+   ]
+  },
+  {
+   "id": "TS03-S01",
+   "sub": "TS03",
+   "comp": "TS",
+   "text": "A new electronic workflow launches next week. Several colleagues report inadequate training. You cannot postpone implementation but can communicate concerns and coordinate support.",
+   "options": [
+    {
+     "text": "Encourage independent practice; address difficulties after launch.",
+     "score": 25,
+     "reason": "Delays addressing barriers that are already known."
+    },
+    {
+     "text": "Identify specific training gaps, communicate them and coordinate available support.",
+     "score": 100,
+     "reason": "Addresses the barriers within your authority."
+    },
+    {
+     "text": "Learn the workflow yourself and refer concerns to the implementation team.",
+     "score": 50,
+     "reason": "Useful, but with limited coordination."
+    },
+    {
+     "text": "Recommend delaying until everyone reports feeling comfortable.",
+     "score": 0,
+     "reason": "Universal comfort is not a defensible readiness criterion, and the launch cannot be postponed."
+    }
+   ]
+  },
+  {
+   "id": "TS04-S01",
+   "sub": "TS04",
+   "comp": "TS",
+   "text": "Two months ago your team switched to a new filing system. At the time, three colleagues said they could not find archived records, and you offered to raise it. The issue was reported. No one has mentioned it since.",
+   "options": [
+    {
+     "text": "Assume that it has been sorted out, since no one has mentioned it for two months.",
+     "score": 0,
+     "reason": "Silence is taken as proof that the need was met."
+    },
+    {
+     "text": "Ask the three colleagues whether they can now find what they need, and follow up.",
+     "score": 100,
+     "reason": "Goes back to the people affected to check that the need was met."
+    },
+    {
+     "text": "Mention at a team meeting that people should speak up if they still have problems with the filing system.",
+     "score": 25,
+     "reason": "Leaves it to others to raise the issue a second time."
+    },
+    {
+     "text": "Check with the person you reported it to whether the issue has since been fixed.",
+     "score": 50,
+     "reason": "Follows up, but not with the people who had the difficulty."
+    }
+   ]
+  }
+ ]
+}
