@@ -1,0 +1,155 @@
+{
+ "assessmentName": "Critical Thinking and Problem Solving Index",
+ "shortName": "CTPSI",
+ "version": "1.0-draft1",
+ "responses": [
+  "Never",
+  "Rarely",
+  "Sometimes",
+  "Often",
+  "Almost Always"
+ ],
+ "labels": [
+  {
+   "min": 85,
+   "name": "Established Strength",
+   "range": "85 and above"
+  },
+  {
+   "min": 70,
+   "name": "Demonstrated Strength",
+   "range": "70 to under 85"
+  },
+  {
+   "min": 50,
+   "name": "Developing Competency",
+   "range": "50 to under 70"
+  },
+  {
+   "min": 25,
+   "name": "Growth Opportunity",
+   "range": "25 to under 50"
+  },
+  {
+   "min": 0,
+   "name": "Priority Development Area",
+   "range": "under 25"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "title": "How you usually work",
+   "kind": "scale",
+   "perPage": [
+    9
+   ],
+   "instruction": "Each statement describes something a person might do at work. Think about your typical professional behavior over the past six months, and choose how often the statement has been true of you: Never, Rarely, Sometimes, Often or Almost Always. Answer for what you actually did, not for what you would like to do. Choose Not Applicable only if you have not had a reasonable opportunity to do what the statement describes."
+  },
+  {
+   "n": 2,
+   "title": "Workplace scenarios",
+   "kind": "scenario",
+   "perPage": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "instruction": "Each scenario describes a workplace situation and asks one question. Choose the response that is best supported by the information provided. Use only what the scenario tells you, and avoid adding assumptions of your own. Each scenario has one best response. Sometimes the best response is to find out more, and sometimes it is to act straight away. If you are unsure, choose the response that seems best to you; every scenario needs an answer."
+  }
+ ],
+ "domains": [
+  {
+   "id": "CT",
+   "name": "Critical Thinking",
+   "line": "Determining what is reasonable to believe.",
+   "competencies": [
+    "CT01",
+    "CT02",
+    "CT03"
+   ]
+  },
+  {
+   "id": "PS",
+   "name": "Problem-Solving",
+   "line": "Determining what to do and how to do it.",
+   "competencies": [
+    "PS01",
+    "PS02",
+    "PS03"
+   ]
+  },
+  {
+   "id": "AI",
+   "name": "Analytical Integration",
+   "line": "Ensuring the right problem is being solved appropriately.",
+   "competencies": [
+    "AI01",
+    "AI02",
+    "AI03"
+   ]
+  }
+ ],
+ "competencies": [
+  {
+   "id": "CT01",
+   "name": "Evidence Evaluation",
+   "domain": "CT",
+   "definition": "Assess relevance, credibility, accuracy and sufficiency of information."
+  },
+  {
+   "id": "CT02",
+   "name": "Reasoning and Inference",
+   "domain": "CT",
+   "definition": "Draw logical conclusions while recognizing uncertainty and limitations."
+  },
+  {
+   "id": "CT03",
+   "name": "Assumption Examination",
+   "domain": "CT",
+   "definition": "Identify unsupported assumptions, alternatives and revise judgments."
+  },
+  {
+   "id": "PS01",
+   "name": "Solution Generation",
+   "domain": "PS",
+   "definition": "Develop multiple feasible approaches to an identified problem."
+  },
+  {
+   "id": "PS02",
+   "name": "Solution Selection",
+   "domain": "PS",
+   "definition": "Compare alternatives against criteria, constraints, risks and outcomes."
+  },
+  {
+   "id": "PS03",
+   "name": "Execution and Evaluation",
+   "domain": "PS",
+   "definition": "Translate solutions into action, monitor results and adjust."
+  },
+  {
+   "id": "AI01",
+   "name": "Problem Verification",
+   "domain": "AI",
+   "definition": "Establish whether a problem exists, define scope and distinguish symptoms from underlying issues."
+  },
+  {
+   "id": "AI02",
+   "name": "Causal Investigation",
+   "domain": "AI",
+   "definition": "Examine evidence and competing explanations for contributing factors before intervention."
+  },
+  {
+   "id": "AI03",
+   "name": "Decision Readiness",
+   "domain": "AI",
+   "definition": "Determine sufficient understanding for action while balancing uncertainty, urgency, risk and analysis cost."
+  }
+ ]
+}
