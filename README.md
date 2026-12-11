@@ -1,6 +1,6 @@
 # Elephant in Mind
 
-The website at elephantinmind.com. It hosts assessments for professional development programs: the DISC Assessment at `/disc/`, the Emotional Intelligence Development Inventory (EIDI) at `/eidi/`, the Professional Conflict Navigation Inventory (PCNI) at `/pcni/` and the Change Adaptability and Management Inventory (CAMI) at `/cami/`.
+The website at elephantinmind.com. It hosts assessments for professional development programs: the DISC Assessment at `/disc/`, the Emotional Intelligence Development Inventory (EIDI) at `/eidi/`, the Professional Conflict Navigation Inventory (PCNI) at `/pcni/`, the Critical Thinking and Problem Solving Index (CTPSI) at `/ctpsi/` and the Change Adaptability and Management Inventory (CAMI) at `/cami/`.
 
 It runs on Cloudflare as a single Worker with static files. Pushing to the `main` branch deploys it.
 
@@ -8,8 +8,8 @@ It runs on Cloudflare as a single Worker with static files. Pushing to the `main
 
 | Path | What it holds |
 | --- | --- |
-| `public/` | The pages people see: the landing page, the DISC pages (`public/disc/`), the EIDI pages (`public/eidi/`), the PCNI pages (`public/pcni/`), the CAMI pages (`public/cami/`), styles, fonts and logo |
-| `src/index.js` | Entry point. Sends `/api/disc/*` to the DISC code, `/api/eidi/*` to the EIDI code, `/api/pcni/*` to the PCNI code, `/api/cami/*` to the CAMI code and everything else to the static files |
+| `public/` | The pages people see: the landing page, the DISC pages (`public/disc/`), the EIDI pages (`public/eidi/`), the PCNI pages (`public/pcni/`), the CAMI pages (`public/cami/`), the CTPSI pages (`public/ctpsi/`), styles, fonts and logo |
+| `src/index.js` | Entry point. Sends `/api/disc/*` to the DISC code, `/api/eidi/*` to the EIDI code, `/api/pcni/*` to the PCNI code, `/api/cami/*` to the CAMI code, `/api/ctpsi/*` to the CTPSI code and everything else to the static files |
 | `src/disc/api.js` | DISC server code: sign-in, question delivery, scoring, report, PDF, email, admin |
 | `src/disc/scoring.mjs` | The scoring rules. Every cutoff is in `SETTINGS` at the top |
 | `src/disc/render.mjs` | Builds the report HTML |
@@ -26,8 +26,12 @@ It runs on Cloudflare as a single Worker with static files. Pushing to the `main
 | `src/cami/scoring.mjs` | The CAMI scoring rules. Every cutoff is in `SETTINGS` at the top |
 | `src/cami/render.mjs` | Builds the CAMI report HTML |
 | `src/cami/data/` | The CAMI framework (domains, competencies, labels, parts), the 96 statements and 24 scenarios with their points and reasons, and all report wording |
+| `src/ctpsi/api.js` | CTPSI server code: sign-in, item delivery, scoring, report, PDF, email, admin |
+| `src/ctpsi/scoring.mjs` | The CTPSI scoring rules. Every cutoff is in `SETTINGS` at the top |
+| `src/ctpsi/render.mjs` | Builds the two-page CTPSI report HTML |
+| `src/ctpsi/data/` | The CTPSI framework (domains, competencies, labels, parts), the 9 statements and 36 scenarios with their best-fitting responses and reasons, and all report wording |
 | `src/lib/` | Shared pieces: signed tokens, PDF rendering, email sending |
-| `src/generated/` | Built files: report styles with fonts embedded, the logo, and the EIDI, PCNI and CAMI report styles. Rebuild with `npm run build:assets` |
+| `src/generated/` | Built files: report styles with fonts embedded, the logo, and the EIDI, PCNI, CAMI and CTPSI report styles. Rebuild with `npm run build:assets` |
 | `test/` | `npm test` runs the server checks. `node test/dev-server.mjs` runs the site locally with email and PDF stubbed |
 
 ## How a participant's answers are handled
@@ -71,9 +75,22 @@ The CAMI works the same way as the PCNI, with these differences:
 - Stored keys are `cami:settings`, `cami:overrides` and short-lived `cami:sent:*` markers that stop a double email.
 - The CAMI pages reuse `/disc/report.css` and `/disc/app.css` for the shared look and add `/cami/report.css` and `/cami/app.css`. After changing `public/cami/report.css`, run `npm run build:assets` so the PDF matches.
 
+## The CTPSI
+
+The CTPSI works the same way as the CAMI, with these differences:
+
+- It has its own participant password and administrator email, stored under `ctpsi:settings`. Its admin page is at `/ctpsi/#admin` and uses the same `ADMIN_PASSWORD`. A sign-in to one assessment does not open another.
+- It is a skill test. Part 1 is 9 self-rating statements (one for each of 9 competencies) on one screen. Part 2 is 36 scenarios (four for each competency), each with its own question and four responses, of which one is the best-fitting response. Scenarios are shuffled inside Part 2 and each scenario's responses are shuffled.
+- A scenario scores 100 for the best-fitting response and 0 otherwise. A competency is its count out of four. A main score, one for each of the three domains, averages its three competencies, which is the count out of 12. There is no overall score. The statements give a reported-behavior score for each domain, shown beside the main score; they never change it.
+- The report names one of nine patterns (`pattern` in `scoring.mjs`), compares each main score with reported behavior, and shows one activity for each of the three lowest competencies. It never shows a scenario, a response or which response was best.
+- The report is two pages and is sized to fit them. `test/ctpsi.mjs` holds word limits for the report wording. After changing report wording, `public/ctpsi/report.css` or `src/ctpsi/render.mjs`, print the sample report from the admin page and check that it is still two pages.
+- The admin page can change the wording of a statement, or of a scenario, its question and its responses. Which response is best-fitting is fixed in `src/ctpsi/data/questions.json`. Edits are stored under `ctpsi:overrides`; a scenario's question is stored as `<scenario ID>?` and a response as `<scenario ID>#<position>`.
+- Stored keys are `ctpsi:settings`, `ctpsi:overrides` and short-lived `ctpsi:sent:*` markers that stop a double email.
+- The CTPSI pages reuse `/disc/report.css` and `/disc/app.css` for the shared look and add `/ctpsi/report.css` and `/ctpsi/app.css`. After changing `public/ctpsi/report.css`, run `npm run build:assets` so the PDF matches.
+
 ## Cloudflare settings this site relies on
 
-- **Secret `ADMIN_PASSWORD`**: the administrator's password for `/disc/#admin`, `/eidi/#admin`, `/pcni/#admin` and `/cami/#admin`. Set in the Cloudflare dashboard under the Worker's Settings, Variables and Secrets. Changing it signs everyone out.
+- **Secret `ADMIN_PASSWORD`**: the administrator's password for `/disc/#admin`, `/eidi/#admin`, `/pcni/#admin`, `/cami/#admin` and `/ctpsi/#admin`. Set in the Cloudflare dashboard under the Worker's Settings, Variables and Secrets. Changing it signs everyone out.
 - **KV namespace bound as `STORE`**: created automatically on first deploy.
 - **Browser Run bound as `BROWSER`**: renders the PDF.
 - **Email Sending bound as `EMAIL`**: the domain must be onboarded under Email Service, Email Sending. Emailing participants needs the Workers Paid plan.
@@ -85,4 +102,4 @@ Give it its own folder under `src/` and `public/`, its own `/api/<name>/` prefix
 
 ## Changing wording
 
-Question wording can be changed on each assessment's admin page. Report wording lives in `src/disc/data/report_content.json`, `src/eidi/data/report_content.json`, `src/pcni/data/report_content.json` and `src/cami/data/report_content.json`. The printed booklet, answer key and paper report copies are produced separately and need reissuing after any wording change.
+Question wording can be changed on each assessment's admin page. Report wording lives in `src/disc/data/report_content.json`, `src/eidi/data/report_content.json`, `src/pcni/data/report_content.json`, `src/cami/data/report_content.json` and `src/ctpsi/data/report_content.json`. The printed booklet, answer key and paper report copies are produced separately and need reissuing after any wording change.
