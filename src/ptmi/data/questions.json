@@ -1,0 +1,244 @@
+{
+ "statements": [
+  {
+   "id": "MT01-Q01",
+   "dim": "MT01",
+   "text": "I attempt to compose written communications while actively participating in unrelated work conversations."
+  },
+  {
+   "id": "MT01-Q02",
+   "dim": "MT01",
+   "text": "I attempt to review complex work information while simultaneously processing instructions about a different assignment."
+  },
+  {
+   "id": "MT01-Q03",
+   "dim": "MT01",
+   "text": "I work on a separate task during meetings or calls in which I am expected to follow the discussion."
+  },
+  {
+   "id": "MT01-Q04",
+   "dim": "MT01",
+   "text": "I try to think through a problem from one assignment while I am doing detailed work on another."
+  },
+  {
+   "id": "MT02-Q01",
+   "dim": "MT02",
+   "text": "I repeatedly move between unfinished assignments during periods when I could focus on one."
+  },
+  {
+   "id": "MT02-Q02",
+   "dim": "MT02",
+   "text": "I interrupt demanding work to respond to messages that do not require an immediate response."
+  },
+  {
+   "id": "MT02-Q03",
+   "dim": "MT02",
+   "text": "I check email or chat messages partway through a task when I am not expecting anything urgent."
+  },
+  {
+   "id": "MT02-Q04",
+   "dim": "MT02",
+   "text": "I leave a task for a different one before reaching a natural stopping point, although nothing requires me to switch."
+  },
+  {
+   "id": "MT03-Q01",
+   "dim": "MT03",
+   "text": "I complete other responsibilities while automated work processes run without requiring my attention."
+  },
+  {
+   "id": "MT03-Q02",
+   "dim": "MT03",
+   "text": "I use waiting periods during work processes to complete independent tasks that will not interfere with those processes."
+  },
+  {
+   "id": "MT03-Q03",
+   "dim": "MT03",
+   "text": "I start tasks that can run on their own, such as a file transfer or a print job, before I turn to work that needs my attention."
+  },
+  {
+   "id": "MT03-Q04",
+   "dim": "MT03",
+   "text": "I arrange my work so that something which needs no attention from me is in progress while I concentrate on another task."
+  },
+  {
+   "id": "MT04-Q01",
+   "dim": "MT04",
+   "text": "I establish periods of uninterrupted attention when completing demanding assignments."
+  },
+  {
+   "id": "MT04-Q02",
+   "dim": "MT04",
+   "text": "I group similar work activities together when doing so reduces unnecessary task switching."
+  },
+  {
+   "id": "MT04-Q03",
+   "dim": "MT04",
+   "text": "I silence or close message notifications when I need to concentrate on demanding work."
+  },
+  {
+   "id": "MT04-Q04",
+   "dim": "MT04",
+   "text": "When someone interrupts demanding work with a request that can wait, I arrange to deal with it later."
+  },
+  {
+   "id": "PR01-Q01",
+   "dim": "PR01",
+   "text": "I postpone beginning planned assignments even when I have the resources needed to start and expect the delay to create difficulties."
+  },
+  {
+   "id": "PR01-Q02",
+   "dim": "PR01",
+   "text": "I unnecessarily delay taking the first actionable step on important work."
+  },
+  {
+   "id": "PR01-Q03",
+   "dim": "PR01",
+   "text": "I let the time I set aside for starting a task pass without starting it, although nothing prevents me."
+  },
+  {
+   "id": "PR01-Q04",
+   "dim": "PR01",
+   "text": "I put off starting a task to a later day when I have the time and information to start it today."
+  },
+  {
+   "id": "PR02-Q01",
+   "dim": "PR02",
+   "text": "I postpone professional responsibilities because I anticipate that completing them will be unpleasant."
+  },
+  {
+   "id": "PR02-Q02",
+   "dim": "PR02",
+   "text": "I unnecessarily delay difficult assignments because I feel uncomfortable approaching them."
+  },
+  {
+   "id": "PR02-Q03",
+   "dim": "PR02",
+   "text": "I put off work conversations or messages that I expect to be awkward, although they need to happen."
+  },
+  {
+   "id": "PR02-Q04",
+   "dim": "PR02",
+   "text": "I delay a task because I am unsure how to do it, instead of finding out what I need to know."
+  },
+  {
+   "id": "PR03-Q01",
+   "dim": "PR03",
+   "text": "I complete less important work activities to avoid beginning more important assignments."
+  },
+  {
+   "id": "PR03-Q02",
+   "dim": "PR03",
+   "text": "I spend time on optional administrative activities when I am avoiding a higher-priority responsibility."
+  },
+  {
+   "id": "PR03-Q03",
+   "dim": "PR03",
+   "text": "I clear small, quick tasks first as a way of putting off a larger task that matters more."
+  },
+  {
+   "id": "PR03-Q04",
+   "dim": "PR03",
+   "text": "I keep refining or reorganizing work that is already good enough while a more important task waits."
+  },
+  {
+   "id": "PR04-Q01",
+   "dim": "PR04",
+   "text": "I unnecessarily postpone substantial progress on assignments until their deadlines are approaching."
+  },
+  {
+   "id": "PR04-Q02",
+   "dim": "PR04",
+   "text": "I delay work until deadline pressure motivates me to begin, even when I expect the delay to create problems."
+  },
+  {
+   "id": "PR04-Q03",
+   "dim": "PR04",
+   "text": "I do most of the work on an assignment in the last few days before it is due, although I had time earlier."
+  },
+  {
+   "id": "PR04-Q04",
+   "dim": "PR04",
+   "text": "I leave work that has no fixed deadline until someone asks for it, although I had time to do it sooner."
+  },
+  {
+   "id": "PT01-Q01",
+   "dim": "PT01",
+   "text": "I evaluate how responsibilities contribute to important professional objectives before deciding which to complete first."
+  },
+  {
+   "id": "PT01-Q02",
+   "dim": "PT01",
+   "text": "I consider the consequences of leaving a work responsibility incomplete when determining its importance."
+  },
+  {
+   "id": "PT01-Q03",
+   "dim": "PT01",
+   "text": "When I take on a new task, I find out what result it is meant to produce."
+  },
+  {
+   "id": "PT01-Q04",
+   "dim": "PT01",
+   "text": "I work out which of my current tasks matter most to the people who depend on my work."
+  },
+  {
+   "id": "PT02-Q01",
+   "dim": "PT02",
+   "text": "I evaluate whether incoming requests genuinely require immediate attention."
+  },
+  {
+   "id": "PT02-Q02",
+   "dim": "PT02",
+   "text": "I consider the consequences of delaying a responsibility when determining its urgency."
+  },
+  {
+   "id": "PT02-Q03",
+   "dim": "PT02",
+   "text": "When a request has no stated deadline, I find out when it is actually needed."
+  },
+  {
+   "id": "PT02-Q04",
+   "dim": "PT02",
+   "text": "I check whether a request described as urgent has a real deadline behind it."
+  },
+  {
+   "id": "PT03-Q01",
+   "dim": "PT03",
+   "text": "I organize my work according to which responsibilities must be completed before others can begin."
+  },
+  {
+   "id": "PT03-Q02",
+   "dim": "PT03",
+   "text": "I allocate available work time according to the relative importance and urgency of my responsibilities."
+  },
+  {
+   "id": "PT03-Q03",
+   "dim": "PT03",
+   "text": "I decide the order of my tasks at the start of the day or week instead of taking them as they arrive."
+  },
+  {
+   "id": "PT03-Q04",
+   "dim": "PT03",
+   "text": "I schedule demanding tasks for times when the people, information or equipment I need are available."
+  },
+  {
+   "id": "PT04-Q01",
+   "dim": "PT04",
+   "text": "I reassess my existing priorities when new professional responsibilities arise."
+  },
+  {
+   "id": "PT04-Q02",
+   "dim": "PT04",
+   "text": "I communicate competing priorities when available time is insufficient to complete all requested responsibilities."
+  },
+  {
+   "id": "PT04-Q03",
+   "dim": "PT04",
+   "text": "When an unplanned request arrives, I decide whether it should displace my planned work before I act on it."
+  },
+  {
+   "id": "PT04-Q04",
+   "dim": "PT04",
+   "text": "After dealing with an interruption, I return to the task I had chosen as my priority."
+  }
+ ]
+}

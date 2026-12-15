@@ -1,0 +1,142 @@
+{
+ "opening": "The PTMI looks at three parts of managing time at work: how often your attention is divided, how often work is delayed without need, and how consistently you set priorities. Your scores come from your own ratings of 48 statements about the past three months. There is no overall score, because a person can be strong in one part and not in another.",
+ "direction": {
+  "lower": "Lower is generally preferred",
+  "higher": "Higher is generally preferred",
+  "context": "Depends on your work"
+ },
+ "readingNote": "A score shows how often, on average, you reported the behaviors: 50 is an average answer of Sometimes and 75 of Often. It is not a percentage of your working day. Green marks a result in the generally preferred range.",
+ "dimensionsLead": "Each dimension score comes from four statements, so treat neighboring labels as close. Lower scores are generally preferred for Pure Multitasking, Switch-tasking and the procrastination dimensions, and higher scores for Attention Protection and the prioritization dimensions. Backtasking depends on your work. Backtasking and Attention Protection are not part of a main score.",
+ "notScoredMain": "There were not enough answers to give this score. This is not a low score.",
+ "notScoredDimension": "Not scored means too few of the dimension's statements were answered. It is not a low score.",
+ "mostFavorable": "Most favorable results:",
+ "mostRoom": "Most room to improve:",
+ "roomPointer": "See the activities at the end of this report.",
+ "standsNone": "No dimension stands apart from the rest in either direction.",
+ "patternNote": "A pattern is a starting point for reflection, not a type of person. Workload, staffing, interruptions and how much control you have over your day all affect these scores.",
+ "activitiesLead": "One activity for each of the dimensions with the most room to improve. Pick one to start this week.",
+ "activitiesFewer": "Fewer than three dimensions fell outside the generally preferred range, so a second activity is shown.",
+ "noPriority": "Every dimension is in the generally preferred range, so this report has no priority to suggest. To keep these habits, notice what happens to them in your busiest weeks, when focus and planning are hardest to hold.",
+ "use": "The PTMI is an independently developed professional development assessment. It is not affiliated with, endorsed by, or a reproduction of any existing time management or procrastination assessment. It is intended for education and development, not clinical diagnosis, employee selection or objective measurement of productivity. Your results reflect your own reports of your behavior and should be read in the context of your role and workload.",
+ "interp": {
+  "MT": [
+   "Your responses indicate that you almost always work with your attention divided, doing demanding tasks at once or moving between unfinished ones. Part of this may come from your role, so start with the switches you control.",
+   "Your responses indicate that you often divide your attention between demanding tasks or switch before one is finished. Look at which switches your work requires and which are habit, since frequent switching can add time and errors.",
+   "Your responses indicate that divided attention and task switching are a regular part of how you work, though not constant. Noticing when they happen most shows where a change would pay off.",
+   "Your responses indicate that you sometimes divide your attention or switch between unfinished tasks, and more often work on one thing at a time. Keep an eye on the situations that still pull you away.",
+   "Your responses indicate that you rarely attempt demanding tasks at once or switch between unfinished work. Giving one task your attention at a time is a sound habit to protect when demands rise."
+  ],
+  "PR": [
+   "Your responses indicate that you almost always delay work you intend to do, even when you expect the delay to cause problems. Everyone procrastinates about some things, and your dimension scores show where the delay is concentrated.",
+   "Your responses indicate that you often put off work without needing to, whether in starting it, facing the unpleasant parts or waiting for deadline pressure. Identifying what triggers the delay is the most useful first step.",
+   "Your responses indicate that unnecessary delay is a regular but not constant part of how you work. Everyone procrastinates about some things, so look at which kinds of task you delay and what they have in common.",
+   "Your responses indicate that you sometimes delay work without need and more often start and progress it in good time. The dimension where you scored highest shows the form your delay tends to take.",
+   "Your responses indicate that you rarely delay work without a reason. You report starting tasks, facing unpleasant ones and making progress ahead of deadlines as a matter of course."
+  ],
+  "PT": [
+   "Your responses indicate that you almost always weigh importance and urgency, order your work with care and hold or adjust priorities on purpose. Your development is likely to come from helping others see the priorities you see.",
+   "Your responses indicate that you often evaluate what matters, what is time-sensitive and what must come first. The dimension where you scored lowest shows where your prioritizing is least consistent.",
+   "Your responses indicate that you prioritize on purpose in some situations and take work as it comes in others. One regular habit, such as a short daily review of priorities, would make this more consistent.",
+   "Your responses indicate that work is more often handled in the order it arrives than in an order you have chosen. Start by naming the one or two tasks that matter most each day before you begin.",
+   "Your responses indicate that deciding what matters most and what comes first is rarely a deliberate step in your work. This is a clear area to build, starting with one question: what is the most important thing today?"
+  ]
+ },
+ "patterns": {
+  "P01": {
+   "title": "Clear priorities, delayed action",
+   "framework": "High PT + high PR",
+   "text": "Your Prioritization score is high and so is your Procrastination score. This may mean that you recognize what matters but delay acting on it. Deciding when you will start your top priority, not only what it is, may help more than further planning."
+  },
+  "P02": {
+   "title": "Clear priorities, divided attention",
+   "framework": "High PT + high MT02",
+   "text": "Your Prioritization score is high and so is your Switch-tasking score. This may mean that you set priorities well but find it hard to keep your attention on them. Protecting an uninterrupted period for your top priority may help more than revising your priorities."
+  },
+  "P03": {
+   "title": "Prompt action, unclear priorities",
+   "framework": "Low PT + low PR",
+   "text": "Your Procrastination score is low and so is your Prioritization score. This may mean that you act promptly but do not always identify the most valuable work first. A brief check of what matters most before you begin would direct that promptness."
+  },
+  "P04": {
+   "title": "Busy without progress on what matters",
+   "framework": "High PR03 + high MT02",
+   "text": "Your Productive Avoidance and Switch-tasking scores are both high. This may mean that your days are full while your most important work moves slowly. Being busy is not the same as progressing, so begin each day with the task that matters most."
+  },
+  "P05": {
+   "title": "Background work without divided attention",
+   "framework": "High MT03 + low MT",
+   "text": "Your Backtasking score is high and your Disruptive Multitasking score is low. This suggests that you keep suitable tasks running in the background without splitting your attention on demanding work, which is a constructive way to do more than one thing."
+  },
+  "P06": {
+   "title": "Background tasks and competing tasks",
+   "framework": "High MT03 + high MT",
+   "text": "Your Backtasking and Disruptive Multitasking scores are both high. It may help to separate the two: tasks that truly run without you, and tasks that compete for your attention. The first kind can save time; the second usually costs it."
+  },
+  "P07": {
+   "title": "Urgency ahead of importance",
+   "framework": "High PT02 + low PT01",
+   "text": "Your Urgency Evaluation score is high and your Importance Evaluation score is low. This may mean that you respond well to what is time-sensitive while work with lasting value waits. Ask of each urgent request what it contributes, not only when it is due."
+  },
+  "P08": {
+   "title": "Late starts and deadline pressure",
+   "framework": "High PR04 + high PR01",
+   "text": "Your Deadline Dependency and Initiation Delay scores are both high. This may mean that work begins late and is finished under pressure. Earlier starts and intermediate milestones may help: set a first step and a date for it when the work is assigned."
+  },
+  "P09": {
+   "title": "Priorities identified but not protected",
+   "framework": "High PT01 + low PT04",
+   "text": "Your Importance Evaluation score is high and your Priority Maintenance score is low. This may mean that you identify your priorities but find it hard to protect them when new demands arrive. Decide whether a new request should displace your plan before you act on it."
+  },
+  "P10": {
+   "title": "A constructive pattern",
+   "framework": "Low MT + low PR + high PT",
+   "text": "Your Disruptive Multitasking and Procrastination scores are low and your Prioritization score is high. This is a generally constructive pattern: you report focused attention, timely action and deliberate priorities together. Notice which conditions at work support it, so that you can keep them."
+  }
+ },
+ "activities": {
+  "MT01": [
+   "Separate activities requiring active reasoning or language processing. For one week, when you catch yourself writing while listening or reading while talking, stop one of the two and finish the other first.",
+   "Choose one recurring meeting or call and close everything else for its length. Afterward, compare what you took in with a meeting where you also worked on something else."
+  ],
+  "MT02": [
+   "Batch similar activities and schedule nonurgent communications. Where your role allows, pick two or three set times a day for email and chat, and keep them closed in between while you work on one task.",
+   "Before leaving a task, write one line on where you stopped and what comes next. Then count your unplanned switches for one day and mark those that nothing required."
+  ],
+  "MT04": [
+   "Establish realistic focus periods and manage notifications. Block 30 to 60 minutes a day for demanding work, silence notifications for it, and tell the people who rely on you when you will be available again.",
+   "Prepare one sentence for interruptions that can wait, such as \"I can look at this at two o'clock. Does that work?\" Use it three times this week and note how people respond."
+  ],
+  "PR01": [
+   "Identify the smallest meaningful first step and schedule it. For a task you have been putting off, write a first step that takes ten minutes or less, put it in your calendar for tomorrow, and do only that step.",
+   "When you plan a task, decide in advance when and where you will start it, in the form \"When X happens, I will begin Y.\" Try this for three tasks this week."
+  ],
+  "PR02": [
+   "Identify and reduce the barrier that makes the assignment unpleasant. Name what you are avoiding in one sentence: the difficulty, the uncertainty or the conversation. Then take one action that lowers it, such as asking one question.",
+   "Choose the task you least want to do this week and work on it for fifteen minutes at the start of a day. Stop then if you wish, and compare how it felt with what you expected."
+  ],
+  "PR03": [
+   "Ask whether an easier task is more important or merely more appealing. Each time you reach for a small task this week, ask that question first. If it is only more appealing, spend ten minutes on the important task first.",
+   "At the end of each day, write down the most important task for tomorrow and begin with it before opening email. Keep a list of small tasks for a set time later in the day."
+  ],
+  "PR04": [
+   "Establish intermediate milestones. For your next assignment due in more than a week, set two earlier dates with a specific piece finished by each, and tell someone who will ask you about them.",
+   "For work with no fixed deadline, set your own date and put it in your calendar on the day the work arrives. Review undated work once a week so that nothing waits to be asked for."
+  ],
+  "PT01": [
+   "Evaluate work by contribution to meaningful outcomes. List your current tasks and write beside each the result it supports. Tasks you cannot connect to a result are candidates to question, shorten or defer.",
+   "When you take on a new task this week, ask the person who gave it what result they need and what happens if it is not done. Use the answers to place it among your other work."
+  ],
+  "PT02": [
+   "Distinguish actual deadlines from perceived urgency. For each request marked urgent this week, ask when it is needed and what happens if it comes later. Note how many had a real deadline.",
+   "Sort today's tasks into two short lists: those with a fixed date and a consequence, and those that only feel pressing. Give the first list its time before the second."
+  ],
+  "PT03": [
+   "Identify dependencies and logical completion order. For a piece of work with several parts, list the parts, mark which must finish before others can start and which need other people, then order them before you begin.",
+   "Spend five minutes at the start of each day ordering your tasks by importance, urgency and who is waiting on them. At the end of the day, compare the order you planned with the order you followed."
+  ],
+  "PT04": [
+   "Reassess priorities rather than automatically abandoning plans. When a new request arrives, pause and decide whether it should replace, follow or wait behind what you had planned. Tell the person asking which you chose.",
+   "When you cannot complete everything asked of you, tell the people involved early: list the competing tasks, propose an order and ask them to confirm or change it."
+  ]
+ }
+}

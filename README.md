@@ -1,6 +1,6 @@
 # Elephant in Mind
 
-The website at elephantinmind.com. It hosts assessments for professional development programs: the DISC Assessment at `/disc/`, the Emotional Intelligence Development Inventory (EIDI) at `/eidi/`, the Professional Conflict Navigation Inventory (PCNI) at `/pcni/`, the Critical Thinking and Problem Solving Index (CTPSI) at `/ctpsi/` and the Change Adaptability and Management Inventory (CAMI) at `/cami/`.
+The website at elephantinmind.com. It hosts assessments for professional development programs: the DISC Assessment at `/disc/`, the Emotional Intelligence Development Inventory (EIDI) at `/eidi/`, the Professional Conflict Navigation Inventory (PCNI) at `/pcni/`, the Critical Thinking and Problem Solving Index (CTPSI) at `/ctpsi/`, the Professional Time Management Inventory (PTMI) at `/ptmi/` and the Change Adaptability and Management Inventory (CAMI) at `/cami/`.
 
 It runs on Cloudflare as a single Worker with static files. Pushing to the `main` branch deploys it.
 
@@ -8,8 +8,8 @@ It runs on Cloudflare as a single Worker with static files. Pushing to the `main
 
 | Path | What it holds |
 | --- | --- |
-| `public/` | The pages people see: the landing page, the DISC pages (`public/disc/`), the EIDI pages (`public/eidi/`), the PCNI pages (`public/pcni/`), the CAMI pages (`public/cami/`), the CTPSI pages (`public/ctpsi/`), styles, fonts and logo |
-| `src/index.js` | Entry point. Sends `/api/disc/*` to the DISC code, `/api/eidi/*` to the EIDI code, `/api/pcni/*` to the PCNI code, `/api/cami/*` to the CAMI code, `/api/ctpsi/*` to the CTPSI code and everything else to the static files |
+| `public/` | The pages people see: the landing page, the DISC pages (`public/disc/`), the EIDI pages (`public/eidi/`), the PCNI pages (`public/pcni/`), the CAMI pages (`public/cami/`), the CTPSI pages (`public/ctpsi/`), the PTMI pages (`public/ptmi/`), styles, fonts and logo |
+| `src/index.js` | Entry point. Sends `/api/disc/*` to the DISC code, `/api/eidi/*` to the EIDI code, `/api/pcni/*` to the PCNI code, `/api/cami/*` to the CAMI code, `/api/ctpsi/*` to the CTPSI code, `/api/ptmi/*` to the PTMI code and everything else to the static files |
 | `src/disc/api.js` | DISC server code: sign-in, question delivery, scoring, report, PDF, email, admin |
 | `src/disc/scoring.mjs` | The scoring rules. Every cutoff is in `SETTINGS` at the top |
 | `src/disc/render.mjs` | Builds the report HTML |
@@ -30,8 +30,12 @@ It runs on Cloudflare as a single Worker with static files. Pushing to the `main
 | `src/ctpsi/scoring.mjs` | The CTPSI scoring rules. Every cutoff is in `SETTINGS` at the top |
 | `src/ctpsi/render.mjs` | Builds the two-page CTPSI report HTML |
 | `src/ctpsi/data/` | The CTPSI framework (domains, competencies, labels, parts), the 9 statements and 36 scenarios with their best-fitting responses and reasons, and all report wording |
+| `src/ptmi/api.js` | PTMI server code: sign-in, item delivery, scoring, report, PDF, email, admin |
+| `src/ptmi/scoring.mjs` | The PTMI scoring rules. Every cutoff is in `SETTINGS` at the top |
+| `src/ptmi/render.mjs` | Builds the two-page PTMI report HTML |
+| `src/ptmi/data/` | The PTMI framework (domains, dimensions, main scores, labels), the 48 statements and all report wording |
 | `src/lib/` | Shared pieces: signed tokens, PDF rendering, email sending |
-| `src/generated/` | Built files: report styles with fonts embedded, the logo, and the EIDI, PCNI, CAMI and CTPSI report styles. Rebuild with `npm run build:assets` |
+| `src/generated/` | Built files: report styles with fonts embedded, the logo, and the EIDI, PCNI, CAMI, CTPSI and PTMI report styles. Rebuild with `npm run build:assets` |
 | `test/` | `npm test` runs the server checks. `node test/dev-server.mjs` runs the site locally with email and PDF stubbed |
 
 ## How a participant's answers are handled
@@ -88,9 +92,23 @@ The CTPSI works the same way as the CAMI, with these differences:
 - Stored keys are `ctpsi:settings`, `ctpsi:overrides` and short-lived `ctpsi:sent:*` markers that stop a double email.
 - The CTPSI pages reuse `/disc/report.css` and `/disc/app.css` for the shared look and add `/ctpsi/report.css` and `/ctpsi/app.css`. After changing `public/ctpsi/report.css`, run `npm run build:assets` so the PDF matches.
 
+## The PTMI
+
+The PTMI works the same way as the CTPSI, with these differences:
+
+- It has its own participant password and administrator email, stored under `ptmi:settings`. Its admin page is at `/ptmi/#admin` and uses the same `ADMIN_PASSWORD`. A sign-in to one assessment does not open another.
+- It is a self-rating assessment with no scenarios and no right answers: 48 statements, four for each of 12 dimensions, shown in four screens of 12 in a shuffled order. Each is answered Never, Rarely, Sometimes, Often, Almost Always or Not Applicable.
+- A dimension is the average of its answered statements (0, 25, 50, 75, 100), from at least three of four. There are three main scores and no overall score: Disruptive Multitasking Frequency (MT01 and MT02, both needed), Procrastination Frequency (PR01 to PR04) and Prioritization Effectiveness (PT01 to PT04), the last two from at least three of their four dimensions. Backtasking (MT03) and Attention Protection (MT04) are not part of a main score.
+- Two sets of labels share the same cut-offs. Frequency labels go on Disruptive Multitasking, Procrastination, MT01 to MT03 and PR01 to PR04, where a lower score is generally preferred (Backtasking has no preferred direction). Development labels go on Prioritization, MT04 and PT01 to PT04, where a higher score is preferred. Nothing is reverse-scored. The report shows a result in the preferred range in green: under 50 for the first group, 70 or above for the second.
+- The report shows an interpretation for each main score, up to three most favorable dimensions, at most one of ten patterns (`matches` and `patterns` in `scoring.mjs`), and one activity for each of the three dimensions with the most room to improve (`activities`). It never shows a statement.
+- The report is two pages and is sized to fit them. `test/ptmi.mjs` holds word limits for the report wording. After changing report wording, `public/ptmi/report.css` or `src/ptmi/render.mjs`, print the sample report from the admin page and check that it is still two pages.
+- The admin page can change the wording of a statement. Edits are stored under `ptmi:overrides` by statement ID.
+- Stored keys are `ptmi:settings`, `ptmi:overrides` and short-lived `ptmi:sent:*` markers that stop a double email.
+- The PTMI pages reuse `/disc/report.css` and `/disc/app.css` for the shared look and add `/ptmi/report.css` and `/ptmi/app.css`. After changing `public/ptmi/report.css`, run `npm run build:assets` so the PDF matches.
+
 ## Cloudflare settings this site relies on
 
-- **Secret `ADMIN_PASSWORD`**: the administrator's password for `/disc/#admin`, `/eidi/#admin`, `/pcni/#admin`, `/cami/#admin` and `/ctpsi/#admin`. Set in the Cloudflare dashboard under the Worker's Settings, Variables and Secrets. Changing it signs everyone out.
+- **Secret `ADMIN_PASSWORD`**: the administrator's password for `/disc/#admin`, `/eidi/#admin`, `/pcni/#admin`, `/cami/#admin`, `/ctpsi/#admin` and `/ptmi/#admin`. Set in the Cloudflare dashboard under the Worker's Settings, Variables and Secrets. Changing it signs everyone out.
 - **KV namespace bound as `STORE`**: created automatically on first deploy.
 - **Browser Run bound as `BROWSER`**: renders the PDF.
 - **Email Sending bound as `EMAIL`**: the domain must be onboarded under Email Service, Email Sending. Emailing participants needs the Workers Paid plan.
@@ -102,4 +120,4 @@ Give it its own folder under `src/` and `public/`, its own `/api/<name>/` prefix
 
 ## Changing wording
 
-Question wording can be changed on each assessment's admin page. Report wording lives in `src/disc/data/report_content.json`, `src/eidi/data/report_content.json`, `src/pcni/data/report_content.json`, `src/cami/data/report_content.json` and `src/ctpsi/data/report_content.json`. The printed booklet, answer key and paper report copies are produced separately and need reissuing after any wording change.
+Question wording can be changed on each assessment's admin page. Report wording lives in `src/disc/data/report_content.json`, `src/eidi/data/report_content.json`, `src/pcni/data/report_content.json`, `src/cami/data/report_content.json`, `src/ctpsi/data/report_content.json` and `src/ptmi/data/report_content.json`. The printed booklet, answer key and paper report copies are produced separately and need reissuing after any wording change.

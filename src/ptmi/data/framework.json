@@ -1,0 +1,225 @@
+{
+ "assessmentName": "Professional Time Management Inventory",
+ "shortName": "PTMI",
+ "version": "1.0-draft1",
+ "responses": [
+  "Never",
+  "Rarely",
+  "Sometimes",
+  "Often",
+  "Almost Always"
+ ],
+ "bands": [
+  {
+   "min": 85,
+   "range": "85 and above",
+   "frequency": "Very Frequent",
+   "developmental": "Established Strength"
+  },
+  {
+   "min": 70,
+   "range": "70 to under 85",
+   "frequency": "Frequent",
+   "developmental": "Demonstrated Strength"
+  },
+  {
+   "min": 50,
+   "range": "50 to under 70",
+   "frequency": "Moderate",
+   "developmental": "Developing Competency"
+  },
+  {
+   "min": 25,
+   "range": "25 to under 50",
+   "frequency": "Occasional",
+   "developmental": "Growth Opportunity"
+  },
+  {
+   "min": 0,
+   "range": "under 25",
+   "frequency": "Infrequent",
+   "developmental": "Priority Development Area"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "title": "How you work",
+   "kind": "scale",
+   "perPage": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "instruction": "Think about your typical behavior at work over the past three months. Focus only on workplace responsibilities. Answer based on what you actually do, not what you believe you should do. Consider the different situations your work involves. For each statement, choose how often it has been true of you: Never, Rarely, Sometimes, Often or Almost Always. Choose Not Applicable only if you have not had a reasonable opportunity to show the behavior."
+  }
+ ],
+ "intro": {
+  "opening": "The Professional Time Management Inventory (PTMI) is designed to help you better understand how you manage time and attention at work, across multitasking, procrastination and prioritization. It has 48 statements and takes about 10 minutes.",
+  "reassure": "There are no right or wrong answers. Everyone procrastinates about some things, and most professionals multitask in one form or another. The purpose is to recognize your own patterns and find ways to manage time, attention and responsibilities more effectively. Your results support reflection, learning and development. They are not a judgment of your intelligence, motivation, personal worth or job performance."
+ },
+ "domains": [
+  {
+   "id": "MT",
+   "name": "Multitasking"
+  },
+  {
+   "id": "PR",
+   "name": "Procrastination"
+  },
+  {
+   "id": "PT",
+   "name": "Prioritization"
+  }
+ ],
+ "dimensions": [
+  {
+   "id": "MT01",
+   "name": "Pure Multitasking",
+   "domain": "MT",
+   "definition": "Attempting multiple cognitively demanding work activities simultaneously.",
+   "kind": "frequency",
+   "preferred": "lower",
+   "main": "MT"
+  },
+  {
+   "id": "MT02",
+   "name": "Switch-tasking",
+   "domain": "MT",
+   "definition": "Frequently alternating attention between unfinished professional tasks.",
+   "kind": "frequency",
+   "preferred": "lower",
+   "main": "MT"
+  },
+  {
+   "id": "MT03",
+   "name": "Backtasking",
+   "domain": "MT",
+   "definition": "Coordinating low-attention background activities alongside primary work.",
+   "kind": "frequency",
+   "preferred": "context",
+   "main": null
+  },
+  {
+   "id": "MT04",
+   "name": "Attention Protection",
+   "domain": "MT",
+   "definition": "Intentionally maintaining focus and managing unnecessary interruptions.",
+   "kind": "developmental",
+   "preferred": "higher",
+   "main": null
+  },
+  {
+   "id": "PR01",
+   "name": "Initiation Delay",
+   "domain": "PR",
+   "definition": "Unnecessarily postponing the beginning of intended work.",
+   "kind": "frequency",
+   "preferred": "lower",
+   "main": "PR"
+  },
+  {
+   "id": "PR02",
+   "name": "Task Avoidance",
+   "domain": "PR",
+   "definition": "Delaying work because of anticipated difficulty, discomfort, uncertainty or unpleasantness.",
+   "kind": "frequency",
+   "preferred": "lower",
+   "main": "PR"
+  },
+  {
+   "id": "PR03",
+   "name": "Productive Avoidance",
+   "domain": "PR",
+   "definition": "Completing less important work to avoid more important responsibilities.",
+   "kind": "frequency",
+   "preferred": "lower",
+   "main": "PR"
+  },
+  {
+   "id": "PR04",
+   "name": "Deadline Dependency",
+   "domain": "PR",
+   "definition": "Delaying meaningful progress until deadlines create pressure.",
+   "kind": "frequency",
+   "preferred": "lower",
+   "main": "PR"
+  },
+  {
+   "id": "PT01",
+   "name": "Importance Evaluation",
+   "domain": "PT",
+   "definition": "Evaluating work according to meaningful objectives, obligations and outcomes.",
+   "kind": "developmental",
+   "preferred": "higher",
+   "main": "PT"
+  },
+  {
+   "id": "PT02",
+   "name": "Urgency Evaluation",
+   "domain": "PT",
+   "definition": "Evaluating time sensitivity and consequences of delay.",
+   "kind": "developmental",
+   "preferred": "higher",
+   "main": "PT"
+  },
+  {
+   "id": "PT03",
+   "name": "Task Sequencing",
+   "domain": "PT",
+   "definition": "Organizing work by importance, urgency, dependencies and resources.",
+   "kind": "developmental",
+   "preferred": "higher",
+   "main": "PT"
+  },
+  {
+   "id": "PT04",
+   "name": "Priority Maintenance",
+   "domain": "PT",
+   "definition": "Maintaining or intentionally adjusting priorities when competing demands arise.",
+   "kind": "developmental",
+   "preferred": "higher",
+   "main": "PT"
+  }
+ ],
+ "mains": [
+  {
+   "id": "MT",
+   "name": "Disruptive Multitasking Frequency",
+   "dimensions": [
+    "MT01",
+    "MT02"
+   ],
+   "kind": "frequency",
+   "preferred": "lower",
+   "line": "How often you attempt demanding tasks at the same time or switch between unfinished ones."
+  },
+  {
+   "id": "PR",
+   "name": "Procrastination Frequency",
+   "dimensions": [
+    "PR01",
+    "PR02",
+    "PR03",
+    "PR04"
+   ],
+   "kind": "frequency",
+   "preferred": "lower",
+   "line": "How often you delay work responsibilities without need."
+  },
+  {
+   "id": "PT",
+   "name": "Prioritization Effectiveness",
+   "dimensions": [
+    "PT01",
+    "PT02",
+    "PT03",
+    "PT04"
+   ],
+   "kind": "developmental",
+   "preferred": "higher",
+   "line": "How consistently you evaluate, order and maintain your priorities."
+  }
+ ]
+}

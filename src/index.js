@@ -5,6 +5,7 @@ import { handleEidi } from './eidi/api.js';
 import { handlePcni } from './pcni/api.js';
 import { handleCami } from './cami/api.js';
 import { handleCtpsi } from './ctpsi/api.js';
+import { handlePtmi } from './ptmi/api.js';
 
 export default {
   async fetch(request, env) {
@@ -15,6 +16,7 @@ export default {
       if (url.pathname.startsWith('/api/pcni/')) return await handlePcni(request, env, url);
       if (url.pathname.startsWith('/api/cami/')) return await handleCami(request, env, url);
       if (url.pathname.startsWith('/api/ctpsi/')) return await handleCtpsi(request, env, url);
+      if (url.pathname.startsWith('/api/ptmi/')) return await handlePtmi(request, env, url);
       if (url.pathname.startsWith('/api/')) return json({ error: 'not_found', message: 'No such endpoint.' }, 404);
       return env.ASSETS.fetch(request);
     } catch (err) {
