@@ -1,0 +1,92 @@
+/* SCPI report styles. Loaded after /disc/report.css, which holds the shared palette, masthead and tables.
+   Used on screen and, through src/generated/scpi_assets.js, in the PDF. After changing this file run: npm run build:assets
+   The report is four pages. With the longest wording each page has about 0.4 inch to spare,
+   so re-check the page count (README, "The SCPI") after any change to sizes or spacing here. */
+.scpi .mast { padding: 10pt 18pt 9pt; }
+.scpi .mast h1 { font-size: 18pt; }
+.scpi .mast.has-logo { display: flex; justify-content: space-between; align-items: center; gap: 14pt; }
+.scpi .mast .who { align-items: center; gap: 6pt 22pt; margin-top: 7pt; }
+.scpi .mast .sample-flag { margin-top: 0; padding: 1pt 6pt; }
+.scpi .lb { white-space: nowrap; }
+.scpi .mast .logo { border-radius: 50%; background: #fff; width: 52pt; height: 52pt; }
+.scpi h2 { margin-top: 7pt; }
+.scpi .pg > h2:first-child { margin-top: 0; }
+.scpi .lead { margin: 0 0 5pt; }
+.scpi .intro { columns: 2; column-gap: 18pt; font-size: 8.3pt; line-height: 1.4; }
+.scpi .intro p { margin: 0 0 4pt; }
+.scpi .intro p:first-child { font-weight: 600; }
+
+/* overall score */
+.scpi .ov { display: grid; grid-template-columns: 92pt 1fr; gap: 12pt; align-items: start; margin-top: 6pt; }
+.scpi .ovn { border: 1pt solid var(--rule); border-top: 3pt solid var(--green); padding: 5pt 8pt 6pt; text-align: center; }
+.scpi .ovn .big { font-size: 25pt; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.scpi .ovn .of { font-size: 7.6pt; color: var(--mute); }
+.scpi .ovl { font-size: 10.4pt; font-weight: 700; margin-bottom: 4pt; }
+.scpi .ovl.fav span { color: #fff; background: var(--green); padding: 0 6pt; border-radius: 2pt; }
+.scpi .track { position: relative; height: 11pt; background: var(--track); }
+.scpi .track .fill { height: 100%; background: var(--ink); }
+.scpi .track.fav .fill { background: var(--green); }
+.scpi .track i { position: absolute; top: -2pt; bottom: -2pt; border-left: 1pt dashed #7d857f; }
+.scpi .mline { color: var(--mute); font-size: 8.3pt; margin: 3pt 0 2pt; }
+.scpi .mint { margin: 0; }
+.scpi .legline { font-size: 7.6pt; color: var(--mute); margin: 6pt 0 2pt; }
+.scpi .legline b { color: var(--ink); }
+
+/* five dimensions */
+.scpi .drow { display: grid; grid-template-columns: 118pt minmax(0, 1fr) 32pt 168pt; gap: 8pt; align-items: center; margin-top: 6pt; }
+.scpi .drow .nm { font-weight: 700; font-size: 10.4pt; }
+.scpi .drow .sc { font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+.scpi .lb { font-size: 8.3pt; font-weight: 700; }
+.scpi .lb.fav { color: #fff; background: var(--green); padding: 0 5pt; border-radius: 2pt; justify-self: start; }
+.scpi .dint { margin: 1pt 0 0; font-size: 8.8pt; line-height: 1.4; }
+.scpi .dint .df { color: var(--mute); font-size: 8.3pt; }
+
+/* activity profile */
+.scpi .atiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8pt; margin-top: 5pt; }
+.scpi .atile { border: 1pt solid var(--rule); border-top: 3pt solid var(--ink); padding: 3pt 9pt 4pt; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 7pt; }
+.scpi .atile.s2 { border-top-color: var(--green); }
+.scpi .atile.s3 { border-top-color: var(--bar); }
+.scpi .atile .lab { flex: 0 0 100%; font-size: 7.2pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mute); font-weight: 600; }
+.scpi .atile .big { font-size: 17pt; font-weight: 700; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.scpi .atile .sub { font-size: 8.5pt; font-weight: 600; }
+.scpi .abar { display: flex; height: 9pt; margin: 5pt 0 5pt; background: var(--track); }
+.scpi .abar span:nth-child(1) { background: var(--ink); }
+.scpi .abar span:nth-child(2) { background: var(--green); }
+.scpi .abar span:nth-child(3) { background: var(--bar); }
+.scpi .apat { margin: 0 0 4pt; }
+.scpi .dgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 14pt; }
+.scpi .dgrid h3 { border-bottom: 1pt solid var(--ink); padding-bottom: 2pt; margin: 3pt 0 1pt; }
+.scpi .dy { display: grid; grid-template-columns: 1fr auto; gap: 0 6pt; align-items: center; padding: 2pt 0; border-bottom: 0.6pt solid var(--rule); font-size: 8.3pt; line-height: 1.3; }
+.scpi .dy b { font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.scpi .pips { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(7, 1fr); gap: 2pt; height: 3pt; margin-top: 1.5pt; }
+.scpi .pips i { background: var(--track); }
+.scpi .pips i.on { background: var(--green); }
+
+/* what stands out, recommendations */
+.scpi .well { margin: 4pt 0 3pt; }
+.scpi .note2 { border: 1pt solid var(--rule); border-left: 3pt solid var(--green); padding: 5pt 10pt; margin: 5pt 0 3pt; background: #fafcfb; break-inside: avoid; }
+.scpi .note2 p { margin: 0; }
+.scpi .pl { border: 1pt solid var(--rule); border-top: 3pt solid var(--green); padding: 3pt 10pt 4pt; margin: 4pt 0; break-inside: avoid; }
+.scpi .plh { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; margin-bottom: 2pt; }
+.scpi .plh b { font-size: 10.4pt; }
+.scpi .plh span { font-size: 8.6pt; color: var(--mute); white-space: nowrap; }
+.scpi .pl p { margin: 0; }
+.scpi .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8pt; margin: 6pt 0 2pt; }
+.scpi .steps div { border-top: 2pt solid var(--ink); padding-top: 3pt; font-size: 8.3pt; line-height: 1.35; }
+.scpi .steps b { display: block; font-size: 9.4pt; }
+
+/* activity ideas */
+.scpi table.lib { width: 100%; border-collapse: collapse; margin-top: 6pt; }
+.scpi .lib th { text-align: left; font-size: 9.4pt; border-bottom: 1.5pt solid var(--ink); padding: 3pt 8pt 3pt 0; width: 33.3%; }
+.scpi .lib th small { display: block; font-weight: 500; color: var(--mute); font-size: 7.8pt; }
+.scpi .lib td { border-bottom: 0.6pt solid var(--rule); padding: 4.2pt 8pt 4.2pt 0; }
+
+/* plan */
+.scpi .plan h3 { font-size: 10.4pt; margin: 9pt 0 0; }
+.scpi .plan h3 small { font-weight: 500; color: var(--mute); font-size: 8.6pt; margin-left: 4pt; }
+.scpi .wl { display: grid; grid-template-columns: 14pt 1fr; align-items: end; height: 19pt; }
+.scpi .wl span { font-weight: 600; }
+.scpi .wl i { border-bottom: 0.8pt solid #8c938f; height: 100%; }
+.scpi .ol { border-bottom: 0.8pt solid #8c938f; height: 19pt; }
+.scpi .fine { font-size: 8pt; color: var(--mute); margin-top: 10pt; }
+.scpi .anote { margin-top: 4pt; }

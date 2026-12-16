@@ -1,0 +1,323 @@
+{
+ "introHeading": "Understanding self-care",
+ "intro": [
+  "Self-care is the intentional practice of recognizing and responding to your physical, emotional, psychological and social needs in ways that support your overall well-being, restore your energy and help you maintain sustainable functioning.",
+  "Self-care is often perceived as requiring a significant investment of time. However, effective self-care does not always require an entire afternoon, an expensive activity or a substantial change to your schedule. It can take as little as a few minutes.",
+  "The best time to develop your self-care plan is before you need it. By identifying activities in advance that fit different amounts of available time, you can make self-care a regular and proactive part of your life rather than something you turn to only when you are struggling."
+ ],
+ "overallHeading": "Your overall score",
+ "overallLine": "The average of your five dimension scores. It describes the past four weeks.",
+ "labelRanges": "85+ Established · 70 to under 85 Strong · 50 to under 70 Developing · 25 to under 50 Limited · under 25 Significant Development Opportunity",
+ "readingNote": "Scores run from 1 to 100 and describe what you reported, not your health or your worth. They reflect your circumstances as well as your choices, and they can change. The ranges are provisional guides, not percentiles or diagnostic thresholds.",
+ "dimensionsHeading": "Your five dimensions",
+ "notScoredDimension": "Not scored. Fewer than eight of this dimension's eleven statements had an answer other than Not Applicable.",
+ "notScoredOverall": "Not scored. The overall score needs all five dimension scores, and at least one dimension could not be scored.",
+ "activityHeading": "Your activity profile: the past seven days",
+ "activityLead": "These figures describe the self-care activities you reported. They do not affect your scores. There is no ideal mix, and longer activities are not better than shorter ones.",
+ "activityNote": "Shares are percentages of the activities you reported, not of time spent, and may not add up to exactly 100. Counts are estimates from memory. The days shown for different kinds of activity can overlap.",
+ "sharesWithheld": "Shares are not shown because at least one of the three activity counts was left blank.",
+ "standsHeading": "What stands out",
+ "strongest": "Strongest dimensions:",
+ "mostRoom": "Most room to grow:",
+ "patternNote": "A pattern is a starting point for reflection, not a fixed type.",
+ "recsHeading": "Three recommendations",
+ "recsLead": "Each recommendation is for one of the dimensions with the most room to grow. Choose what fits your circumstances.",
+ "recsFewer": "Fewer than three dimensions are below 70, so more than one recommendation is given for the same dimension.",
+ "noPriority": "All of your dimension scores are at 70 or above, so no dimension stands out as a priority. Use the plan on the last page to record what already works for you, and return to it when your circumstances change.",
+ "steps": [
+  {
+   "name": "Recognize",
+   "text": "Your needs and warning signs."
+  },
+  {
+   "name": "Prepare",
+   "text": "Choose activities in advance."
+  },
+  {
+   "name": "Protect",
+   "text": "Make reasonable opportunities."
+  },
+  {
+   "name": "Practice",
+   "text": "Follow through, reflect and adjust."
+  }
+ ],
+ "ideasHeading": "Self-care activity ideas",
+ "ideasLead": "Choose activities that address your needs, fit your circumstances and help you feel restored. These examples are not prescriptions; actual duration determines the category.",
+ "planHeading": "My proactive self-care plan",
+ "planLead": "Identify activities now so you do not have to figure out how to care for yourself when you are already overwhelmed. Keep this plan somewhere accessible.",
+ "use": "The Self-Care Prioritization Inventory (SCPI) is an independently developed personal and professional development assessment. It is intended for educational and developmental purposes, not clinical diagnosis, mental health screening, employee selection or standardized burnout-risk measurement. Results reflect self-reported attitudes, behaviors and activities and should be interpreted within individual circumstances, resources, needs and opportunities. This report does not replace healthcare, mental health support, accommodations or organizational improvements.",
+ "overall": [
+  "Your responses indicate that you consistently treat your well-being as a priority: you value it, notice what you need, plan ahead, protect the time and follow through. Your main opportunity is to keep these habits in place when demands rise.",
+  "Your responses indicate that self-care is a regular priority for you in most respects. One or two dimensions may be less steady than the rest, and those are the most useful places to focus.",
+  "Your responses indicate that you give self-care some priority, though not yet consistently. You may value your well-being and recognize your needs without always planning for them, protecting the time or following through.",
+  "Your responses indicate that self-care has often given way to other demands over the past four weeks. That may reflect your circumstances as much as your choices, and one or two small, planned activities are a realistic place to start.",
+  "Your responses indicate that self-care has rarely had a place in the past four weeks. This describes a pattern, not a failing, and the plan on the last page can help you begin with a few minutes at a time."
+ ],
+ "interp": {
+  "SC01": [
+   "Your responses indicate that you consistently regard your well-being as a legitimate priority that does not have to be earned.",
+   "Your responses indicate that you usually regard your well-being as a legitimate priority, with occasional doubt when responsibilities are unfinished.",
+   "Your responses indicate that you value your well-being, but that the value can give way when other responsibilities feel more pressing.",
+   "Your responses indicate that your own needs have often come after other responsibilities, or have felt hard to justify.",
+   "Your responses indicate that your own well-being has rarely been treated as a priority in its own right over the past four weeks."
+  ],
+  "SC02": [
+   "Your responses indicate that you consistently notice early signs of strain and can tell what kind of care you need.",
+   "Your responses indicate that you usually notice what you need, though some signs may register only once they are strong.",
+   "Your responses indicate that you notice your needs some of the time, more readily once strain has already built up.",
+   "Your responses indicate that signs of strain have often gone unnoticed until they were hard to ignore.",
+   "Your responses indicate that you have rarely paused to notice how you are doing or what you need."
+  ],
+  "SC03": [
+   "Your responses indicate that you consistently decide in advance how you will care for yourself, including when time is short or plans change.",
+   "Your responses indicate that you usually have self-care options ready, with some gaps for demanding periods or changed plans.",
+   "Your responses indicate that you plan self-care some of the time and otherwise work it out in the moment.",
+   "Your responses indicate that self-care has mostly been left to the moment, with few options chosen in advance.",
+   "Your responses indicate that you have rarely identified self-care activities before you needed them."
+  ],
+  "SC04": [
+   "Your responses indicate that you consistently keep reasonable time for self-care when other demands compete for it.",
+   "Your responses indicate that you usually protect time for self-care, though it sometimes gives way to competing demands.",
+   "Your responses indicate that time for self-care holds on some occasions and gives way on others when demands compete.",
+   "Your responses indicate that time for self-care has often given way to other demands, which may reflect how much choice you have had.",
+   "Your responses indicate that time for self-care has rarely been protected, which may reflect how much choice you have had."
+  ],
+  "SC05": [
+   "Your responses indicate that you consistently follow through on self-care, use small opportunities and adjust what is not working.",
+   "Your responses indicate that you usually follow through on self-care, with some lapses during busy periods.",
+   "Your responses indicate that you practice self-care on and off, and that busy periods tend to interrupt it.",
+   "Your responses indicate that self-care has happened only now and then, often after you were already worn down.",
+   "Your responses indicate that self-care activities have rarely taken place over the past four weeks."
+  ]
+ },
+ "patterns": {
+  "P01": {
+   "title": "Valued, not yet practiced",
+   "text": "You regard your well-being as a priority, yet self-care has not happened regularly. The step ahead is to translate intentions into action: choose one small activity and attach it to a fixed point in your day."
+  },
+  "P02": {
+   "title": "Aware, not yet prepared",
+   "text": "You notice what you need, but you have few options ready when the need arises. Prepare before stress develops: decide now what you will do with five minutes, with half an hour and with a longer stretch."
+  },
+  "P03": {
+   "title": "Planned, not yet protected",
+   "text": "You prepare self-care in advance, but the plans often give way. The step ahead is to protect plans from competing demands, for example by treating one planned activity each week as a fixed commitment where you can."
+  },
+  "P04": {
+   "title": "Time kept, needs unclear",
+   "text": "You keep time for yourself, but you may not be sure what you need from it. Before your next activity, ask what kind of care would help most, and evaluate afterwards which activities address your needs."
+  },
+  "P05": {
+   "title": "Practiced, not yet valued",
+   "text": "You look after yourself regularly, yet you may still feel that the time has to be justified. It is worth recognizing your well-being as a legitimate priority in its own right, apart from what it lets you get done."
+  },
+  "P06": {
+   "title": "Valued, hard to protect",
+   "text": "You regard your well-being as a priority, but time for it often gives way. Explore the competing responsibilities and barriers behind that: which are fixed, which are open to change, and where a request for support could help."
+  },
+  "P07": {
+   "title": "A starting point: simple routines",
+   "text": "Self-care has been neither planned nor regular. Start small: prepare simple, accessible routines, such as two or three short activities you can do almost anywhere, before adding anything longer."
+  },
+  "P08": {
+   "title": "A proactive approach",
+   "text": "You notice your needs, plan for them and follow through, which is a generally proactive approach. Your plan on the last page can record what already works, so that it holds up in demanding periods."
+  }
+ },
+ "activityResults": {
+  "short": "Most of the activities you reported were short. You make use of brief opportunities during your days. If it would be useful, consider whether a longer activity has a place in your week.",
+  "medium": "Most of the activities you reported lasted between 16 and 59 minutes. You set aside dedicated periods for self-care. It may help to identify a few shorter alternatives for days when that much time is not available.",
+  "long": "Most of the activities you reported lasted an hour or more. You make room for extended periods of self-care. It may help to identify shorter alternatives for demanding days, when an hour is hard to find.",
+  "none": "No single length made up more than half of the activities you reported. Your self-care was spread across short, medium and long activities.",
+  "noActivities": "You reported no self-care activities for the past seven days. That can reflect a demanding week as much as anything else. Many of the ideas on the next page take a few minutes, and it may help to consider what support or change in circumstances would make room for them."
+ },
+ "dayLabels": {
+  "SH02": "Relaxing or mentally resetting",
+  "SH03": "Movement or fresh air",
+  "SH04": "Physical needs such as hydration or nourishment",
+  "SH05": "Enjoyable or meaningful activity",
+  "ME02": "Movement or physical well-being",
+  "ME03": "Relaxation or mental recovery",
+  "ME04": "Meaningful social connection",
+  "ME05": "A personally enjoyable activity",
+  "LO02": "Recreational or physical activities",
+  "LO03": "Meaningful social connection",
+  "LO04": "Intentional rest or relaxation",
+  "LO05": "Hobbies or meaningful interests"
+ },
+ "recommendations": {
+  "SC01": [
+   "Identify why well-being matters independently of productivity. Write down two or three reasons your well-being matters that have nothing to do with getting more done, and keep the list where you will see it.",
+   "Notice the next time you tell yourself that rest has to wait until everything is finished. Ask whether you would say the same to a colleague or friend in your position.",
+   "Choose one need you have been postponing, such as sleep, a meal break or time with someone. Treat it this week as one of your responsibilities instead of something extra."
+  ],
+  "SC02": [
+   "Identify three early warning signs. Think back to your last demanding stretch and note what you noticed first in your body, your mood and your behavior. Write them on your plan on the last page.",
+   "Set two fixed moments each day, such as mid-morning and mid-afternoon, to pause for one minute and ask what you need: rest, movement, food, company or quiet.",
+   "After your next self-care activity, note whether it addressed what you needed. Over two weeks, look for which kinds of activity help with which kinds of strain."
+  ],
+  "SC03": [
+   "Create an accessible short, medium and long activity list. Use the plan on the last page to name three activities of each length, and keep it where you can reach it on a demanding day.",
+   "Look at the week ahead and find the day most likely to be demanding. Decide now which short activity you will use that day, and when.",
+   "For each activity on your list, name a fallback that needs less time, less equipment or no one else, so that a changed plan does not mean no plan."
+  ],
+  "SC04": [
+   "Protect realistic opportunities when circumstances permit. Choose one period this week that is within your control, mark it in your calendar and treat it as you would any other commitment.",
+   "Prepare one sentence you can use to ask for the time you need, such as “I can do that after my break.” Use it once this week where doing so is appropriate.",
+   "When a planned activity gives way to another demand, move it instead of dropping it. Name the new time before the day ends."
+  ],
+  "SC05": [
+   "Connect an accessible activity to an existing routine. Choose something you already do every day, such as making coffee or ending a meeting, and add one short activity directly after it.",
+   "At the end of each week, ask which activities left you feeling restored and which did not. Keep the first kind and replace one of the second.",
+   "Decide in advance on a smallest version of your routine for your busiest days, for example two minutes instead of twenty, so that the habit continues."
+  ]
+ },
+ "library": [
+  [
+   "Take several slow breaths",
+   "Go for a longer walk",
+   "Go for a hike"
+  ],
+  [
+   "Walk around your office",
+   "Enjoy uninterrupted lunch",
+   "Have dinner with a friend"
+  ],
+  [
+   "Have a nourishing snack",
+   "Exercise",
+   "Go to a movie"
+  ],
+  [
+   "Step outside for fresh air",
+   "Take a relaxing shower",
+   "Take an extended rest or nap"
+  ],
+  [
+   "Read a few pages",
+   "Talk with a friend",
+   "Paint a picture"
+  ],
+  [
+   "Drink water",
+   "Read a chapter",
+   "Visit a museum"
+  ],
+  [
+   "Listen to music",
+   "Practice yoga",
+   "Spend an afternoon reading"
+  ],
+  [
+   "Stretch shoulders and neck",
+   "Take a short nap",
+   "Go kayaking"
+  ],
+  [
+   "Sit quietly without your phone",
+   "Cook an enjoyable meal",
+   "Take a recreational class"
+  ],
+  [
+   "Brief meditation",
+   "Garden",
+   "Visit the beach"
+  ],
+  [
+   "Write down thoughts",
+   "Ride a bicycle",
+   "Explore a neighborhood"
+  ],
+  [
+   "Make tea",
+   "Listen to a podcast",
+   "Attend a sporting event"
+  ],
+  [
+   "Look out a window",
+   "Play an instrument",
+   "Take a long bicycle ride"
+  ],
+  [
+   "Take a screen break",
+   "Work on a puzzle",
+   "Spend time with family"
+  ],
+  [
+   "Text someone you care about",
+   "Journal",
+   "Work on a creative project"
+  ],
+  [
+   "Spend time with a pet",
+   "Visit a local park",
+   "Attend a concert"
+  ],
+  [
+   "Practice gratitude",
+   "Play with a pet",
+   "Enjoy a leisurely meal"
+  ],
+  [
+   "Doodle or sketch",
+   "Engage in a creative hobby",
+   "Go fishing"
+  ],
+  [
+   "Enjoy fruit",
+   "Watch a TV episode",
+   "Visit a botanical garden"
+  ],
+  [
+   "Relax your muscles",
+   "Guided relaxation",
+   "Play a recreational sport"
+  ],
+  [
+   "Sit in sunshine",
+   "Take a bath",
+   "Try woodworking"
+  ],
+  [
+   "Watch a funny video",
+   "Have coffee with a friend",
+   "Take a photography outing"
+  ],
+  [
+   "Take a mindful walk",
+   "Dance",
+   "Attend a social gathering"
+  ],
+  [
+   "Practice grounding",
+   "Spend time in nature",
+   "Spend an afternoon gardening"
+  ],
+  [
+   "Close your eyes and rest",
+   "Enjoy unstructured time",
+   "Enjoy an unscheduled afternoon"
+  ]
+ ],
+ "planLists": [
+  {
+   "name": "Short",
+   "range": "15 minutes or less"
+  },
+  {
+   "name": "Medium",
+   "range": "16–59 minutes"
+  },
+  {
+   "name": "Long",
+   "range": "60 minutes or longer"
+  }
+ ],
+ "planPrompts": [
+  "What are my early warning signs that I need self-care?",
+  "What typically prevents me from prioritizing self-care?",
+  "When can I proactively incorporate self-care into my routine?",
+  "My commitment: When I notice…, I will…"
+ ]
+}

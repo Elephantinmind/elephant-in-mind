@@ -1,0 +1,200 @@
+{
+ "assessmentName": "Self-Care Prioritization Inventory",
+ "shortName": "SCPI",
+ "version": "1.0-draft1",
+ "responses": [
+  "Never",
+  "Rarely",
+  "Sometimes",
+  "Often",
+  "Almost Always"
+ ],
+ "bands": [
+  {
+   "min": 85,
+   "range": "85 and above",
+   "full": "Established Self-Care Priority",
+   "short": "Established"
+  },
+  {
+   "min": 70,
+   "range": "70 to under 85",
+   "full": "Strong Self-Care Priority",
+   "short": "Strong"
+  },
+  {
+   "min": 50,
+   "range": "50 to under 70",
+   "full": "Developing Self-Care Priority",
+   "short": "Developing"
+  },
+  {
+   "min": 25,
+   "range": "25 to under 50",
+   "full": "Limited Self-Care Priority",
+   "short": "Limited"
+  },
+  {
+   "min": 0,
+   "range": "under 25",
+   "full": "Significant Development Opportunity",
+   "short": "Significant Development Opportunity"
+  }
+ ],
+ "intro": {
+  "opening": "This assessment is designed to help you better understand how you value, prioritize, plan and practice self-care. It has two parts and takes about 15 minutes. Your results support reflection and proactive planning. They are not a diagnosis or a judgment of your personal worth.",
+  "selfCare": "Self-care is the intentional practice of recognizing and responding to your physical, emotional, psychological and social needs in ways that support your overall well-being, restore your energy and help you maintain sustainable functioning. Self-care can take many forms, and it can take as little as a few minutes. You do not need expensive, lengthy or complicated activities. Consider the activities that are meaningful and accessible to you."
+ },
+ "parts": [
+  {
+   "n": 1,
+   "title": "Part 1: the past four weeks",
+   "kind": "scale",
+   "perPage": [
+    11,
+    11,
+    11,
+    11,
+    11
+   ],
+   "instruction": "Part 1 has 55 statements about your typical attitudes and behaviors over the past four weeks. For each statement, choose how often it was true for you: Never, Rarely, Sometimes, Often or Almost Always. Consider both your personal and your professional circumstances. Respond based on your actual experiences rather than what you believe you should be doing. Select Not Applicable when a statement does not fit your circumstances. There are no right or wrong responses."
+  },
+  {
+   "n": 2,
+   "title": "Part 2: the past seven days",
+   "kind": "number",
+   "perPage": [
+    5,
+    5,
+    5
+   ],
+   "instruction": "Part 2 has 15 questions about the self-care activities you engaged in over the past seven days. Every answer is a whole number. Count each activity once, by how long it actually lasted: short is 15 minutes or less, medium is 16 to 59 minutes, and long is 60 minutes or more. The first question in each group asks how many activities. The other four ask on how many days, from 0 to 7. A careful estimate is fine. Enter 0 when the answer is none. There is no ideal number, and longer activities are not better than shorter ones."
+  }
+ ],
+ "dimensions": [
+  {
+   "id": "SC01",
+   "name": "Personal Valuation",
+   "definition": "Recognizing personal well-being as a legitimate and important priority."
+  },
+  {
+   "id": "SC02",
+   "name": "Needs Awareness",
+   "definition": "Recognizing physical, emotional, psychological and social needs that may require attention."
+  },
+  {
+   "id": "SC03",
+   "name": "Proactive Planning",
+   "definition": "Identifying and preparing appropriate self-care activities before they are needed."
+  },
+  {
+   "id": "SC04",
+   "name": "Priority Protection",
+   "definition": "Making and protecting reasonable opportunities for self-care despite competing responsibilities."
+  },
+  {
+   "id": "SC05",
+   "name": "Consistent Practice",
+   "definition": "Regularly engaging in and adapting self-care activities to support sustainable well-being."
+  }
+ ],
+ "categories": [
+  {
+   "id": "SH",
+   "name": "Short",
+   "range": "15 minutes or less",
+   "count": "SH01"
+  },
+  {
+   "id": "ME",
+   "name": "Medium",
+   "range": "16 to 59 minutes",
+   "count": "ME01"
+  },
+  {
+   "id": "LO",
+   "name": "Long",
+   "range": "60 minutes or more",
+   "count": "LO01"
+  }
+ ],
+ "limits": {
+  "count": 999,
+  "days": 7
+ },
+ "patternRules": {
+  "P01": {
+   "high": [
+    "SC01"
+   ],
+   "low": [
+    "SC05"
+   ]
+  },
+  "P02": {
+   "high": [
+    "SC02"
+   ],
+   "low": [
+    "SC03"
+   ]
+  },
+  "P03": {
+   "high": [
+    "SC03"
+   ],
+   "low": [
+    "SC04"
+   ]
+  },
+  "P04": {
+   "high": [
+    "SC04"
+   ],
+   "low": [
+    "SC02"
+   ]
+  },
+  "P05": {
+   "high": [
+    "SC05"
+   ],
+   "low": [
+    "SC01"
+   ]
+  },
+  "P06": {
+   "high": [
+    "SC01"
+   ],
+   "low": [
+    "SC04"
+   ]
+  },
+  "P07": {
+   "high": [],
+   "low": [
+    "SC03",
+    "SC05"
+   ]
+  },
+  "P08": {
+   "high": [
+    "SC02",
+    "SC03",
+    "SC05"
+   ],
+   "low": []
+  }
+ },
+ "patternOrder": [
+  "P03",
+  "P04",
+  "P05",
+  "P01",
+  "P06",
+  "P02",
+  "P07",
+  "P08"
+ ]
+}

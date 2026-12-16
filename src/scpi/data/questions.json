@@ -1,0 +1,371 @@
+{
+ "statements": [
+  {
+   "id": "SC01-Q01",
+   "dim": "SC01",
+   "text": "I consider my personal well-being an important priority alongside my other responsibilities."
+  },
+  {
+   "id": "SC01-Q02",
+   "dim": "SC01",
+   "text": "I consider rest worthwhile even when I have unfinished responsibilities."
+  },
+  {
+   "id": "SC01-Q03",
+   "dim": "SC01",
+   "text": "I recognize that my personal needs deserve attention without having to justify them through productivity."
+  },
+  {
+   "id": "SC01-Q04",
+   "dim": "SC01",
+   "text": "I treat time spent caring for myself as a legitimate use of my time."
+  },
+  {
+   "id": "SC01-Q05",
+   "dim": "SC01",
+   "text": "I look after my own needs without feeling that I am being selfish."
+  },
+  {
+   "id": "SC01-Q06",
+   "dim": "SC01",
+   "text": "I take my own well-being into account when I decide how to spend my time and energy."
+  },
+  {
+   "id": "SC01-Q07",
+   "dim": "SC01",
+   "text": "I accept that I need time to recover, whether or not I feel I have earned it."
+  },
+  {
+   "id": "SC01-Q08",
+   "dim": "SC01",
+   "text": "I count my own well-being among the things I am responsible for."
+  },
+  {
+   "id": "SC01-Q09",
+   "dim": "SC01",
+   "text": "I take my own need for rest as seriously as I take other people's."
+  },
+  {
+   "id": "SC01-Q10",
+   "dim": "SC01",
+   "text": "I allow myself to enjoy time off without dwelling on what I should be doing instead."
+  },
+  {
+   "id": "SC01-Q11",
+   "dim": "SC01",
+   "text": "When I decide what matters most in a week, my own well-being is on the list."
+  },
+  {
+   "id": "SC02-Q01",
+   "dim": "SC02",
+   "text": "I recognize early signs that I need to take a restorative break."
+  },
+  {
+   "id": "SC02-Q02",
+   "dim": "SC02",
+   "text": "I consider what type of self-care would best address my current needs."
+  },
+  {
+   "id": "SC02-Q03",
+   "dim": "SC02",
+   "text": "I notice when my usual routines are no longer adequately supporting my well-being."
+  },
+  {
+   "id": "SC02-Q04",
+   "dim": "SC02",
+   "text": "I notice physical signs such as tension, tiredness or hunger before they become hard to ignore."
+  },
+  {
+   "id": "SC02-Q05",
+   "dim": "SC02",
+   "text": "I notice changes in my mood or patience that tell me I am under strain."
+  },
+  {
+   "id": "SC02-Q06",
+   "dim": "SC02",
+   "text": "I recognize when support from another person would help me."
+  },
+  {
+   "id": "SC02-Q07",
+   "dim": "SC02",
+   "text": "I pause during a busy day to check how I am doing."
+  },
+  {
+   "id": "SC02-Q08",
+   "dim": "SC02",
+   "text": "I notice when my concentration or energy starts to drop."
+  },
+  {
+   "id": "SC02-Q09",
+   "dim": "SC02",
+   "text": "I can tell whether I need rest, movement, company or time alone."
+  },
+  {
+   "id": "SC02-Q10",
+   "dim": "SC02",
+   "text": "I notice when I have gone too long without a break, a meal or contact with other people."
+  },
+  {
+   "id": "SC02-Q11",
+   "dim": "SC02",
+   "text": "I recognize which situations or times of day tend to wear me down."
+  },
+  {
+   "id": "SC03-Q01",
+   "dim": "SC03",
+   "text": "I identify self-care activities before periods of anticipated stress."
+  },
+  {
+   "id": "SC03-Q02",
+   "dim": "SC03",
+   "text": "I have self-care options in mind for occasions when I have very little available time."
+  },
+  {
+   "id": "SC03-Q03",
+   "dim": "SC03",
+   "text": "I prepare alternative self-care activities for situations in which my original plans become impractical."
+  },
+  {
+   "id": "SC03-Q04",
+   "dim": "SC03",
+   "text": "I look ahead at my schedule and decide when I will take time for my well-being."
+  },
+  {
+   "id": "SC03-Q05",
+   "dim": "SC03",
+   "text": "I keep the things I need for self-care, such as walking shoes, a book or a snack, within easy reach."
+  },
+  {
+   "id": "SC03-Q06",
+   "dim": "SC03",
+   "text": "I know in advance what I will do to recover after a demanding day or event."
+  },
+  {
+   "id": "SC03-Q07",
+   "dim": "SC03",
+   "text": "I arrange ahead of time whatever a self-care activity depends on, such as a time, a place or another person."
+  },
+  {
+   "id": "SC03-Q08",
+   "dim": "SC03",
+   "text": "I have self-care options in mind for occasions when I have an hour or more."
+  },
+  {
+   "id": "SC03-Q09",
+   "dim": "SC03",
+   "text": "I keep a list, written or in mind, of the activities that reliably help me."
+  },
+  {
+   "id": "SC03-Q10",
+   "dim": "SC03",
+   "text": "I think ahead about what could get in the way of my self-care and how I would handle it."
+  },
+  {
+   "id": "SC03-Q11",
+   "dim": "SC03",
+   "text": "I have self-care options I can use at work or wherever I spend most of my day."
+  },
+  {
+   "id": "SC04-Q01",
+   "dim": "SC04",
+   "text": "I protect reasonable opportunities for self-care when competing responsibilities arise."
+  },
+  {
+   "id": "SC04-Q02",
+   "dim": "SC04",
+   "text": "I communicate my need for personal time when doing so is appropriate and possible."
+  },
+  {
+   "id": "SC04-Q03",
+   "dim": "SC04",
+   "text": "I avoid unnecessarily sacrificing my well-being to complete nonessential responsibilities."
+  },
+  {
+   "id": "SC04-Q04",
+   "dim": "SC04",
+   "text": "When I can, I keep the time I have set aside for myself instead of giving it to another task."
+  },
+  {
+   "id": "SC04-Q05",
+   "dim": "SC04",
+   "text": "I decline or postpone optional requests when accepting them would leave me no time to recover."
+  },
+  {
+   "id": "SC04-Q06",
+   "dim": "SC04",
+   "text": "When other demands take over time I had planned for self-care, I find another time for it."
+  },
+  {
+   "id": "SC04-Q07",
+   "dim": "SC04",
+   "text": "Where I have a choice, I keep work from spilling into the time I need for rest."
+  },
+  {
+   "id": "SC04-Q08",
+   "dim": "SC04",
+   "text": "I take the breaks that are available to me on busy days."
+  },
+  {
+   "id": "SC04-Q09",
+   "dim": "SC04",
+   "text": "When I have the choice, I stop for a meal instead of working through it."
+  },
+  {
+   "id": "SC04-Q10",
+   "dim": "SC04",
+   "text": "I ask for help with a task when doing so would give me room to recover."
+  },
+  {
+   "id": "SC04-Q11",
+   "dim": "SC04",
+   "text": "Where my role allows, I let others know when I am not available."
+  },
+  {
+   "id": "SC05-Q01",
+   "dim": "SC05",
+   "text": "I engage in self-care activities before I reach a point of significant exhaustion."
+  },
+  {
+   "id": "SC05-Q02",
+   "dim": "SC05",
+   "text": "I use brief opportunities throughout my day to attend to my well-being."
+  },
+  {
+   "id": "SC05-Q03",
+   "dim": "SC05",
+   "text": "I adjust my self-care activities when they are no longer meeting my needs."
+  },
+  {
+   "id": "SC05-Q04",
+   "dim": "SC05",
+   "text": "I follow through on the self-care I intended to do."
+  },
+  {
+   "id": "SC05-Q05",
+   "dim": "SC05",
+   "text": "I keep some form of self-care going during my busiest days."
+  },
+  {
+   "id": "SC05-Q06",
+   "dim": "SC05",
+   "text": "I think about which self-care activities actually leave me feeling restored."
+  },
+  {
+   "id": "SC05-Q07",
+   "dim": "SC05",
+   "text": "I return to my self-care routines after they have been interrupted."
+  },
+  {
+   "id": "SC05-Q08",
+   "dim": "SC05",
+   "text": "I do something for my well-being each day, however small."
+  },
+  {
+   "id": "SC05-Q09",
+   "dim": "SC05",
+   "text": "I try a different self-care activity when my usual ones are not available."
+  },
+  {
+   "id": "SC05-Q10",
+   "dim": "SC05",
+   "text": "I keep up self-care when things are going well, not only when I am under strain."
+  },
+  {
+   "id": "SC05-Q11",
+   "dim": "SC05",
+   "text": "I stay with a self-care activity long enough to benefit from it, instead of cutting it short."
+  }
+ ],
+ "activity": [
+  {
+   "id": "SH01",
+   "cat": "SH",
+   "type": "count",
+   "text": "Approximately how many short self-care activities did you engage in during the past seven days?"
+  },
+  {
+   "id": "SH02",
+   "cat": "SH",
+   "type": "days",
+   "text": "On how many of the past seven days did you dedicate 15 minutes or less to relax or mentally reset?"
+  },
+  {
+   "id": "SH03",
+   "cat": "SH",
+   "type": "days",
+   "text": "On how many of the past seven days did you dedicate 15 minutes or less to movement or fresh air?"
+  },
+  {
+   "id": "SH04",
+   "cat": "SH",
+   "type": "days",
+   "text": "On how many of the past seven days did you dedicate 15 minutes or less to physical needs such as hydration or nourishment?"
+  },
+  {
+   "id": "SH05",
+   "cat": "SH",
+   "type": "days",
+   "text": "On how many of the past seven days did you dedicate 15 minutes or less to an enjoyable or personally meaningful activity?"
+  },
+  {
+   "id": "ME01",
+   "cat": "ME",
+   "type": "count",
+   "text": "Approximately how many medium self-care activities did you engage in during the past seven days?"
+  },
+  {
+   "id": "ME02",
+   "cat": "ME",
+   "type": "days",
+   "text": "On how many of the past seven days did you dedicate 16–59 minutes to movement or physical well-being?"
+  },
+  {
+   "id": "ME03",
+   "cat": "ME",
+   "type": "days",
+   "text": "On how many of the past seven days did you dedicate 16–59 minutes to relaxation or mental recovery?"
+  },
+  {
+   "id": "ME04",
+   "cat": "ME",
+   "type": "days",
+   "text": "On how many of the past seven days did you dedicate 16–59 minutes to meaningful social connection?"
+  },
+  {
+   "id": "ME05",
+   "cat": "ME",
+   "type": "days",
+   "text": "On how many of the past seven days did you dedicate 16–59 minutes to a personally enjoyable activity?"
+  },
+  {
+   "id": "LO01",
+   "cat": "LO",
+   "type": "count",
+   "text": "Approximately how many long self-care activities did you engage in during the past seven days?"
+  },
+  {
+   "id": "LO02",
+   "cat": "LO",
+   "type": "days",
+   "text": "On how many of the past seven days did you dedicate at least one hour to recreational or physical activities?"
+  },
+  {
+   "id": "LO03",
+   "cat": "LO",
+   "type": "days",
+   "text": "On how many of the past seven days did you dedicate at least one hour to meaningful social connection?"
+  },
+  {
+   "id": "LO04",
+   "cat": "LO",
+   "type": "days",
+   "text": "On how many of the past seven days did you dedicate at least one hour to intentional rest or relaxation?"
+  },
+  {
+   "id": "LO05",
+   "cat": "LO",
+   "type": "days",
+   "text": "On how many of the past seven days did you dedicate at least one hour to hobbies or personally meaningful interests?"
+  }
+ ]
+}
