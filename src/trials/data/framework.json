@@ -1,0 +1,1227 @@
+{
+ "name": "The 7 Trials of Leadership",
+ "shortName": "7 Trials",
+ "form": [
+  {
+   "id": "DISC",
+   "trial": "The Trial of Style",
+   "name": "DISC Assessment",
+   "where": "On your DISC report, find \"Your results\". Each bar graph shows a line such as \"19 of 40\". Enter the first number for each style.",
+   "groups": [
+    {
+     "title": "Foundational style · Natural preference questions",
+     "sum": 40,
+     "fields": [
+      {
+       "key": "F_D",
+       "label": "Dominant",
+       "type": "count",
+       "max": 40
+      },
+      {
+       "key": "F_I",
+       "label": "Inspirational",
+       "type": "count",
+       "max": 40
+      },
+      {
+       "key": "F_S",
+       "label": "Supportive",
+       "type": "count",
+       "max": 40
+      },
+      {
+       "key": "F_C",
+       "label": "Cautious",
+       "type": "count",
+       "max": 40
+      }
+     ]
+    },
+    {
+     "title": "Environmental style · Current role questions",
+     "sum": 40,
+     "fields": [
+      {
+       "key": "E_D",
+       "label": "Dominant",
+       "type": "count",
+       "max": 40
+      },
+      {
+       "key": "E_I",
+       "label": "Inspirational",
+       "type": "count",
+       "max": 40
+      },
+      {
+       "key": "E_S",
+       "label": "Supportive",
+       "type": "count",
+       "max": 40
+      },
+      {
+       "key": "E_C",
+       "label": "Cautious",
+       "type": "count",
+       "max": 40
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EIDI",
+   "trial": "The Trial of Heart",
+   "name": "Emotional Intelligence Development Inventory",
+   "where": "On your EIDI report, find \"Your results at a glance\".",
+   "groups": [
+    {
+     "title": "Overall score",
+     "fields": [
+      {
+       "key": "EIDI_OV",
+       "label": "Overall score",
+       "type": "score",
+       "check": true
+      }
+     ]
+    },
+    {
+     "title": "Your five competencies",
+     "fields": [
+      {
+       "key": "IN",
+       "label": "Insight",
+       "type": "score"
+      },
+      {
+       "key": "RG",
+       "label": "Regulation",
+       "type": "score"
+      },
+      {
+       "key": "MO",
+       "label": "Momentum",
+       "type": "score"
+      },
+      {
+       "key": "AT",
+       "label": "Attunement",
+       "type": "score"
+      },
+      {
+       "key": "CN",
+       "label": "Connection",
+       "type": "score"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PCNI",
+   "trial": "The Trial of Conflict",
+   "name": "Professional Conflict Navigation Inventory",
+   "where": "On your PCNI report, find \"Your results at a glance\".",
+   "groups": [
+    {
+     "title": "Headline scores",
+     "fields": [
+      {
+       "key": "PCNI_OV",
+       "label": "Overall score",
+       "type": "score",
+       "check": true
+      },
+      {
+       "key": "SJ",
+       "label": "Situational judgment score",
+       "type": "score"
+      }
+     ]
+    },
+    {
+     "title": "Your approaches",
+     "fields": [
+      {
+       "key": "HF",
+       "label": "Holding Firm",
+       "type": "score"
+      },
+      {
+       "key": "SB",
+       "label": "Stepping Back",
+       "type": "score"
+      },
+      {
+       "key": "MR",
+       "label": "Making Room",
+       "type": "score"
+      },
+      {
+       "key": "MH",
+       "label": "Meeting Halfway",
+       "type": "score"
+      },
+      {
+       "key": "ST",
+       "label": "Solving Together",
+       "type": "score"
+      }
+     ]
+    },
+    {
+     "title": "Your navigation skills",
+     "fields": [
+      {
+       "key": "AW",
+       "label": "Conflict Awareness",
+       "type": "score"
+      },
+      {
+       "key": "ER",
+       "label": "Emotional Regulation",
+       "type": "score"
+      },
+      {
+       "key": "CD",
+       "label": "Constructive Dialogue",
+       "type": "score"
+      },
+      {
+       "key": "SD",
+       "label": "Solution Development",
+       "type": "score"
+      },
+      {
+       "key": "RS",
+       "label": "Resolution Stewardship",
+       "type": "score"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CTPSI",
+   "trial": "The Trial of Reason",
+   "name": "Critical Thinking and Problem Solving Index",
+   "where": "On your CTPSI report, find \"Your three main scores\". Each shows a count such as \"10 of 12\". Enter the first number.",
+   "groups": [
+    {
+     "title": "Your three main scores, out of 12",
+     "fields": [
+      {
+       "key": "CT",
+       "label": "Critical Thinking",
+       "type": "count",
+       "max": 12
+      },
+      {
+       "key": "PS",
+       "label": "Problem-Solving",
+       "type": "count",
+       "max": 12
+      },
+      {
+       "key": "AI",
+       "label": "Analytical Integration",
+       "type": "count",
+       "max": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PTMI",
+   "trial": "The Trial of Time",
+   "name": "Professional Time Management Inventory",
+   "where": "On your PTMI report, find \"Your three main scores\". Attention Protection is under \"Your twelve dimensions\".",
+   "groups": [
+    {
+     "title": "Your three main scores",
+     "fields": [
+      {
+       "key": "DMF",
+       "label": "Disruptive Multitasking Frequency",
+       "type": "score"
+      },
+      {
+       "key": "PF",
+       "label": "Procrastination Frequency",
+       "type": "score"
+      },
+      {
+       "key": "PT",
+       "label": "Prioritization Effectiveness",
+       "type": "score"
+      }
+     ]
+    },
+    {
+     "title": "One dimension",
+     "fields": [
+      {
+       "key": "AP",
+       "label": "Attention Protection",
+       "type": "score"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CAMI",
+   "trial": "The Trial of Change",
+   "name": "Change Adaptability and Management Inventory",
+   "where": "On your CAMI report, find \"Your results at a glance\". Enter the six competencies, not the three domains.",
+   "groups": [
+    {
+     "title": "Overall score",
+     "fields": [
+      {
+       "key": "CAMI_OV",
+       "label": "Overall change capability",
+       "type": "score",
+       "check": true
+      }
+     ]
+    },
+    {
+     "title": "Your six competencies",
+     "fields": [
+      {
+       "key": "CA",
+       "label": "Change Awareness",
+       "type": "score"
+      },
+      {
+       "key": "AR",
+       "label": "Adaptive Resilience",
+       "type": "score"
+      },
+      {
+       "key": "CP",
+       "label": "Change Planning",
+       "type": "score"
+      },
+      {
+       "key": "EX",
+       "label": "Execution and Integration",
+       "type": "score"
+      },
+      {
+       "key": "CE",
+       "label": "Change Engagement",
+       "type": "score"
+      },
+      {
+       "key": "TS",
+       "label": "Transition Support",
+       "type": "score"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SCPI",
+   "trial": "The Trial of Renewal",
+   "name": "Self-Care Prioritization Inventory",
+   "where": "On your SCPI report, find \"Your overall score\", \"Your five dimensions\" and \"Your activity profile\".",
+   "groups": [
+    {
+     "title": "Overall score",
+     "fields": [
+      {
+       "key": "SCPI_OV",
+       "label": "Overall score",
+       "type": "score",
+       "check": true,
+       "min": 1
+      }
+     ]
+    },
+    {
+     "title": "Your five dimensions",
+     "fields": [
+      {
+       "key": "PV",
+       "label": "Personal Valuation",
+       "type": "score",
+       "min": 1
+      },
+      {
+       "key": "NA",
+       "label": "Needs Awareness",
+       "type": "score",
+       "min": 1
+      },
+      {
+       "key": "PP",
+       "label": "Proactive Planning",
+       "type": "score",
+       "min": 1
+      },
+      {
+       "key": "PK",
+       "label": "Priority Protection",
+       "type": "score",
+       "min": 1
+      },
+      {
+       "key": "CS",
+       "label": "Consistent Practice",
+       "type": "score",
+       "min": 1
+      }
+     ]
+    },
+    {
+     "title": "Your activity profile: number of activities",
+     "fields": [
+      {
+       "key": "ACT_S",
+       "label": "Short",
+       "type": "count",
+       "max": 999
+      },
+      {
+       "key": "ACT_M",
+       "label": "Medium",
+       "type": "count",
+       "max": 999
+      },
+      {
+       "key": "ACT_L",
+       "label": "Long",
+       "type": "count",
+       "max": 999
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "measures": [
+  {
+   "key": "D",
+   "assessment": "DISC",
+   "short": "Dominant",
+   "label": "Dominant style (DISC)",
+   "family": "disc",
+   "kind": "preference"
+  },
+  {
+   "key": "I",
+   "assessment": "DISC",
+   "short": "Inspirational",
+   "label": "Inspirational style (DISC)",
+   "family": "disc",
+   "kind": "preference"
+  },
+  {
+   "key": "S",
+   "assessment": "DISC",
+   "short": "Supportive",
+   "label": "Supportive style (DISC)",
+   "family": "disc",
+   "kind": "preference"
+  },
+  {
+   "key": "C",
+   "assessment": "DISC",
+   "short": "Cautious",
+   "label": "Cautious style (DISC)",
+   "family": "disc",
+   "kind": "preference"
+  },
+  {
+   "key": "IN",
+   "assessment": "EIDI",
+   "short": "Insight",
+   "label": "Insight (EIDI)",
+   "family": "eidi",
+   "kind": "skill"
+  },
+  {
+   "key": "RG",
+   "assessment": "EIDI",
+   "short": "Regulation",
+   "label": "Regulation (EIDI)",
+   "family": "eidi",
+   "kind": "skill"
+  },
+  {
+   "key": "MO",
+   "assessment": "EIDI",
+   "short": "Momentum",
+   "label": "Momentum (EIDI)",
+   "family": "eidi",
+   "kind": "skill"
+  },
+  {
+   "key": "AT",
+   "assessment": "EIDI",
+   "short": "Attunement",
+   "label": "Attunement (EIDI)",
+   "family": "eidi",
+   "kind": "skill"
+  },
+  {
+   "key": "CN",
+   "assessment": "EIDI",
+   "short": "Connection",
+   "label": "Connection (EIDI)",
+   "family": "eidi",
+   "kind": "skill"
+  },
+  {
+   "key": "HF",
+   "assessment": "PCNI",
+   "short": "Holding Firm",
+   "label": "Holding Firm (PCNI)",
+   "family": "appr",
+   "kind": "preference"
+  },
+  {
+   "key": "SB",
+   "assessment": "PCNI",
+   "short": "Stepping Back",
+   "label": "Stepping Back (PCNI)",
+   "family": "appr",
+   "kind": "preference"
+  },
+  {
+   "key": "MR",
+   "assessment": "PCNI",
+   "short": "Making Room",
+   "label": "Making Room (PCNI)",
+   "family": "appr",
+   "kind": "preference"
+  },
+  {
+   "key": "MH",
+   "assessment": "PCNI",
+   "short": "Meeting Halfway",
+   "label": "Meeting Halfway (PCNI)",
+   "family": "appr",
+   "kind": "preference"
+  },
+  {
+   "key": "ST",
+   "assessment": "PCNI",
+   "short": "Solving Together",
+   "label": "Solving Together (PCNI)",
+   "family": "appr",
+   "kind": "preference"
+  },
+  {
+   "key": "AW",
+   "assessment": "PCNI",
+   "short": "Conflict Awareness",
+   "label": "Conflict Awareness (PCNI)",
+   "family": "pcni",
+   "kind": "skill"
+  },
+  {
+   "key": "ER",
+   "assessment": "PCNI",
+   "short": "Emotional Regulation",
+   "label": "Emotional Regulation (PCNI)",
+   "family": "pcni",
+   "kind": "skill"
+  },
+  {
+   "key": "CD",
+   "assessment": "PCNI",
+   "short": "Constructive Dialogue",
+   "label": "Constructive Dialogue (PCNI)",
+   "family": "pcni",
+   "kind": "skill"
+  },
+  {
+   "key": "SD",
+   "assessment": "PCNI",
+   "short": "Solution Development",
+   "label": "Solution Development (PCNI)",
+   "family": "pcni",
+   "kind": "skill"
+  },
+  {
+   "key": "RS",
+   "assessment": "PCNI",
+   "short": "Resolution Stewardship",
+   "label": "Resolution Stewardship (PCNI)",
+   "family": "pcni",
+   "kind": "skill"
+  },
+  {
+   "key": "SJ",
+   "assessment": "PCNI",
+   "short": "Situational judgment",
+   "label": "Situational judgment (PCNI)",
+   "family": "sj",
+   "kind": "skill"
+  },
+  {
+   "key": "CT",
+   "assessment": "CTPSI",
+   "short": "Critical Thinking",
+   "label": "Critical Thinking (CTPSI)",
+   "family": "ctpsi",
+   "kind": "skill"
+  },
+  {
+   "key": "PS",
+   "assessment": "CTPSI",
+   "short": "Problem-Solving",
+   "label": "Problem-Solving (CTPSI)",
+   "family": "ctpsi",
+   "kind": "skill"
+  },
+  {
+   "key": "AI",
+   "assessment": "CTPSI",
+   "short": "Analytical Integration",
+   "label": "Analytical Integration (CTPSI)",
+   "family": "ctpsi",
+   "kind": "skill"
+  },
+  {
+   "key": "FO",
+   "assessment": "PTMI",
+   "short": "Single-task focus",
+   "label": "Single-task focus (PTMI)",
+   "family": "ptmi_fo",
+   "kind": "skill"
+  },
+  {
+   "key": "PR",
+   "assessment": "PTMI",
+   "short": "Prompt starting",
+   "label": "Prompt starting (PTMI)",
+   "family": "ptmi_pr",
+   "kind": "skill"
+  },
+  {
+   "key": "PT",
+   "assessment": "PTMI",
+   "short": "Prioritization Effectiveness",
+   "label": "Prioritization Effectiveness (PTMI)",
+   "family": "ptmi",
+   "kind": "skill"
+  },
+  {
+   "key": "AP",
+   "assessment": "PTMI",
+   "short": "Attention Protection",
+   "label": "Attention Protection (PTMI)",
+   "family": "ptmi",
+   "kind": "skill"
+  },
+  {
+   "key": "CA",
+   "assessment": "CAMI",
+   "short": "Change Awareness",
+   "label": "Change Awareness (CAMI)",
+   "family": "cami",
+   "kind": "skill"
+  },
+  {
+   "key": "AR",
+   "assessment": "CAMI",
+   "short": "Adaptive Resilience",
+   "label": "Adaptive Resilience (CAMI)",
+   "family": "cami",
+   "kind": "skill"
+  },
+  {
+   "key": "CP",
+   "assessment": "CAMI",
+   "short": "Change Planning",
+   "label": "Change Planning (CAMI)",
+   "family": "cami",
+   "kind": "skill"
+  },
+  {
+   "key": "EX",
+   "assessment": "CAMI",
+   "short": "Execution and Integration",
+   "label": "Execution and Integration (CAMI)",
+   "family": "cami",
+   "kind": "skill"
+  },
+  {
+   "key": "CE",
+   "assessment": "CAMI",
+   "short": "Change Engagement",
+   "label": "Change Engagement (CAMI)",
+   "family": "cami",
+   "kind": "skill"
+  },
+  {
+   "key": "TS",
+   "assessment": "CAMI",
+   "short": "Transition Support",
+   "label": "Transition Support (CAMI)",
+   "family": "cami",
+   "kind": "skill"
+  },
+  {
+   "key": "PV",
+   "assessment": "SCPI",
+   "short": "Personal Valuation",
+   "label": "Personal Valuation (SCPI)",
+   "family": "scpi",
+   "kind": "skill"
+  },
+  {
+   "key": "NA",
+   "assessment": "SCPI",
+   "short": "Needs Awareness",
+   "label": "Needs Awareness (SCPI)",
+   "family": "scpi",
+   "kind": "skill"
+  },
+  {
+   "key": "PP",
+   "assessment": "SCPI",
+   "short": "Proactive Planning",
+   "label": "Proactive Planning (SCPI)",
+   "family": "scpi",
+   "kind": "skill"
+  },
+  {
+   "key": "PK",
+   "assessment": "SCPI",
+   "short": "Priority Protection",
+   "label": "Priority Protection (SCPI)",
+   "family": "scpi",
+   "kind": "skill"
+  },
+  {
+   "key": "CS",
+   "assessment": "SCPI",
+   "short": "Consistent Practice",
+   "label": "Consistent Practice (SCPI)",
+   "family": "scpi",
+   "kind": "skill"
+  }
+ ],
+ "ref": {
+  "eidi": {
+   "ref": 67,
+   "spread": 13
+  },
+  "pcni": {
+   "ref": 65,
+   "spread": 13
+  },
+  "sj": {
+   "ref": 72,
+   "spread": 14
+  },
+  "ctpsi": {
+   "ref": 71,
+   "spread": 17
+  },
+  "ptmi_fo": {
+   "ref": 52,
+   "spread": 16
+  },
+  "ptmi_pr": {
+   "ref": 61,
+   "spread": 14
+  },
+  "ptmi": {
+   "ref": 64,
+   "spread": 14
+  },
+  "cami": {
+   "ref": 67,
+   "spread": 12
+  },
+  "scpi": {
+   "ref": 62,
+   "spread": 15
+  }
+ },
+ "disc": {
+  "even": 10,
+  "spread": 5
+ },
+ "approachSpread": 15,
+ "settings": {
+  "scale": 18,
+  "blend": 3,
+  "high": 70,
+  "low": 50,
+  "shadow": 60,
+  "missingWeight": 30,
+  "minSkills": 20,
+  "minArchetypes": 10,
+  "attrWeight": 70,
+  "checkTolerance": 0.3
+ },
+ "archetypes": [
+  {
+   "id": "VAN",
+   "name": "Vanguard",
+   "title": "The Catalyst",
+   "description": "A courageous, decisive leader who challenges the status quo, confronts obstacles and creates momentum.",
+   "qualities": "Assertiveness, courage, action, resilience",
+   "signature": {
+    "D": 25,
+    "MO": 10,
+    "HF": 15,
+    "CD": 5,
+    "PS": 5,
+    "PR": 15,
+    "AR": 10,
+    "CE": 10,
+    "PV": 5
+   },
+   "balance": 0.397,
+   "symbol": "<path d=\"M70 164 L70 50\"/><circle cx=\"70\" cy=\"42\" r=\"6\"/><path d=\"M70 56 C90 46 108 66 150 54 L132 78 L150 102 C108 114 90 94 70 104\"/><path stroke-width=\"4.2\" d=\"M70 80 C90 70 108 90 132 78\"/><path d=\"M50 164 L90 164\"/><path stroke-width=\"4.2\" d=\"M58 174 L82 174\"/>",
+   "symbolLabel": "A banner carried forward"
+  },
+  {
+   "id": "BAR",
+   "name": "Bard",
+   "title": "The Inspirer",
+   "description": "A charismatic leader who builds relationships, motivates others, communicates a vision and creates enthusiasm.",
+   "qualities": "Communication, influence, empathy, engagement",
+   "signature": {
+    "I": 25,
+    "CN": 15,
+    "AT": 10,
+    "CD": 10,
+    "ST": 5,
+    "PS": 5,
+    "PR": 5,
+    "CE": 15,
+    "PV": 5,
+    "CS": 5
+   },
+   "balance": 0.355,
+   "symbol": "<g transform=\"translate(-16 14) translate(100 100) scale(0.8) translate(-100 -100)\"><path d=\"M70 52 C54 96 66 142 100 146 C134 142 146 96 130 52\"/><path d=\"M62 70 L138 70\"/><path d=\"M86 70 L86 141\"/><path d=\"M100 70 L100 146\"/><path d=\"M114 70 L114 141\"/><path d=\"M84 162 L116 162\"/><path d=\"M100 146 L100 162\"/></g><g stroke-width=\"4.2\"><ellipse cx=\"139\" cy=\"72\" rx=\"7\" ry=\"5.5\" transform=\"rotate(-20 139 72)\" fill=\"#1A1A17\"/><path d=\"M145 70 L145 40 C154 44 158 50 155 58\"/><ellipse cx=\"142\" cy=\"130\" rx=\"7\" ry=\"5.5\" transform=\"rotate(-20 142 130)\" fill=\"#1A1A17\"/><ellipse cx=\"164\" cy=\"122\" rx=\"7\" ry=\"5.5\" transform=\"rotate(-20 164 122)\" fill=\"#1A1A17\"/><path d=\"M148 128 L148 100 L170 92 L170 120\"/></g>",
+   "symbolLabel": "A lyre with rising notes"
+  },
+  {
+   "id": "HEA",
+   "name": "Healer",
+   "title": "The Caregiver",
+   "description": "A compassionate leader who supports others, promotes psychological safety and prioritizes collective well-being.",
+   "qualities": "Empathy, collaboration, support, emotional awareness",
+   "signature": {
+    "S": 15,
+    "AT": 15,
+    "CN": 10,
+    "IN": 5,
+    "MR": 8,
+    "ST": 5,
+    "CD": 7,
+    "RS": 5,
+    "AI": 5,
+    "PT": 5,
+    "TS": 5,
+    "NA": 8,
+    "PV": 7
+   },
+   "balance": 0.278,
+   "symbol": "<path d=\"M100 92 C68 72 70 40 89 40 C96 40 100 46 100 52 C100 46 104 40 111 40 C130 40 132 72 100 92 Z\"/><path d=\"M100 92 L100 170\"/><path d=\"M100 164 C68 158 68 140 100 134 C132 128 132 110 106 106 C92 104 82 108 82 116\"/><circle cx=\"82\" cy=\"119\" r=\"5\" fill=\"#1A1A17\" stroke=\"none\"/>",
+   "symbolLabel": "A heart on a healer’s staff"
+  },
+  {
+   "id": "DRU",
+   "name": "Druid",
+   "title": "The Harmonizer",
+   "description": "An adaptable leader who recognizes interconnected systems, embraces change and promotes sustainable growth.",
+   "qualities": "Adaptability, balance, flexibility, systems thinking",
+   "signature": {
+    "S": 5,
+    "I": 5,
+    "RG": 10,
+    "AT": 10,
+    "ST": 5,
+    "MH": 5,
+    "AI": 10,
+    "AP": 5,
+    "AR": 12,
+    "CA": 10,
+    "TS": 8,
+    "CS": 8,
+    "NA": 7
+   },
+   "balance": 0.233,
+   "symbol": "<g transform=\"translate(0 16) translate(100 100) scale(0.86) translate(-100 -100)\"><circle cx=\"100\" cy=\"74\" r=\"36\"/><path d=\"M100 60 L100 132\"/><path d=\"M100 92 L84 76\"/><path d=\"M100 82 L114 68\"/><path d=\"M100 132 C96 144 84 152 64 154\"/><path d=\"M100 132 C104 144 116 152 136 154\"/><path d=\"M100 132 L100 158\"/></g><circle cx=\"46\" cy=\"58\" r=\"9\"/><g stroke-width=\"4.2\"><path d=\"M46 38 L46 43\"/><path d=\"M46 73 L46 78\"/><path d=\"M26 58 L31 58\"/><path d=\"M61 58 L66 58\"/><path d=\"M32 44 L35.5 47.5\"/><path d=\"M56.5 68.5 L60 72\"/><path d=\"M32 72 L35.5 68.5\"/><path d=\"M56.5 47.5 L60 44\"/></g><path d=\"M160 42 A18 18 0 1 0 168 72 A14 14 0 0 1 160 42 Z\"/>",
+   "symbolLabel": "A tree between sun and moon"
+  },
+  {
+   "id": "KNI",
+   "name": "Knight",
+   "title": "The Executor",
+   "description": "A dependable leader who establishes clear expectations, maintains accountability and consistently delivers results.",
+   "qualities": "Reliability, execution, organization, perseverance",
+   "signature": {
+    "D": 10,
+    "C": 10,
+    "MO": 10,
+    "HF": 5,
+    "RS": 5,
+    "PS": 15,
+    "PR": 12,
+    "PT": 10,
+    "FO": 8,
+    "EX": 10,
+    "CS": 5
+   },
+   "balance": 0.284,
+   "symbol": "<path d=\"M152 40 L46 160\"/><path d=\"M123 48 L148 70\"/><circle cx=\"155\" cy=\"37\" r=\"4.5\"/><path fill=\"#ffffff\" d=\"M60 56 L140 56 L140 102 C140 132 118 148 100 158 C82 148 60 132 60 102 Z\"/><path d=\"M80 96 L100 80 L120 96\"/><path d=\"M80 118 L100 102 L120 118\"/>",
+   "symbolLabel": "A shield and sword"
+  },
+  {
+   "id": "MON",
+   "name": "Monk",
+   "title": "The Centered Leader",
+   "description": "A reflective leader who demonstrates emotional regulation, personal discipline, intentionality and composure under pressure.",
+   "qualities": "Self-awareness, self-regulation, discipline, balance",
+   "signature": {
+    "C": 5,
+    "S": 5,
+    "RG": 15,
+    "IN": 15,
+    "ER": 10,
+    "SB": 5,
+    "AI": 5,
+    "AP": 8,
+    "FO": 7,
+    "AR": 5,
+    "CS": 8,
+    "PK": 6,
+    "PP": 6
+   },
+   "balance": 0.235,
+   "symbol": "<ellipse cx=\"100\" cy=\"136\" rx=\"40\" ry=\"14\"/><ellipse cx=\"97\" cy=\"107\" rx=\"29\" ry=\"12\"/><ellipse cx=\"102\" cy=\"83\" rx=\"19\" ry=\"10\"/><circle cx=\"100\" cy=\"61\" r=\"9\"/><g stroke-width=\"4.2\"><path d=\"M44 150 C52 164 148 164 156 150\"/><path d=\"M62 166 C76 174 124 174 138 166\"/><path d=\"M68 132 L78 132\"/><path d=\"M84 105 L92 105\"/></g>",
+   "symbolLabel": "Balanced stones on still water"
+  },
+  {
+   "id": "SEN",
+   "name": "Sentinel",
+   "title": "The Guardian",
+   "description": "A principled leader who champions fairness, establishes trust, protects others and encourages accountability.",
+   "qualities": "Responsibility, conviction, advocacy, integrity",
+   "signature": {
+    "D": 10,
+    "S": 10,
+    "RG": 5,
+    "CN": 10,
+    "HF": 8,
+    "RS": 8,
+    "SJ": 9,
+    "CT": 5,
+    "PT": 10,
+    "TS": 10,
+    "CE": 5,
+    "PK": 10
+   },
+   "balance": 0.214,
+   "symbol": "<g transform=\"translate(0 14)\"><path d=\"M78 154 L82 92 L118 92 L122 154 Z\"/><path d=\"M70 92 L70 72 L84 72 L84 81 L93 81 L93 72 L107 72 L107 81 L116 81 L116 72 L130 72 L130 92 Z\"/><path d=\"M91 154 L91 134 A9 9 0 0 1 109 134 L109 154\"/><path d=\"M100 104 L100 116\"/></g><path d=\"M100 78 C82 74 82 54 98 36 C100 50 118 56 114 70 C112 76 106 78 100 78 Z\"/><g stroke-width=\"4.2\"><path d=\"M78 44 L75 37\"/><path d=\"M122 42 L126 35\"/><path d=\"M66 60 L60 58\"/><path d=\"M134 60 L140 58\"/></g>",
+   "symbolLabel": "A watchtower with a signal fire"
+  },
+  {
+   "id": "WAY",
+   "name": "Wayfinder",
+   "title": "The Navigator",
+   "description": "An independent, resourceful leader who anticipates challenges, navigates uncertainty and finds practical paths forward.",
+   "qualities": "Independence, preparedness, adaptability, foresight",
+   "signature": {
+    "C": 10,
+    "D": 5,
+    "MO": 10,
+    "AW": 5,
+    "SD": 5,
+    "AI": 10,
+    "PS": 5,
+    "PT": 8,
+    "PR": 7,
+    "CA": 10,
+    "CP": 10,
+    "AR": 5,
+    "PP": 10
+   },
+   "balance": 0.217,
+   "symbol": "<circle cx=\"100\" cy=\"100\" r=\"50\"/><g fill=\"#ffffff\" stroke-width=\"4.2\"><path d=\"M100 100 L125 75 M100 100 L125 125 M100 100 L75 125 M100 100 L75 75\"/><path d=\"M100 66 L108 92 L134 100 L108 108 L100 134 L92 108 L66 100 L92 92 Z\" transform=\"rotate(45 100 100)\"/></g><path fill=\"#ffffff\" d=\"M100 30 L112 88 L170 100 L112 112 L100 170 L88 112 L30 100 L88 88 Z\"/><circle cx=\"100\" cy=\"100\" r=\"6\"/><g stroke-width=\"4.2\"><path d=\"M100 30 L100 88\"/></g>",
+   "symbolLabel": "A compass rose"
+  },
+  {
+   "id": "ROG",
+   "name": "Rogue",
+   "title": "The Tactician",
+   "description": "A strategic leader who identifies opportunities, challenges conventional approaches and navigates complex situations.",
+   "qualities": "Resourcefulness, strategic thinking, creativity, negotiation",
+   "signature": {
+    "D": 10,
+    "I": 5,
+    "AT": 5,
+    "MO": 5,
+    "MH": 10,
+    "SJ": 10,
+    "SD": 5,
+    "CT": 10,
+    "PS": 10,
+    "AI": 5,
+    "PT": 5,
+    "AR": 10,
+    "CA": 5,
+    "PK": 5
+   },
+   "balance": 0.236,
+   "symbol": "<path d=\"M44 58 L80 46 L120 58 L156 46 L156 106 L120 118 L80 106 L44 118 Z\"/><g stroke-width=\"4.2\"><path d=\"M80 46 L80 106\"/><path d=\"M120 58 L120 118\"/><path d=\"M56 98 C62 84 70 80 80 84 C92 88 98 82 104 76\" stroke-dasharray=\"0.1 9\"/><path d=\"M132 72 L144 84\"/><path d=\"M144 72 L132 84\"/></g><circle cx=\"60\" cy=\"146\" r=\"14\"/><path d=\"M74 146 L156 146\"/><path d=\"M134 146 L134 160\"/><path d=\"M150 146 L150 160\"/>",
+   "symbolLabel": "A key and a map"
+  },
+  {
+   "id": "SEE",
+   "name": "Seer",
+   "title": "The Visionary",
+   "description": "An innovative leader who generates possibilities, inspires transformation and encourages experimentation.",
+   "qualities": "Innovation, intuition, enthusiasm, creativity",
+   "signature": {
+    "I": 20,
+    "MO": 10,
+    "IN": 5,
+    "ST": 5,
+    "SD": 5,
+    "PS": 15,
+    "PR": 5,
+    "CE": 12,
+    "CA": 8,
+    "AR": 10,
+    "PV": 5
+   },
+   "balance": 0.327,
+   "symbol": "<path d=\"M38 106 C62 70 138 70 162 106 C138 142 62 142 38 106 Z\"/><circle cx=\"100\" cy=\"106\" r=\"19\"/><circle cx=\"100\" cy=\"106\" r=\"6.5\" fill=\"#1A1A17\" stroke=\"none\"/><path d=\"M100 44 L100 60\"/><path d=\"M70 50 L76 65\"/><path d=\"M130 50 L124 65\"/><path d=\"M44 66 L54 78\"/><path d=\"M156 66 L146 78\"/><g stroke-width=\"4.2\"><path d=\"M100 150 L100 162\"/><path d=\"M76 146 L72 157\"/><path d=\"M124 146 L128 157\"/></g>",
+   "symbolLabel": "An open eye with rays of light"
+  },
+  {
+   "id": "EMI",
+   "name": "Emissary",
+   "title": "The Influencer",
+   "description": "A politically astute leader who leverages relationships, builds strategic partnerships and mobilizes resources.",
+   "qualities": "Persuasion, negotiation, strategic relationships, ambition",
+   "signature": {
+    "I": 12,
+    "D": 13,
+    "CN": 12,
+    "AT": 8,
+    "MH": 8,
+    "CD": 7,
+    "SJ": 5,
+    "HF": 5,
+    "CT": 5,
+    "PT": 5,
+    "CE": 15,
+    "PK": 5
+   },
+   "balance": 0.262,
+   "symbol": "<path d=\"M30 132 L170 132 L170 158 L148 158 Q100 122 52 158 L30 158 Z\"/><g stroke-width=\"4.2\"><path d=\"M72 130 L72 104 C66 98 66 90 74 88 L110 86 L124 64 L128 58 L130 66 L142 74 L138 80 L128 78 L120 96 L120 130\"/><path d=\"M72 108 L120 108\"/><path d=\"M84 108 L84 130\"/><path d=\"M108 108 L108 130\"/><path d=\"M68 92 C58 96 58 106 60 114\"/><path d=\"M92 87 L94 66\"/><circle cx=\"95\" cy=\"55\" r=\"6.5\"/><path d=\"M94 72 L110 76\"/><path d=\"M110 78 L110 34\"/><path d=\"M110 34 L128 40 L110 46\"/></g>",
+   "symbolLabel": "A rider crossing a bridge"
+  },
+  {
+   "id": "WIZ",
+   "name": "Wizard",
+   "title": "The Architect",
+   "description": "An analytical leader who values evidence, develops thoughtful strategies and approaches challenges through knowledge and expertise.",
+   "qualities": "Analysis, critical thinking, planning, intellectual curiosity",
+   "signature": {
+    "C": 15,
+    "IN": 10,
+    "SD": 5,
+    "AW": 5,
+    "CT": 15,
+    "AI": 12,
+    "PS": 8,
+    "PT": 12,
+    "FO": 8,
+    "CP": 5,
+    "PP": 5
+   },
+   "balance": 0.314,
+   "symbol": "<g transform=\"translate(0 12)\"><path d=\"M100 98 C86 88 66 88 50 94 L50 148 C66 142 86 142 100 152 C114 142 134 142 150 148 L150 94 C134 88 114 88 100 98 Z\"/><path d=\"M100 98 L100 152\"/></g><path d=\"M100.0 28.0 L106.2 43.8 L122.0 50.0 L106.2 56.2 L100.0 72.0 L93.8 56.2 L78.0 50.0 L93.8 43.8 Z\"/><g stroke-width=\"4.2\"><path d=\"M58.0 58.0 L60.8 65.2 L68.0 68.0 L60.8 70.8 L58.0 78.0 L55.2 70.8 L48.0 68.0 L55.2 65.2 Z\"/><path d=\"M144.0 53.0 L147.1 60.9 L155.0 64.0 L147.1 67.1 L144.0 75.0 L140.9 67.1 L133.0 64.0 L140.9 60.9 Z\"/><path d=\"M84 100 C78 92 88 86 82 78\"/><path d=\"M116 100 C122 92 112 86 118 78\"/><path d=\"M40 96 L40 106\"/><path d=\"M35 101 L45 101\"/><path d=\"M162 92 L162 102\"/><path d=\"M157 97 L167 97\"/></g><circle cx=\"76\" cy=\"40\" r=\"3.2\" fill=\"#1A1A17\" stroke=\"none\"/><circle cx=\"128\" cy=\"36\" r=\"3.2\" fill=\"#1A1A17\" stroke=\"none\"/><circle cx=\"126\" cy=\"84\" r=\"2.8\" fill=\"#1A1A17\" stroke=\"none\"/><circle cx=\"72\" cy=\"88\" r=\"2.8\" fill=\"#1A1A17\" stroke=\"none\"/>",
+   "symbolLabel": "An open book alive with stars"
+  },
+  {
+   "id": "ALC",
+   "name": "Alchemist",
+   "title": "The Innovator",
+   "description": "A practical, inventive leader who improves processes, develops solutions and transforms ideas into tangible results.",
+   "qualities": "Problem-solving, experimentation, process improvement, ingenuity",
+   "signature": {
+    "C": 10,
+    "D": 5,
+    "MO": 5,
+    "SD": 10,
+    "PS": 20,
+    "AI": 5,
+    "PR": 8,
+    "FO": 7,
+    "EX": 15,
+    "CP": 5,
+    "AR": 5,
+    "PP": 5
+   },
+   "balance": 0.286,
+   "symbol": "<g transform=\"translate(0 12)\"><path d=\"M88 46 L88 84 L60 136 C53 149 61 158 74 158 L126 158 C139 158 147 149 140 136 L112 84 L112 46\"/><path d=\"M80 46 L120 46\"/><path d=\"M72 124 L128 124\"/><circle cx=\"92\" cy=\"142\" r=\"5\"/><circle cx=\"110\" cy=\"136\" r=\"3.5\"/></g><g stroke-width=\"4.2\"><path d=\"M100 50 C90 42 110 36 100 26 C96 22 98 18 102 16\"/><path d=\"M114 42 C110 38 116 34 114 30\"/></g>",
+   "symbolLabel": "A flask at work"
+  }
+ ],
+ "attributes": [
+  {
+   "name": "Self-Awareness",
+   "weights": {
+    "IN": 40,
+    "AW": 20,
+    "CA": 20,
+    "NA": 20
+   }
+  },
+  {
+   "name": "Communication",
+   "weights": {
+    "CN": 35,
+    "AT": 20,
+    "CD": 45
+   }
+  },
+  {
+   "name": "Achieving Results",
+   "weights": {
+    "PS": 20,
+    "CT": 10,
+    "AI": 10,
+    "PT": 20,
+    "PR": 15,
+    "FO": 5,
+    "MO": 10,
+    "CS": 10
+   }
+  },
+  {
+   "name": "Leading Change",
+   "weights": {
+    "CP": 15,
+    "EX": 15,
+    "CE": 15,
+    "TS": 15,
+    "AR": 10,
+    "CA": 5,
+    "RG": 10,
+    "SD": 5,
+    "RS": 5,
+    "PK": 5
+   }
+  },
+  {
+   "name": "Engaging Others",
+   "weights": {
+    "AT": 20,
+    "CN": 15,
+    "RS": 15,
+    "SJ": 10,
+    "CE": 20,
+    "TS": 20
+   }
+  }
+ ],
+ "trials": [
+  {
+   "id": "DISC",
+   "name": "The Trial of Style",
+   "full": "DISC Assessment"
+  },
+  {
+   "id": "EIDI",
+   "name": "The Trial of Heart",
+   "full": "Emotional Intelligence Development Inventory"
+  },
+  {
+   "id": "PCNI",
+   "name": "The Trial of Conflict",
+   "full": "Professional Conflict Navigation Inventory"
+  },
+  {
+   "id": "CTPSI",
+   "name": "The Trial of Reason",
+   "full": "Critical Thinking and Problem Solving Index"
+  },
+  {
+   "id": "PTMI",
+   "name": "The Trial of Time",
+   "full": "Professional Time Management Inventory"
+  },
+  {
+   "id": "CAMI",
+   "name": "The Trial of Change",
+   "full": "Change Adaptability and Management Inventory"
+  },
+  {
+   "id": "SCPI",
+   "name": "The Trial of Renewal",
+   "full": "Self-Care Prioritization Inventory"
+  }
+ ],
+ "sample": {
+  "F_D": 19,
+  "F_I": 14,
+  "F_S": 3,
+  "F_C": 4,
+  "E_D": 14,
+  "E_I": 8,
+  "E_S": 5,
+  "E_C": 13,
+  "EIDI_OV": 67.5,
+  "IN": 77.5,
+  "RG": 52.5,
+  "MO": 77.5,
+  "AT": 52.5,
+  "CN": 77.5,
+  "PCNI_OV": 72.5,
+  "SJ": 77.5,
+  "HF": 70.8,
+  "SB": 58.3,
+  "MR": 62.5,
+  "MH": 41.7,
+  "ST": 83.3,
+  "AW": 81.3,
+  "ER": 56.3,
+  "CD": 81.3,
+  "SD": 56.3,
+  "RS": 81.3,
+  "CT": 10,
+  "PS": 11,
+  "AI": 5,
+  "DMF": 65.6,
+  "PF": 35.9,
+  "PT": 70.3,
+  "AP": 37.5,
+  "CAMI_OV": 67.7,
+  "CA": 70.0,
+  "AR": 53.8,
+  "CP": 87.5,
+  "EX": 71.3,
+  "CE": 70.0,
+  "TS": 53.8,
+  "SCPI_OV": 65.8,
+  "PV": 91.0,
+  "NA": 79.8,
+  "PP": 39.3,
+  "PK": 55.0,
+  "CS": 64.0,
+  "ACT_S": 20,
+  "ACT_M": 6,
+  "ACT_L": 4
+ }
+}

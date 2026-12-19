@@ -21,6 +21,10 @@
   .contact a { color: var(--green); font-weight: 600; overflow-wrap: anywhere; }
   .contact .btn.link { font-size: 0.9rem; }
   html:not(.js) .needs-js { display: none; }
+  /* The 7 Trials of Leadership tile: last, boxed, with its requirement above the link. */
+  .tile-link.tile-trials { margin-top: 0.9rem; border: 3px solid var(--green); background: #F8F4E8; box-shadow: 0 2px 10px rgba(20, 20, 20, 0.1); }
+  .tile-trials .kick { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--green); }
+  .tile-trials .req { margin-top: 0.45rem; padding: 0.6rem 0.75rem; background: #fff; border: 1px solid #e4dcc6; border-left: 4px solid #A8873A; border-radius: 4px; font-weight: 600; }
 </style>
 <script>
   // Decide before the page paints which of the two views to show.
@@ -80,6 +84,13 @@
         <h2>Self-Care Prioritization Inventory</h2>
         <span>55 statements about how you value, plan, protect and practice self-care, and 15 short questions about your past week. Allow about 15 minutes.</span>
         <span class="go">Start the Self-Care Prioritization Inventory</span>
+      </a>
+      <a class="cardbox tile-link tile-trials" href="/trials/">
+        <span class="kick">Leadership profile</span>
+        <h2>The 7 Trials of Leadership</h2>
+        <span>Enter the main scores from your seven reports and receive your leadership archetype profile. Have your reports with you and allow about 10 minutes.</span>
+        <span class="req">The 7 Trials profile can only be completed if you have taken the seven assessments above.</span>
+        <span class="go">Begin The 7 Trials of Leadership</span>
       </a>
     </div>
     <div class="contact">

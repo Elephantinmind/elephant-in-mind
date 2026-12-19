@@ -123,6 +123,20 @@ The SCPI works the same way as the PTMI, with these differences:
 - Stored keys are `scpi:settings`, `scpi:overrides` and short-lived `scpi:sent:*` markers that stop a double email.
 - The SCPI pages reuse `/disc/report.css` and `/disc/app.css` for the shared look and add `/scpi/report.css` and `/scpi/app.css`. After changing `public/scpi/report.css`, run `npm run build:assets` so the PDF matches.
 
+## The 7 Trials of Leadership
+
+Address `/trials/`, admin page `/trials/#admin`. It asks no questions. A participant who has taken all seven assessments types in 49 numbers from their seven reports and receives a 9-page leadership archetype profile. Page 9 describes all thirteen archetypes and is the same in every report.
+
+- `src/trials/data/framework.json` holds the entry screens, the 38 scores used for matching, the 13 archetypes (name, title, signature weights, balance factor, symbol drawing), the five Leadership Attributes and every setting. `src/trials/data/report_content.json` holds all report wording. Every name is in these two files.
+- `src/trials/scoring.mjs` checks the entries (`validate`, `warnings`) and works out the profile (`profile`). It reuses `src/disc/scoring.mjs` to show the DISC style, strength and differential from the eight answer counts. `src/trials/render.mjs` builds the report.
+- The browser receives only the entry screens. Signatures, weights and wording stay on the server.
+- Report styles are in `public/trials/report.css`. Every class starts with `h7-` so that nothing collides with the shared report styles. Headings use the Lora typeface (`public/fonts/lora-latin-*.woff2`, SIL Open Font License, licence text in `public/fonts/LORA-LICENSE.txt`).
+- Stored keys: `trials:settings` and short-lived `trials:sent:*`. Token role `trials-participant`. It has its own participant password. Nothing a participant types is stored.
+- There is no wording editor on its admin page and no paper version.
+- A change to what any of the seven reports prints means updating the entry screens in `framework.json`.
+- `public/trials/7-Trials-Score-Finder.pdf` is the Score Finder job aid, linked from the name and email screen and from "Before you begin". It shows the page and heading for every number, with pictures cut from the seven sample reports. It is a finished file, not built by this repository: if the layout of any of the seven reports changes, or an entry is added or renamed, it must be made again.
+- On the landing page (`public/index.html`) this tile is last, boxed (`tile-trials`), with a line above its link saying that the seven assessments must be taken first.
+
 ## Cloudflare settings this site relies on
 
 - **Secret `ADMIN_PASSWORD`**: the administrator's password for `/disc/#admin`, `/eidi/#admin`, `/pcni/#admin`, `/cami/#admin`, `/ctpsi/#admin`, `/ptmi/#admin` and `/scpi/#admin`. Set in the Cloudflare dashboard under the Worker's Settings, Variables and Secrets. Changing it signs everyone out.
@@ -137,4 +151,4 @@ Give it its own folder under `src/` and `public/`, its own `/api/<name>/` prefix
 
 ## Changing wording
 
-Question wording can be changed on each assessment's admin page. Report wording lives in `src/disc/data/report_content.json`, `src/eidi/data/report_content.json`, `src/pcni/data/report_content.json`, `src/cami/data/report_content.json`, `src/ctpsi/data/report_content.json`, `src/ptmi/data/report_content.json` and `src/scpi/data/report_content.json`. The printed booklet, answer key and paper report copies are produced separately and need reissuing after any wording change.
+Question wording can be changed on each assessment's admin page. Report wording lives in `src/disc/data/report_content.json`, `src/eidi/data/report_content.json`, `src/pcni/data/report_content.json`, `src/cami/data/report_content.json`, `src/ctpsi/data/report_content.json`, `src/ptmi/data/report_content.json`, `src/scpi/data/report_content.json` and `src/trials/data/report_content.json`. The printed booklet, answer key and paper report copies are produced separately and need reissuing after any wording change.

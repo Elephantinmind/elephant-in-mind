@@ -7,6 +7,7 @@ import { handleCami } from './cami/api.js';
 import { handleCtpsi } from './ctpsi/api.js';
 import { handlePtmi } from './ptmi/api.js';
 import { handleScpi } from './scpi/api.js';
+import { handleTrials } from './trials/api.js';
 
 export default {
   async fetch(request, env) {
@@ -19,6 +20,7 @@ export default {
       if (url.pathname.startsWith('/api/ctpsi/')) return await handleCtpsi(request, env, url);
       if (url.pathname.startsWith('/api/ptmi/')) return await handlePtmi(request, env, url);
       if (url.pathname.startsWith('/api/scpi/')) return await handleScpi(request, env, url);
+      if (url.pathname.startsWith('/api/trials/')) return await handleTrials(request, env, url);
       if (url.pathname.startsWith('/api/')) return json({ error: 'not_found', message: 'No such endpoint.' }, 404);
       return env.ASSETS.fetch(request);
     } catch (err) {

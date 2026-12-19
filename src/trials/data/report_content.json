@@ -1,0 +1,668 @@
+{
+ "std": {
+  "Report name": "The 7 Trials of Leadership",
+  "Cover subtitle": "Your leadership archetype profile",
+  "Cover line": "Seven trials. One leadership story.",
+  "Introduction": "This report brings together the results of the seven Elephant in Mind assessments you completed, called the seven trials here. It asks no new questions. It looks at the pattern across your results and names the leadership archetypes that pattern most resembles.",
+  "Result": "Your Hero Archetype is the {P}, {PT}. Your Secondary Archetype is the {S}, {ST}.",
+  "Result: blended profile": "Your results sit almost evenly between two archetypes: the {P}, {PT}, and the {S}, {ST}. Read them as a blended profile, with the {P} slightly ahead.",
+  "Result: how they combine": "As a {P} you bring {qualities}. Your {S} side {adds}",
+  "How to read: shape": "An archetype describes the shape of your results, not their level. Two people with very different scores can share one.",
+  "How to read: value": "Every archetype offers distinct value. None is better than another.",
+  "How to read: snapshot": "This is a snapshot. Your archetype can change as your results change, and a close second is nearly as much yours as the first.",
+  "Where to start: lead": "Three results to start with. Each box says what it is and where to find it.",
+  "Where to start 1: label": "Your highest Leadership Attribute",
+  "Where to start 1: what it is": "The highest of your five combined scores. Each one blends results from several trials.",
+  "Where to start 2: label": "Your top Heroic Attribute",
+  "Where to start 2: what it is": "Your single highest result from any one trial.",
+  "Where to start 3: label": "Your first Growth Quest",
+  "Where to start 3: what it is": "One action to try, chosen from your lowest result.",
+  "Why this fits you": "These are the results that count most toward this archetype for you.",
+  "Shadow Traits": "Shadow Traits are possible blind spots of this archetype. Only those your own scores point to are shown.",
+  "Shadow Traits: none": "None of this archetype’s usual Shadow Traits is supported by your scores.",
+  "Adventuring Party": "No leader carries every strength. These archetypes complement yours.",
+  "All thirteen: lead": "Each bar shows how closely the shape of your results resembles an archetype’s signature. A score of 50 means no lean toward or away from it.",
+  "All thirteen: note": "These are not percentages and they do not measure effectiveness. Scores a few points apart are close: if you retook the seven assessments, archetypes near the top could change places.",
+  "Leadership Attributes: lead": "Each Leadership Attribute is a score out of 100 that combines related results from several trials. Unlike your archetype, these show level: a higher score means you reported or showed more of those behaviors.",
+  "Leadership Attributes: note": "Preferences such as your DISC style do not count toward these scores.",
+  "Seven trials: lead": "Your headline results from each trial, as you entered them. Your seven original reports hold the full detail.",
+  "Rest and Restoration": "In the seven days before your SCPI you reported {a} short, {b} medium and {c} long self-care activities. There is no ideal mix, and longer is not better.",
+  "Heroic Attributes": "Your Heroic Attributes are your three highest single results across the trials, one per trial. A Leadership Attribute, above, blends several results into one score.",
+  "Heroic Attributes: none": "No result reached 70 this time, so no Heroic Attribute is listed. Your highest results are still your best starting points.",
+  "Growth Quests": "Your Growth Quests come from your three lowest results below 70, one per trial. They are drawn from your scores, not from your archetype.",
+  "Growth Quests: fewer than three": "Fewer than three of your results are below 70, so fewer quests are listed.",
+  "Growth Quests: none": "None of your results is below 70. Choose one Heroic Attribute to use more widely, and keep your current habits steady.",
+  "Hero’s Journey": "Choose one quest to begin. Write what you will do, when, and who will know.",
+  "Journey prompt 1": "The quest I will begin",
+  "Journey prompt 2": "My first step, and the date",
+  "Journey prompt 3": "Who I will tell",
+  "Journey prompt 4": "How I will know it is working",
+  "Journey prompt 5": "When I will look back (about 90 days from now)",
+  "Appropriate use": "This report is a tool for reflection, coaching and professional development. Its method has not been validated. It is not a personality diagnosis or a measure of leadership effectiveness, and it should not be used for hiring, selection, promotion or any other employment decision. It reflects what you entered from your seven reports on the date shown. Your entries were used to produce this report and were not stored.",
+  "Not scored": "Not scored. Too few of the scores behind this were entered.",
+  "All thirteen: reference": "Each archetype is described on page 9.",
+  "Reference: heading": "The thirteen archetypes at a glance",
+  "Reference: lead": "A short description of every archetype in The 7 Trials of Leadership. This page is the same in every report. Your own alignment with each is on page 5."
+ },
+ "arch": {
+  "VAN": {
+   "motto": "Where others hesitate, you begin.",
+   "best": "At your best you give a stalled group its first step and the nerve to take it.",
+   "adds": "adds urgency and the willingness to act first.",
+   "party": {
+    "a": "WIZ",
+    "b": "HEA",
+    "line": "A Wizard tests the plan before you charge; a Healer notices who is being left behind."
+   },
+   "shadows": [
+    {
+     "title": "Outrunning the group",
+     "text": "Momentum may carry you past people who have not yet agreed. Try naming the decision and asking for one objection before you move.",
+     "key": "AT"
+    },
+    {
+     "title": "Winning the point, losing the room",
+     "text": "Holding firm may come more easily than hearing the other side out. Try restating their case before pressing yours.",
+     "key": "CD"
+    },
+    {
+     "title": "Running hot",
+     "text": "Drive without recovery wears down. Try protecting one block of rest in each demanding week.",
+     "key": "PK"
+    }
+   ]
+  },
+  "BAR": {
+   "motto": "People move when the story moves them.",
+   "best": "At your best you make a goal feel shared, so that people choose to give it their effort.",
+   "adds": "adds warmth, voice and the ability to bring people along.",
+   "party": {
+    "a": "KNI",
+    "b": "WIZ",
+    "line": "A Knight turns the enthusiasm into finished work; a Wizard checks the story against the evidence."
+   },
+   "shadows": [
+    {
+     "title": "Energy without an ending",
+     "text": "Enthusiasm may start more than gets finished. Try closing each conversation with who does what by when.",
+     "key": "EX"
+    },
+    {
+     "title": "The crowded calendar",
+     "text": "Saying yes to people may crowd out the work that matters most. Try ranking the day before opening messages.",
+     "key": "PT"
+    },
+    {
+     "title": "Smoothing it over",
+     "text": "A wish to keep spirits high may leave a real disagreement unspoken. Try naming the issue early, in one sentence.",
+     "key": "AW"
+    }
+   ]
+  },
+  "HEA": {
+   "motto": "A team that is cared for can carry anything.",
+   "best": "At your best you make it safe to speak up, ask for help and recover from a hard stretch.",
+   "adds": "adds care for how the work lands on the people doing it.",
+   "party": {
+    "a": "VAN",
+    "b": "ROG",
+    "line": "A Vanguard says the hard thing and moves; a Rogue finds the trade that protects what you care about."
+   },
+   "shadows": [
+    {
+     "title": "Carrying everyone",
+     "text": "Looking after others may come at your own expense. Try putting your own recovery on the week’s list first.",
+     "key": "PK"
+    },
+    {
+     "title": "Peace at a price",
+     "text": "Making room for others may leave your own position unsaid. Try stating what you need before offering what you can give.",
+     "key": "SD"
+    },
+    {
+     "title": "Holding back hard news",
+     "text": "Care for feelings may delay a message someone needs. Try giving it plainly and staying for the reaction.",
+     "key": "CE"
+    }
+   ]
+  },
+  "DRU": {
+   "motto": "Change is a season, not a storm.",
+   "best": "At your best you help a group move with change instead of bracing against it.",
+   "adds": "adds flexibility and a sense of how the parts affect each other.",
+   "party": {
+    "a": "KNI",
+    "b": "VAN",
+    "line": "A Knight holds the plan steady; a Vanguard makes the call when balance has run its course."
+   },
+   "shadows": [
+    {
+     "title": "Flowing past the plan",
+     "text": "Ease with change may mean less attention to planning it. Try writing the outcome and first three steps before you begin.",
+     "key": "CP"
+    },
+    {
+     "title": "Balance over decision",
+     "text": "Seeing every side may slow a call that is needed. Try setting a time by which you will decide.",
+     "key": "PR"
+    },
+    {
+     "title": "Harmony over candor",
+     "text": "Keeping the peace may leave a concern unraised. Try voicing one disagreement a week while it is still small.",
+     "key": "CD"
+    }
+   ]
+  },
+  "KNI": {
+   "motto": "A promise made is a task finished.",
+   "best": "At your best you turn a commitment into a result that others can count on.",
+   "adds": "adds discipline and follow-through.",
+   "party": {
+    "a": "SEE",
+    "b": "DRU",
+    "line": "A Seer shows what the plan could become; a Druid helps it bend when conditions change."
+   },
+   "shadows": [
+    {
+     "title": "The plan above the people",
+     "text": "Focus on delivery may leave little room for how others are taking it. Try asking one person a week how the work is landing for them.",
+     "key": "AT"
+    },
+    {
+     "title": "Holding the old line",
+     "text": "Commitment to the plan may make a change of course feel like a failure. Try naming what the change makes possible.",
+     "key": "AR"
+    },
+    {
+     "title": "Duty without rest",
+     "text": "Reliability may turn into never stopping. Try ending the working day at a set time twice a week.",
+     "key": "PK"
+    }
+   ]
+  },
+  "MON": {
+   "motto": "Stillness first, then the right step.",
+   "best": "At your best you stay steady when others are not, and your calm becomes theirs.",
+   "adds": "adds composure and deliberate choice under pressure.",
+   "party": {
+    "a": "BAR",
+    "b": "EMI",
+    "line": "A Bard carries your thinking to the wider group; an Emissary builds the alliances it needs."
+   },
+   "shadows": [
+    {
+     "title": "Stillness mistaken for distance",
+     "text": "Composure may read to others as not caring. Try saying aloud what you are thinking while you think it.",
+     "key": "CN"
+    },
+    {
+     "title": "Reflection without motion",
+     "text": "Careful thought may delay the first step. Try giving a decision a deadline and one small action today.",
+     "key": "PR"
+    },
+    {
+     "title": "Walking alone",
+     "text": "Self-reliance may keep you from drawing others into a change. Try explaining your reasons to one person affected.",
+     "key": "CE"
+    }
+   ]
+  },
+  "SEN": {
+   "motto": "Stand where others can rely on you.",
+   "best": "At your best you hold a standard, speak up for people and are trusted to mean what you say.",
+   "adds": "adds steadiness of principle and a protective eye for others.",
+   "party": {
+    "a": "SEE",
+    "b": "ROG",
+    "line": "A Seer shows what change could protect; a Rogue finds room to maneuver inside the rules."
+   },
+   "shadows": [
+    {
+     "title": "Guarding too closely",
+     "text": "Protecting people and standards may shade into resisting change. Try asking what the change is meant to protect.",
+     "key": "AR"
+    },
+    {
+     "title": "Certainty of the cause",
+     "text": "Conviction may close the question early. Try writing the best case for the other view before you answer it.",
+     "key": "CT"
+    },
+    {
+     "title": "Shield arm tiring",
+     "text": "Standing up for others may leave nothing for yourself. Try asking for help with one load this month.",
+     "key": "PV"
+    }
+   ]
+  },
+  "WAY": {
+   "motto": "There is always a way through. Find it first.",
+   "best": "At your best you see the obstacle before the group reaches it and already have a way round.",
+   "adds": "adds foresight and the habit of preparing the route.",
+   "party": {
+    "a": "BAR",
+    "b": "HEA",
+    "line": "A Bard brings people along the route you found; a Healer attends to how the journey feels."
+   },
+   "shadows": [
+    {
+     "title": "Scouting ahead alone",
+     "text": "Finding the route yourself may leave others unsure where you are heading. Try sharing the plan before you set out.",
+     "key": "CE"
+    },
+    {
+     "title": "Self-reliance as silence",
+     "text": "Handling things independently may mean tension goes unspoken. Try raising one concern directly this month.",
+     "key": "CD"
+    },
+    {
+     "title": "Prepared for everything but people",
+     "text": "Planning for obstacles may miss how the change feels to others. Try asking one colleague what is hardest for them.",
+     "key": "TS"
+    }
+   ]
+  },
+  "ROG": {
+   "motto": "The clever path is still a path.",
+   "best": "At your best you find the opening that others missed and the trade that both sides can accept.",
+   "adds": "adds ingenuity and a negotiator’s sense of the possible.",
+   "party": {
+    "a": "SEN",
+    "b": "MON",
+    "line": "A Sentinel keeps the clever route an honest one; a Monk slows the moment enough to choose well."
+   },
+   "shadows": [
+    {
+     "title": "Too clever by half",
+     "text": "A quick, clever route may skip checking whether it solves the real problem. Try stating the problem in one sentence first.",
+     "key": "AI"
+    },
+    {
+     "title": "The deal over the relationship",
+     "text": "A good trade today may cost trust tomorrow. Try checking in after an agreement to see that it still holds.",
+     "key": "RS"
+    },
+    {
+     "title": "Many irons, no fire",
+     "text": "Chasing opportunities may scatter attention. Try giving the most important one an undisturbed hour a day.",
+     "key": "FO"
+    }
+   ]
+  },
+  "SEE": {
+   "motto": "See it before it exists, then invite others in.",
+   "best": "At your best you describe a future clearly enough that others want to help build it.",
+   "adds": "adds imagination and an appetite for what could be.",
+   "party": {
+    "a": "ALC",
+    "b": "KNI",
+    "line": "An Alchemist builds the working version; a Knight sees it through to the end."
+   },
+   "shadows": [
+    {
+     "title": "Vision without a road",
+     "text": "The picture of the future may be clearer than the steps to it. Try writing the first three steps and who is affected.",
+     "key": "CP"
+    },
+    {
+     "title": "The next idea",
+     "text": "New possibilities may pull attention from the last one. Try finishing or formally dropping one idea before starting another.",
+     "key": "EX"
+    },
+    {
+     "title": "Ahead of the evidence",
+     "text": "Intuition may outrun what the facts support. Try writing what would have to be true for the idea to work.",
+     "key": "CT"
+    }
+   ]
+  },
+  "EMI": {
+   "motto": "No one crosses alone. Build the bridge.",
+   "best": "At your best you bring the right people together and leave each of them better placed.",
+   "adds": "adds reach, persuasion and a feel for who needs to be involved.",
+   "party": {
+    "a": "WIZ",
+    "b": "MON",
+    "line": "A Wizard supplies the evidence behind the case; a Monk keeps the purpose clear when the politics get loud."
+   },
+   "shadows": [
+    {
+     "title": "Alliances over substance",
+     "text": "Skill with people may carry a position further than the evidence for it. Try testing the case as hard as you sell it.",
+     "key": "CT"
+    },
+    {
+     "title": "Reading the room, not yourself",
+     "text": "Attention to others may come ahead of noticing your own reactions. Try naming what you feel before a difficult meeting.",
+     "key": "IN"
+    },
+    {
+     "title": "Always at the table",
+     "text": "Being available to everyone may leave no time that is yours. Try two hours a day when you cannot be interrupted.",
+     "key": "AP"
+    }
+   ]
+  },
+  "WIZ": {
+   "motto": "Knowledge is your foundation. Strategy is your strength.",
+   "best": "At your best you bring clarity to a tangled problem and a plan that holds up to questions.",
+   "adds": "adds rigor and a plan built on evidence.",
+   "party": {
+    "a": "BAR",
+    "b": "VAN",
+    "line": "A Bard helps the idea reach people; a Vanguard gets it moving before it is perfect."
+   },
+   "shadows": [
+    {
+     "title": "One more analysis",
+     "text": "The wish to understand fully may delay action. Try deciding what evidence is enough before you start gathering it.",
+     "key": "PR"
+    },
+    {
+     "title": "Right, and alone",
+     "text": "A sound answer may land badly if people were not brought along. Try explaining the reason in two sentences and asking what concerns them.",
+     "key": "CE"
+    },
+    {
+     "title": "The plan meets the weather",
+     "text": "Careful preparation may make sudden change harder to absorb. Try naming what you can still influence, then act on it within a day.",
+     "key": "AR"
+    }
+   ]
+  },
+  "ALC": {
+   "motto": "Turn a good idea into a working one.",
+   "best": "At your best you take a rough idea and return with something that works.",
+   "adds": "adds practical invention and the urge to improve what exists.",
+   "party": {
+    "a": "EMI",
+    "b": "SEN",
+    "line": "An Emissary wins the support a new solution needs; a Sentinel checks who it could affect."
+   },
+   "shadows": [
+    {
+     "title": "The experiment that never ships",
+     "text": "Improving the solution may go on past the point of usefulness. Try agreeing what good enough looks like before you begin.",
+     "key": "PT"
+    },
+    {
+     "title": "Fixing before asking",
+     "text": "A liking for solutions may skip the question of whether there is a problem. Try naming the evidence first.",
+     "key": "AI"
+    },
+    {
+     "title": "The workshop door closed",
+     "text": "Absorption in the work may leave others out of it. Try showing an unfinished version to one person each week.",
+     "key": "CN"
+    }
+   ]
+  }
+ },
+ "evidence": {
+  "D": "a preference for direct, decisive action",
+  "I": "a preference for engaging and energizing people",
+  "S": "a preference for steadiness and support",
+  "C": "a preference for accuracy and careful analysis",
+  "HF": "a readiness to hold your position in a disagreement",
+  "SB": "a readiness to step back and let a disagreement cool",
+  "MR": "a readiness to make room for what others need",
+  "MH": "a readiness to trade and meet in the middle",
+  "ST": "a readiness to work a disagreement through together",
+  "IN": "attention to your own emotions and patterns",
+  "RG": "steadiness in how you respond under pressure",
+  "MO": "drive, follow-through and a constructive outlook",
+  "AT": "reading and responding to what others feel",
+  "CN": "clear communication and trust-building",
+  "AW": "noticing conflict early and reading it accurately",
+  "ER": "staying composed when a disagreement heats up",
+  "CD": "talking and listening constructively in conflict",
+  "SD": "building workable solutions out of disagreement",
+  "RS": "following through after a conflict is settled",
+  "SJ": "sound judgment about which response fits a conflict",
+  "CT": "weighing evidence and reasoning carefully",
+  "PS": "generating, choosing and carrying out solutions",
+  "AI": "checking that the right problem is being solved",
+  "FO": "working on one demanding task at a time",
+  "PR": "starting and progressing work without delay",
+  "PT": "judging what matters most and ordering work by it",
+  "AP": "protecting your focus from interruption",
+  "CA": "recognizing change and making sense of it",
+  "AR": "adjusting and recovering when things change",
+  "CP": "planning a change before it starts",
+  "EX": "carrying a change through and making it stick",
+  "CE": "explaining a change and bringing people into it",
+  "TS": "supporting others through a change",
+  "PV": "treating your own well-being as a real priority",
+  "NA": "noticing what you need before it becomes urgent",
+  "PP": "preparing self-care before it is needed",
+  "PK": "protecting time to recover",
+  "CS": "keeping self-care going consistently"
+ },
+ "use": {
+  "IN": "Use it to explain your reactions to others before they have to guess.",
+  "RG": "Use it to steady a room when pressure rises.",
+  "MO": "Use it to carry a hard goal through its dull middle.",
+  "AT": "Use it to notice who has gone quiet, and ask.",
+  "CN": "Use it where a message is difficult and needs to be both clear and kind.",
+  "AW": "Use it to raise a tension while it is still small.",
+  "ER": "Use it to slow a heated exchange for everyone in it.",
+  "CD": "Use it to help two colleagues hear each other.",
+  "SD": "Use it to offer an option when a discussion is stuck between two.",
+  "RS": "Use it to make sure agreements are still standing a month later.",
+  "SJ": "Use it to help others choose how to respond, not only what to say.",
+  "CT": "Use it to ask the question that tests a popular conclusion.",
+  "PS": "Use it to turn a complaint into options.",
+  "AI": "Use it to check the problem before a team starts fixing it.",
+  "FO": "Use it for the work that most needs your full attention.",
+  "PR": "Use it to get shared work moving early.",
+  "PT": "Use it to help a team agree what comes first.",
+  "AP": "Use it to show others that focus time can be protected.",
+  "CA": "Use it to explain a change to people still making sense of it.",
+  "AR": "Use it to model recovery after a setback.",
+  "CP": "Use it to map a change before others commit to it.",
+  "EX": "Use it to keep a change alive after the launch.",
+  "CE": "Use it to give people a reason and a voice in a change.",
+  "TS": "Use it to help one person who is finding a change hard.",
+  "PV": "Use it to give others permission to look after themselves.",
+  "NA": "Use it to act on early signs, before strain builds.",
+  "PP": "Use it to help someone else prepare options for a hard week.",
+  "PK": "Use it to show that boundaries and good work go together.",
+  "CS": "Use it to keep steady habits through your busiest stretches."
+ },
+ "quest": {
+  "IN": {
+   "title": "Name what you feel",
+   "action": "Three times a week, pause after a demanding moment and write one line: what you felt and what set it off."
+  },
+  "RG": {
+   "title": "Choose your response",
+   "action": "Pick one recurring pressure point. Decide in advance the first sentence you will say, and use it for two weeks."
+  },
+  "MO": {
+   "title": "Finish what matters",
+   "action": "Choose one stalled goal. Set the next visible step and a date, and tell one person who will ask about it."
+  },
+  "AT": {
+   "title": "Check before you assume",
+   "action": "In two conversations a week, say what you think the other person is feeling and ask whether you have it right."
+  },
+  "CN": {
+   "title": "Say it plainly",
+   "action": "Before one important message each week, write the single point you need understood, then lead with it."
+  },
+  "AW": {
+   "title": "Spot it early",
+   "action": "Each Friday, list any tension you noticed that week and what first signalled it."
+  },
+  "ER": {
+   "title": "Hold steady in the heat",
+   "action": "Agree a personal pause signal, such as a slow breath or a request for five minutes, and use it in your next tense discussion."
+  },
+  "CD": {
+   "title": "Listen first",
+   "action": "In your next disagreement, restate the other person’s point to their satisfaction before giving your own."
+  },
+  "SD": {
+   "title": "Build the third option",
+   "action": "When two positions collide, write down what each side needs most, then draft one option that serves both."
+  },
+  "RS": {
+   "title": "Close the loop",
+   "action": "After a disagreement is settled, write down who does what by when, and check in once within two weeks."
+  },
+  "SJ": {
+   "title": "Match the move to the moment",
+   "action": "Before responding to a conflict, ask how much the issue matters, how much the relationship matters and how urgent it is."
+  },
+  "CT": {
+   "title": "Test the evidence",
+   "action": "For one decision a week, write what you know, what you are assuming and what would change your mind."
+  },
+  "PS": {
+   "title": "Widen, then choose",
+   "action": "For your next problem, list three workable options before judging any, then pick against criteria you wrote first."
+  },
+  "AI": {
+   "title": "Check the problem",
+   "action": "Before fixing anything this month, describe the problem in one sentence and name the evidence that it exists."
+  },
+  "FO": {
+   "title": "One thing at a time",
+   "action": "Block 45 minutes a day for a single demanding task, with notifications off and other work closed."
+  },
+  "PR": {
+   "title": "Begin before you are ready",
+   "action": "For one task you have been putting off, do the first ten minutes today and book the next step."
+  },
+  "PT": {
+   "title": "Rank before you run",
+   "action": "Start each day by naming the one task that matters most, and do part of it before opening messages."
+  },
+  "AP": {
+   "title": "Guard the gate",
+   "action": "Choose two daily windows when you are not interruptible, and tell the people who most often need you."
+  },
+  "CA": {
+   "title": "Read the change",
+   "action": "For one current change, write what is changing, why, what it means for you and what is still unknown."
+  },
+  "AR": {
+   "title": "Bend and recover",
+   "action": "After a setback this month, write what you can still influence and take one step on it within a day."
+  },
+  "CP": {
+   "title": "Plan the crossing",
+   "action": "Before your next change, write the outcome, who is affected, the first three steps and what could block them."
+  },
+  "EX": {
+   "title": "Make it stick",
+   "action": "Pick one recent change. After 30 days, check what is working, what slipped and what you will adjust."
+  },
+  "CE": {
+   "title": "Bring people with you",
+   "action": "For one change you support, explain the reason in two sentences to someone affected and ask what concerns them."
+  },
+  "TS": {
+   "title": "Walk beside them",
+   "action": "Ask one colleague going through a change what is hardest for them, and offer one specific kind of help."
+  },
+  "PV": {
+   "title": "Count yourself in",
+   "action": "When you plan your week, write your own well-being on the list of priorities alongside the work."
+  },
+  "NA": {
+   "title": "Notice the signals",
+   "action": "Set two daily check-ins and ask what you need right now: rest, food, movement, company or quiet."
+  },
+  "PP": {
+   "title": "Prepare before you need it",
+   "action": "List three short, three medium and three long activities that restore you, and keep the list where you will see it."
+  },
+  "PK": {
+   "title": "Hold the line",
+   "action": "Put one block of recovery time in your calendar each week and treat it as you would a meeting."
+  },
+  "CS": {
+   "title": "Small and daily",
+   "action": "Choose one small restorative act you can do every day, and track it for two weeks."
+  }
+ },
+ "attributes": {
+  "Self-Awareness": {
+   "definition": "Noticing your own emotions, needs and effect on others, and what is changing around you.",
+   "levels": [
+    "Your results show a steady habit of noticing yourself and your surroundings. Use it to explain your reasoning to others.",
+    "You notice yourself and your surroundings in some situations more than others. Look at which trial pulled this score down.",
+    "Your results suggest that self-observation is not yet a regular habit. A short daily check-in is a good place to begin."
+   ]
+  },
+  "Communication": {
+   "definition": "Speaking clearly, listening well and keeping a conversation useful when views differ.",
+   "levels": [
+    "Your results show that clear speaking and careful listening are regular habits, including in disagreement. Use them where the stakes are highest.",
+    "You communicate well in some settings and less steadily in others, often when a conversation becomes tense.",
+    "Your results suggest that clear, two-way communication is a priority to develop, starting with listening before replying."
+   ]
+  },
+  "Achieving Results": {
+   "definition": "Thinking a problem through, choosing what matters and getting it done on time.",
+   "levels": [
+    "Your results show sound thinking paired with disciplined use of time. Protect the habits that make this possible.",
+    "Some parts of getting results are strong for you and others less so. Compare your CTPSI and PTMI results to see which.",
+    "Your results suggest that thinking work through and protecting time for it both need attention. Start with one daily priority."
+   ]
+  },
+  "Leading Change": {
+   "definition": "Understanding a change, planning it, carrying it through and helping others across.",
+   "levels": [
+    "Your results show that you handle change capably, for yourself and for others. Offer that steadiness to people who find it harder.",
+    "You handle some parts of change well and others less consistently. Your CAMI report shows which competencies to build.",
+    "Your results suggest that change is currently hard going. Begin with the personal side: what is changing, and what you can influence."
+   ]
+  },
+  "Engaging Others": {
+   "definition": "Reading people, earning trust and drawing others into shared work.",
+   "levels": [
+    "Your results show that you read people well and bring them with you. Use it to include those who are slow to speak.",
+    "You engage others well in some situations and less so in others. Notice whose views you tend to hear last.",
+    "Your results suggest that drawing others in is a priority to develop. Start by asking one more question before giving your view."
+   ]
+  }
+ },
+ "trials": {
+  "DISC": [
+   "Your current role asks for much the same approach as your natural one.",
+   "Your current role draws out a somewhat different approach from your natural one.",
+   "Your current role asks for a noticeably different approach from your natural one. Notice what that costs you and what it has taught you."
+  ],
+  "EIDI": [
+   "You reported using emotional intelligence behaviors often.",
+   "You reported using emotional intelligence behaviors some of the time, with stronger and weaker areas.",
+   "You reported using emotional intelligence behaviors now and then. Your EIDI plan names where to begin."
+  ],
+  "PCNI": [
+   "You navigate conflict well in many situations.",
+   "You navigate some conflicts well and find others harder.",
+   "Conflict is currently difficult ground. Your PCNI plan names the first skills to build."
+  ],
+  "CTPSI": [
+   "You chose the best-fitting response in most scenarios across the three skills.",
+   "You chose the best-fitting response in more than half of the scenarios, with room to grow in at least one skill.",
+   "You chose the best-fitting response in fewer than half of the scenarios. Your CTPSI report suggests where to practice."
+  ],
+  "PTMI": [
+   "Your time habits are working well for you.",
+   "Some of your time habits work well and others get in the way.",
+   "Divided attention, delay or unclear priorities are costing you time. Your PTMI report names three activities to try."
+  ],
+  "CAMI": [
+   "You handle change capably in most respects.",
+   "You handle some parts of change well and others less consistently.",
+   "Change is currently hard going. Your CAMI plan names where to begin."
+  ],
+  "SCPI": [
+   "You give your own well-being consistent priority.",
+   "You give self-care some priority, though not yet consistently.",
+   "Self-care is often set aside. Your SCPI report offers a plan to write on."
+  ]
+ }
+}

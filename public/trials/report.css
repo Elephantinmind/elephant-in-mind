@@ -1,0 +1,29 @@
+/* The 7 Trials of Leadership: report styles. Every class starts with h7- so that nothing collides with the shared report styles. */
+.h7 h1,.h7 h2,.h7 h3{border:0;padding:0;break-after:avoid} .h7 li{margin:0} .h7 ul{margin:0;padding-left:18px}
+.h7{font-family:Inter,Arial,sans-serif;color:#2A2A27;font-size:10.2pt;line-height:1.45;width:7.1in}
+.h7 .h7-pg{break-after:page;position:relative} .h7 .h7-pg:last-child{break-after:auto}
+.h7 h1,.h7 h2,.h7 h3,.h7 .h7-serif{font-family:Lora,Georgia,serif}
+.h7 .h7-mast{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #1F3D2B;padding-bottom:6px;margin-bottom:14px;font-size:8pt;color:#4a4a45}
+.h7 .h7-mast b{color:#1F3D2B;letter-spacing:.06em;text-transform:uppercase;font-size:7.6pt} .h7 .h7-mast img{width:26px;height:26px}
+.h7 h2{font-size:21pt;margin:0 0 4px;color:#1F3D2B;font-weight:600} .h7 h3{font-size:12.5pt;margin:16px 0 5px;color:#1F3D2B;font-weight:600}
+.h7 p{margin:0 0 7px} .h7 .h7-lead{color:#4a4a45} .h7 .h7-rule{height:2px;background:#A8873A;width:56px;margin:6px 0 12px}
+.h7 .h7-panel{background:#F8F4E8;border:1px solid #e4dcc6;border-radius:6px;padding:10px 12px}
+.h7 .h7-kick{font-size:7.6pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#1F3D2B}
+.h7 .h7-grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px} .h7 .h7-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.h7 .h7-hero{display:flex;gap:18px;align-items:center} .h7 .h7-hero .h7-t{font-size:24pt;line-height:1.1;color:#2A2A27;font-weight:600} .h7 .h7-hero .h7-s{color:#1F3D2B;font-weight:600;font-size:12pt}
+.h7 .h7-motto{font-family:Lora,Georgia,serif;font-style:italic;font-size:12pt;color:#4a4a45;margin-top:4px}
+.h7 .h7-chips span{display:inline-block;border:1px solid #1F3D2B;color:#1F3D2B;border-radius:20px;padding:1px 10px;margin:0 6px 4px 0;font-size:8.6pt;font-weight:600}
+.h7 table{border-collapse:collapse;width:100%} .h7 td,.h7 th{text-align:left;vertical-align:top;padding:6px 8px 6px 0;border-bottom:1px solid #e4dcc6;font-size:9.6pt} .h7 th{font-size:7.6pt;text-transform:uppercase;letter-spacing:.06em;color:#4a4a45}
+.h7 .h7-val{white-space:nowrap;font-weight:600} .h7 .h7-small{font-size:8.4pt;color:#4a4a45}
+.h7 .h7-bar{height:9px;background:#ebe5d3;border-radius:5px;position:relative} .h7 .h7-bar i{position:absolute;left:0;top:0;bottom:0;background:#1F3D2B;border-radius:5px} .h7 .h7-bar u{position:absolute;left:50%;top:-3px;bottom:-3px;border-left:1.5px solid #A8873A}
+.h7 .h7-arow{display:grid;grid-template-columns:34px 170px minmax(0,1fr) 30px;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid #eee7d3} .h7 .h7-arow.h7-top{background:#F8F4E8}
+.h7 .h7-arow .h7-n{font-weight:700} .h7 .h7-arow .h7-n span{display:block;font-weight:400;font-size:8.2pt;color:#4a4a45} .h7 .h7-arow .h7-v{font-weight:700;text-align:right}
+.h7 .h7-attr{padding:4px 0;border-bottom:1px solid #eee7d3} .h7 .h7-attr .h7-h{display:grid;grid-template-columns:170px minmax(0,1fr) 44px;gap:12px;align-items:center} .h7 .h7-attr .h7-h b{font-size:11.5pt} .h7 .h7-attr .h7-h .h7-v{font-weight:700;text-align:right;font-size:12pt}
+.h7 table.h7-tight td{padding:3px 8px 3px 0}
+.h7 .h7-tile{display:flex;flex-direction:column} .h7 .h7-pgref{margin-top:auto;padding-top:7px;font-size:8.2pt;font-weight:700;color:#1F3D2B;letter-spacing:.04em;text-transform:uppercase}
+.h7 .h7-feature{margin-top:22px;border-top:2px solid #1F3D2B;padding-top:12px} .h7 .h7-feature h2{font-size:19pt}
+.h7 .h7-line{border-bottom:1px solid #8a8a80;height:27px} .h7 .h7-fine{font-size:7.6pt;color:#4a4a45;margin-top:12px;border-top:1px solid #e4dcc6;padding-top:8px}
+.h7 .h7-cover{height:9.55in;display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:space-between;border:2px solid #1F3D2B;outline:1px solid #A8873A;outline-offset:-8px;padding:.55in .6in}
+.h7 .h7-cover h1{font-size:31pt;margin:6px 0 2px;color:#1F3D2B;font-weight:600} .h7 .h7-cover .h7-big{font-size:30pt;font-family:Lora,Georgia,serif;font-weight:600;line-height:1.1}
+.h7 .h7-ref{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px} .h7 .h7-refc{display:flex;gap:11px;align-items:flex-start;padding:6px 0;border-bottom:1px solid #eee7d3;break-inside:avoid}
+.h7 .h7-refc svg{flex:none} .h7 .h7-refc b{font-size:11.5pt;line-height:1.2} .h7 .h7-reft{color:#1F3D2B;font-weight:600;font-size:8.8pt;margin-left:5px;white-space:nowrap} .h7 .h7-refd{font-size:9.4pt;margin-top:2px} .h7 .h7-refn{border-bottom:0;align-items:center} .h7 .h7-refn .h7-panel{width:100%;font-family:Lora,Georgia,serif;font-style:italic}

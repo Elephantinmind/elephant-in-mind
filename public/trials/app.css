@@ -1,0 +1,42 @@
+/* The 7 Trials of Leadership: screen styles for the entry pages and the on-screen report. */
+@font-face { font-family: 'Lora'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/lora-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Lora'; font-style: italic; font-weight: 400; font-display: swap; src: url('/fonts/lora-latin-400-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Lora'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/lora-latin-600-normal.woff2') format('woff2'); }
+.t7-where { background: #f3f6f4; border-left: 4px solid var(--green); padding: 0.7rem 0.9rem; border-radius: 4px; margin: 0 0 1.2rem; }
+.t7-group { border: 0; padding: 0; margin: 0 0 1.4rem; min-width: 0; }
+.t7-group legend { font-weight: 700; padding: 0; margin-bottom: 0.6rem; }
+.t7-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr)); gap: 0.2rem 1rem; }
+.t7-grid .field { margin-bottom: 0.7rem; align-content: start; }
+.t7-grid input[type="text"] { max-width: 9rem; }
+.t7-ns { display: flex; gap: 0.4rem; align-items: center; font-size: 0.85rem; color: var(--mute); }
+.t7-ns input { width: auto; }
+.field.bad input[type="text"] { border-color: #b3261e; outline: 2px solid #f3c7c3; }
+.field .msg { color: #b3261e; font-size: 0.85rem; }
+.t7-sum { font-size: 0.9rem; color: var(--mute); margin: -0.2rem 0 0; }
+.t7-review { width: 100%; border-collapse: collapse; margin: 0 0 1rem; }
+.t7-review th, .t7-review td { text-align: left; padding: 0.35rem 0.6rem 0.35rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.t7-review th { padding-top: 0.7rem; font-size: 0.9rem; }
+.t7-review td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.t7-sec { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-top: 1.2rem; }
+.t7-sec h2 { margin: 0; }
+.t7-warn { background: #fff7e0; border: 1px solid #e3c96b; border-radius: 4px; padding: 0.7rem 0.9rem; margin: 0 0 1rem; }
+@media screen {
+  .paper .h7 { width: auto; }
+  .paper .h7-pg { margin-bottom: 26px; padding-bottom: 26px; border-bottom: 1px dashed #cbd3ce; }
+  .paper .h7-pg:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+}
+@media screen and (max-width: 640px) {
+  .paper { zoom: 1; padding: 0.9rem; }
+  .paper .h7-grid3, .paper .h7-grid2, .paper .h7-ref { grid-template-columns: 1fr; }
+  .paper .h7-cover { height: auto; gap: 1.5rem; padding: 1.4rem 1rem; }
+  .paper .h7-cover svg[width="290"] { width: 200px; height: 200px; }
+  .paper .h7-arow { grid-template-columns: 30px minmax(0, 1fr) 28px; }
+  .paper .h7-arow .h7-bar { grid-column: 1 / -1; order: 5; }
+  .paper .h7-attr .h7-h { grid-template-columns: minmax(0, 1fr) 44px; }
+  .paper .h7-attr .h7-h .h7-bar { grid-column: 1 / -1; order: 5; }
+  .paper .h7 table td { display: block; padding-right: 0; border-bottom: 0; }
+  .paper .h7 table tr { display: block; border-bottom: 1px solid #e4dcc6; padding: 4px 0; }
+  .paper .h7-hero { flex-direction: column; align-items: flex-start; }
+}
+.t7-aid { background: #F8F4E8; border: 1px solid #e4dcc6; border-left: 4px solid #A8873A; padding: 0.75rem 0.9rem; border-radius: 4px; margin: 0 0 1.2rem; }
+.t7-aid a { color: var(--green); font-weight: 700; }
