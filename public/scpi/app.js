@@ -15,6 +15,27 @@
   let state = blank();
   try { state = { ...blank(), ...(JSON.parse(localStorage.getItem(KEY) || 'null') || {}) }; } catch (e) { /* optional */ }
   const persist = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* optional */ } };
+
+  // ---- a new visit always starts at the password screen ----
+  // Answers saved in this browser are kept, but they stay behind the password. Only a reload in the
+  // same tab stays signed in: the OPEN mark lives in this tab's sessionStorage and is set at sign-in.
+  const OPEN = KEY + ':open';
+  const WORK = 'quiz';
+  const markOpen = () => { try { sessionStorage.setItem(OPEN, '1'); } catch (e) { /* optional */ } };
+  const isNewVisit = () => {
+    try {
+      const nav = performance.getEntriesByType('navigation')[0];
+      return !(sessionStorage.getItem(OPEN) === '1' && nav && nav.type === 'reload');
+    } catch (e) { return true; }
+  };
+  function lock() {
+    try { sessionStorage.removeItem(OPEN); } catch (e) { /* optional */ }
+    if (state.view === 'report' && !reportHtml) state.session = null; // that attempt was already sent in
+    state.token = '';
+    state.view = 'gate';
+    persist();
+  }
+  const started = (s) => Object.keys(s.answers || s.entries || {}).length > 0 || (s.page || s.idx || 0) > 0;
   let bank = null;       // { parts, responses, intro } from the server
   let pages = [];        // one entry per screen
   let reportHtml = '';   // last report, kept for this tab only
@@ -99,10 +120,21 @@
         busy(btn, true);
         const r = await call('/start', { method: 'POST', body: { password: main.querySelector('#pw').value } });
         busy(btn, false);
-        if (r.ok) { state.token = r.data.token; err.hidden = true; return go('details'); }
+        if (r.ok) { state.token = r.data.token; err.hidden = true; markOpen(); return go(reportHtml ? 'report' : state.session ? 'resume' : 'details'); }
         err.textContent = r.status === 401 ? 'That password is not right. Check with your facilitator and try again.' : (r.data.message || 'Something went wrong. Please try again.');
         err.hidden = false;
       });
+    },
+
+    resume() {
+      const s = state.session;
+      if (!s) return go('details');
+      main.innerHTML = `<section class="ui cardbox narrow">
+        <h1>Welcome back</h1>
+        <p>This device has an unfinished assessment saved for <b>${esc(s.name || '')}</b>.</p>
+        <div class="row"><button class="btn primary" id="cont">Continue where I left off</button><button class="btn" id="fresh">Start again</button></div></section>`;
+      main.querySelector('#cont').addEventListener('click', () => go(started(s) ? WORK : 'intro'));
+      main.querySelector('#fresh').addEventListener('click', () => { state.session = null; go('details'); });
     },
 
     details() {
@@ -415,7 +447,9 @@
   }
 
   window.addEventListener('hashchange', render);
+  if (isNewVisit()) lock();
   if (state.view === 'report' && !reportHtml) state.view = state.session ? 'quiz' : 'gate';
   if (state.view !== 'gate' && !state.token) state.view = 'gate';
+  window.addEventListener('pageshow', (ev) => { if (ev.persisted) { lock(); render(); } });
   render();
 })();
