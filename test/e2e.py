@@ -9,7 +9,11 @@ async def main():
         pg = await b.new_page(viewport={'width': 1100, 'height': 820})
         pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' else None)
         pg.on('pageerror', lambda e: errs.append(str(e)))
-        await pg.goto(B + '/'); assert await pg.is_visible('text=Start the DISC Assessment')
+        await pg.goto(B + '/'); assert await pg.is_visible('text=Welcome to Elephant in Mind')
+        assert not await pg.is_visible('text=Start the DISC Assessment'), 'welcome notice should come first'
+        await pg.screenshot(path='test/out/welcome.png')
+        await pg.click('#continue'); assert await pg.is_visible('text=Start the DISC Assessment')
+        assert await pg.is_visible('text=If you have questions, please reach out at')
         await pg.screenshot(path='test/out/landing.png')
         await pg.click('a.tile-link'); await pg.wait_for_selector('#pw')
         await pg.fill('#pw', 'anything'); await pg.click('button[type=submit]'); await pg.wait_for_selector('#err:not([hidden])')
